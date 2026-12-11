@@ -1,6 +1,10 @@
 {
- "phien_ban_catalog": "202612111745",
+ "phien_ban_catalog": "202612111852",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
+ "link_de_xuat": "",
+ "link_cap_nhat": "",
+ "launcher_ban": "1.0.0",
+ "launcher_url": "https://github.com/boyli900bt/XomTroVietHoa/releases/tag/launcher",
  "games": [
   {
    "id": "alchemy-factory",
@@ -25,6 +29,8 @@
     }
    ],
    "sau_khi_cai": "Vào game, chọn ngôn ngữ English là có tiếng Việt.",
+   "phien_ban_game": "",
+   "build_steam": "",
    "tai": {
     "file": "AlchemyFactory_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/AlchemyFactory_VietHoa.zip",
@@ -34,6 +40,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/da84f32f1e93388acac5b683e52e9ea143f10f38/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/aac08735e85a10978fb8f49e0e841e739bf654e0/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/538886234ca5326ae641503f5dcd4636528e7b6b/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Khởi đầu từ một xưởng nhỏ, rủ bạn bè cùng chơi và tự động hóa sản xuất bằng băng chuyền, đường ống và máy móc phép thuật. Bày bán thuốc, trang sức và cổ vật trong cửa hàng, nhận đơn đặt hàng và gây dựng cả một đế chế giả kim. Bản 1.0 có thêm hệ thống xe hàng và phần bán hàng được làm lại.",
    "nha_phat_trien": "D5 Copperhead",
    "nha_phat_hanh": " Gamirror Games",
@@ -89,6 +96,8 @@
     }
    ],
    "sau_khi_cai": "Vào Settings > Language, chọn English là chơi tiếng Việt.",
+   "phien_ban_game": "",
+   "build_steam": "",
    "tai": {
     "file": "BlazBlueEntropyEffect_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/BlazBlueEntropyEffect_VietHoa.zip",
@@ -98,6 +107,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/fe242e88c41d7425c5269d4f5e49d5eebe82565d/library_capsule.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/25c92a8b5f99b70cb13a140752df80c91d9460f1/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Game hành động roguelike với những trận đánh nhanh, đẹp mắt, combo đã tay và điều khiển rất nhạy. Có nhiều nhân vật, mỗi người một lối đánh riêng, cùng vô số chiêu thức và nâng cấp để mở khóa dần.",
    "nha_phat_trien": "91Act",
    "nha_phat_hanh": "91Act, Astrolabe Games",
@@ -154,6 +164,8 @@
     }
    ],
    "sau_khi_cai": "Vào Options > Language, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" rồi Áp dụng.",
+   "phien_ban_game": "",
+   "build_steam": "",
    "tai": {
     "file": "BloodySpell_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/BloodySpell_VietHoa.zip",
@@ -163,6 +175,15 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:BloodySpell_Data/globalgamemanagers",
+     "sha256": [
+      "1287c45d2686be5b15da9b5963b5821e4ada4ad1a14982ca156b0349c3f53d36",
+      "fe1401c5cff5c0af57e42f911cc0fee45d871ff3a4917303011c42848dc158c3"
+     ]
+    }
+   ],
    "gioi_thieu": "Game nhập vai hành động võ hiệp, lấy chiến đấu làm trọng tâm và kết hợp nhiều lối đánh khác nhau. Nếu bạn thích những trận đấu máu lửa và dám thử thách giới hạn của mình, đây là game dành cho bạn.",
    "nha_phat_trien": "艺龙游戏",
    "nha_phat_hanh": "艺龙游戏",
@@ -218,6 +239,8 @@
     }
    ],
    "sau_khi_cai": "Vào Settings > Language, chọn British English.",
+   "phien_ban_game": "",
+   "build_steam": "",
    "tai": {
     "file": "CaptainOfIndustry_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CaptainOfIndustry_VietHoa.zip",
@@ -227,6 +250,15 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/9a604b771ff99f83f21020ac2c0a2a54a7d18627/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/f8b1e81fa610b51bab5f2c57a2b87ecabec92945/library_capsule.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/1022188c32e643d41679307f10fb9cff6d7cccc7/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Translations/en_GB.json",
+     "sha256": [
+      "49afe3ee18abec4afa0a1df7da2f311db4d9a22f31182057776751afda9eebe8",
+      "3ad9313e0cacc149f3b8d987b8beef71d5bcfdc05b3ce23116e03cbc89e2f66c"
+     ]
+    }
+   ],
    "gioi_thieu": "Gây dựng một đế chế công nghiệp trên hòn đảo xa xôi. Khai thác tài nguyên, dùng máy xúc san phẳng địa hình, trồng lương thực, xây nhà máy, đặt đường ray và buôn bán với thế giới bên ngoài. Nghiên cứu hơn 100 công nghệ, đi từ luyện kim cơ bản lên tới điện hạt nhân và bay vào vũ trụ.",
    "nha_phat_trien": "MaFi Games",
    "nha_phat_hanh": "MaFi Games",
@@ -282,6 +314,8 @@
     }
    ],
    "sau_khi_cai": "Vào Options > Interface > Language, chọn Tiếng Việt (nếu chưa có thì chọn tiếng Nga Русский).",
+   "phien_ban_game": "",
+   "build_steam": "",
    "tai": {
     "file": "CitiesSkylines2_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CitiesSkylines2_VietHoa.zip",
@@ -291,6 +325,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/8a8c465fa7c360e38d93c8147461e6a80375aaf7/header_alt_assets_10.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Xây một thành phố từ bãi đất trống rồi biến nó thành đô thị sầm uất. Thử sức sáng tạo và khả năng giải quyết vấn đề với hệ thống mô phỏng chi tiết và nền kinh tế sống động. Cứ nghĩ ra là xây được.",
    "nha_phat_trien": "Iceflake Studios, Colossal Order",
    "nha_phat_hanh": "Paradox Interactive",
@@ -346,6 +381,8 @@
     }
    ],
    "sau_khi_cai": "Vào game, để ngôn ngữ English.",
+   "phien_ban_game": "2.07.00",
+   "build_steam": "27279318",
    "tai": {
     "file": "CrimsonDesert_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CrimsonDesert_VietHoa.zip",
@@ -355,6 +392,33 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/85f762166594b84330761c11d3106182634c882c/library_capsule.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/fa05258232b2b970e2730d2ad5917842e914283c/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:0020/0.pamt",
+     "sha256": [
+      "d14053bba7f9dcb126d0dbdf90636204e3a1f2743c9be1ca79e4baf51042b03a",
+      "dd7251319f487e1ce707bea35940cddf9dd453da41cf6806ba717a2a1d080514",
+      "81b9807be9db48eace65468c35b18978ea7b5cf7d57cde6b892170d1b6eda5ac"
+     ]
+    },
+    {
+     "tep": "game:0012/0.pamt",
+     "sha256": [
+      "5f75844d84e41b14a5b73a0cf2e3916521b87a01480526a562c4b8c5fcf575c1",
+      "cc4a6cf246c43eef278e99140502bdba0ceecfdd3a997750884dda9eb0350c9a",
+      "e7b88322f16e5cacebbfc2b937f1f8b9e0f09f55e9a0009dfbca91d60fff18a9",
+      "f2660f58c9260a0c91eb48ea0b23a48485d2b2171d08201643f1bf8ecdee0334"
+     ]
+    },
+    {
+     "tep": "game:0020/0.paz",
+     "sha256": [
+      "521d59de85b4098cb19d6b6cd8f0c6958e14ad67f4e6751149e4280a332ee8dc",
+      "8963233d900bd6e9f3007da993f1ec3223e528bef119ebb042a0e318b578fa95",
+      "709460891c1d680f45f22e0996903ae9f7095a3680a652f59d5b7de2129a3b51"
+     ]
+    }
+   ],
    "gioi_thieu": "Game hành động phiêu lưu thế giới mở lấy bối cảnh lục địa Pywel. Cùng Kliff gây dựng lại nhóm lính đánh thuê Greymane và cứu vùng đất khỏi hiểm họa đang kéo tới. Băng qua đồng hoang, thành phố, tàn tích và vực Abyss bí ẩn, vừa chiến đấu vừa khám phá.",
    "nha_phat_trien": "Pearl Abyss",
    "nha_phat_hanh": "Pearl Abyss",
@@ -411,6 +475,8 @@
     }
    ],
    "sau_khi_cai": "Vào Settings, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (vị trí English).",
+   "phien_ban_game": "1.108.131.189",
+   "build_steam": "",
    "tai": {
     "file": "Dinghai_The_Ocean_Pillar_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Dinghai_The_Ocean_Pillar_VietHoa.zip",
@@ -420,6 +486,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/c2104ff0ffa50786d50e03c4344db53fcff7bbd7/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/f014a8ebd1b365c20bd8538102f811e2744a8ca3/library_capsule.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/00985f65073fa3a1a473a65797f7ad424a922834/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Game nhập vai hành động kiểu roguelike lấy bối cảnh thế giới thần thoại Sơn Hải Kinh, nơi thần linh cổ xưa, yêu ma và những sức mạnh bị lãng quên đối đầu nhau.",
    "nha_phat_trien": "Justdan",
    "nha_phat_hanh": "Justdan",
@@ -471,6 +538,8 @@
     }
    ],
    "sau_khi_cai": "Để ngôn ngữ mặc định English.",
+   "phien_ban_game": "",
+   "build_steam": "",
    "tai": {
     "file": "Dressmaker_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Dressmaker_VietHoa.zip",
@@ -480,6 +549,24 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/6182ce74d95456b557ef361a78866173dc157b58/library_capsule.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/122eb9b7e28c9db5679448517302037834d70309/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Dressmaker_Data/StreamingAssets/aa/catalog.bin",
+     "sha256": [
+      "74e1f2c8889a020d56dc7549faa227baae7e1282d9e3f32d85435826ee30f2e1",
+      "acd78ac06ae241a0e439ef2779c6bce7e5318e35dcf7eaf474d9911e86a1db87",
+      "dfee286c032390e905dbf09df10414dc0416dd92d9775e1c9f70a9d6e2c83efb"
+     ]
+    },
+    {
+     "tep": "game:Dressmaker_Data/resources.assets",
+     "sha256": [
+      "42011d10a9a5ab9037d24233d1107b75fe0242f13f1d956e92505a0a062ca593",
+      "4addebdd17995c06fb49fbad4b8037136f395429703ed7216923080af8c959e6",
+      "c4027f0b175ba81102327f8574c27f1ba8f4408fd328b9607cdcedb4cc05c291"
+     ]
+    }
+   ],
    "gioi_thieu": "Trở thành thợ may váy! Chọn vải, cắt rập rồi khâu từng mảnh lại để tạo ra chiếc váy trong mơ. Một game thủ công nhẹ nhàng, làm theo đúng các bước may váy ngoài đời.",
    "nha_phat_trien": "Cozy Lives",
    "nha_phat_hanh": "Free Lives",
@@ -531,6 +618,8 @@
     }
    ],
    "sau_khi_cai": "Để ngôn ngữ English là có tiếng Việt.",
+   "phien_ban_game": "",
+   "build_steam": "",
    "tai": {
     "file": "DumpsterGang_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/DumpsterGang_VietHoa.zip",
@@ -540,6 +629,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/e369314d4800a6210b766c6ff60c5d53fb232df9/library_capsule.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/8e35005c7a08f04f463e375dbf6e7597333a1acb/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Vào vai một băng gấu mèo nghịch ngợm trong game hợp tác hỗn loạn cho 1 đến 4 người. Làm những nhiệm vụ trời ơi đất hỡi, trộm mọi thứ mang được và qua mặt gã diệt chuột quyết tống cả băng vào tù.",
    "nha_phat_trien": "Coyote House Games",
    "nha_phat_hanh": "Curve Games",
@@ -602,6 +692,8 @@
     }
    ],
    "sau_khi_cai": "Vào Settings > Language, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" rồi khởi động lại game.",
+   "phien_ban_game": "0.10.35",
+   "build_steam": "27202173",
    "tai": {
     "file": "DysonSphereProgram_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/DysonSphereProgram_VietHoa.zip",
@@ -611,6 +703,22 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/2521472f3f71b6f179515fdcfa33d27c212ba3ce/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/0467874bc14dbfb65b8590750bab47e612c4276f/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Locale/Header.txt",
+     "sha256": [
+      "a3be805da2aed43ccde553db23231556a07e2d34bf11cd152d36ae4d926723c6",
+      "d3dd3857b253724ec47a35d0c4a1189b9962184921070c8052e368452d1c358b"
+     ]
+    },
+    {
+     "tep": "game:DSPGAME_Data/sharedassets0.assets",
+     "sha256": [
+      "9a6b40f6637b0300aebbf86497485348f78569198e7dd7e484db518f36ffc4c8",
+      "ff8c0aa59b2e0151043c85e28695393e9662df0aa0c0e9dac9f90b51b8b28aee"
+     ]
+    }
+   ],
    "gioi_thieu": "Xây nhà máy liên hành tinh hiệu quả nhất trong game mô phỏng chiến thuật không gian. Khai thác năng lượng của các vì sao, thu thập tài nguyên, lên kế hoạch dây chuyền sản xuất và phát triển từ một xưởng nhỏ thành đế chế công nghiệp trải khắp thiên hà.",
    "nha_phat_trien": "Youthcat Studio",
    "nha_phat_hanh": "Gamirror Games",
@@ -667,6 +775,8 @@
     }
    ],
    "sau_khi_cai": "Vào Settings > Language, chọn Tiếng Việt.",
+   "phien_ban_game": "1.0.8",
+   "build_steam": "",
    "tai": {
     "file": "FieldsOfMistria_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/FieldsOfMistria_VietHoa.zip",
@@ -676,6 +786,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/f65314989c7779a45a674bcc950092eed32c0b0f/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/382c0b0cca3c106195c81eb9e04097175b7e8af7/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/06190f2982158cf0e2252f2956ac3ef6aef788c4/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Bắt đầu cuộc sống mới! Xây nông trại trong mơ và khám phá một thế giới đầy điều thú vị. Phép thuật, chuyện tình và những chuyến phiêu lưu đang chờ bạn trong game nông trại kiểu hoài niệm này.",
    "nha_phat_trien": "NPC Studio",
    "nha_phat_hanh": "NPC Studio",
@@ -746,6 +857,8 @@
     }
    ],
    "sau_khi_cai": "Để ngôn ngữ English.",
+   "phien_ban_game": "1.6.2.5",
+   "build_steam": "",
    "tai": {
     "file": "Frostpunk_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Frostpunk_VietHoa.zip",
@@ -755,6 +868,29 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/94b63e411bf4537e1782dc578e310d6b6a927e94/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:localizations.idx",
+     "sha256": [
+      "1ae6017bcecc931e9cf9df2764cd040539502eebd69363d91fc77b613b0b842e",
+      "e6ce2a6b036b62b0ccc7705641f261806ba1e44e1525c3ae7afb8e5a069893a4"
+     ]
+    },
+    {
+     "tep": "game:common.idx",
+     "sha256": [
+      "1fed33fa1888c7c83542bb6106beff3be86929d33ded66b87333d421717d6350",
+      "e7d8fcbf84ba52017c5dd4ccd5007877014e4d1fad4a48ec845c2804ed89030d"
+     ]
+    },
+    {
+     "tep": "game:localizations.dat",
+     "sha256": [
+      "615a015966751e05b36e221763d0311b4b4ad44dd0f2234ecc39003f825efb61",
+      "67da55e37a4a8bab65abd37703b7495d72a234795491d0fe3dd99edc1f4849b1"
+     ]
+    }
+   ],
    "gioi_thieu": "Game sinh tồn xã hội đầu tiên. Là người đứng đầu thành phố cuối cùng trên Trái Đất, bạn phải lo cho cả người dân lẫn công trình. Bạn sẽ đưa ra quyết định gì để mọi người sống sót? Bạn sẽ làm gì khi bị dồn tới đường cùng, và bạn sẽ trở thành người như thế nào?",
    "nha_phat_trien": "11 bit studios",
    "nha_phat_hanh": "11 bit studios",
@@ -810,6 +946,8 @@
     }
    ],
    "sau_khi_cai": "Vào Settings > Languages, chọn Tiếng Việt.",
+   "phien_ban_game": "0.9.03",
+   "build_steam": "",
    "tai": {
     "file": "HouseOfLegacy_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/HouseOfLegacy_VietHoa.zip",
@@ -819,6 +957,15 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/8d52d5bc6449e64c859b00b1669f4a686bb345ce/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/2f847a5213d5d8a05e231f5cbcaad44477841613/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:House of Legacy_Data/globalgamemanagers",
+     "sha256": [
+      "0c4e991e7600c5b03c828491b530d454394d64209c3e7b847c99df04e382d9e3",
+      "361cad253c1b615c0e38609ee650a1590642bd6a1e249e4c5cc72b6740a17b26"
+     ]
+    }
+   ],
    "gioi_thieu": "Vào vai người đứng đầu một gia tộc sa sút, chỉ còn căn nhà xập xệ và chút hy vọng. Từng bước gây dựng lại bằng tính toán, buôn bán và ngoại giao để trở thành một trong những gia tộc quyền thế nhất, rồi để lại dấu ấn trong lịch sử.",
    "nha_phat_trien": "S3 Studio",
    "nha_phat_hanh": "Thermite Games",
@@ -872,6 +1019,8 @@
     }
    ],
    "sau_khi_cai": "Vào Options > Language, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\".",
+   "phien_ban_game": "1.0.0.9100",
+   "build_steam": "",
    "tai": {
     "file": "Kynseed_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Kynseed_VietHoa.zip",
@@ -881,6 +1030,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Bắt đầu một đời phiêu lưu trong thế giới đẹp đẽ, đầy sáng tạo và bí ẩn. Lập gia đình, sửa sang nông trại, mở cửa hàng, chế tạo đồ và đánh nhau với những con quái vật tinh quái.",
    "nha_phat_trien": "PixelCount Studios",
    "nha_phat_hanh": "PixelCount Studios",
@@ -936,6 +1086,8 @@
     }
    ],
    "sau_khi_cai": "Mở game là có tiếng Việt.",
+   "phien_ban_game": "1.0.2540",
+   "build_steam": "",
    "tai": {
     "file": "LightyearFrontier_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/LightyearFrontier_VietHoa.zip",
@@ -945,6 +1097,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/f4aec944f634f189990fe69e6d353b5609787955/header_alt_assets_7.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/2d800bfcb05d3902fc42cfe42b4fbd89be9b4dbe/library_capsule.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/d275fa34456382233ac9a49701504bd37f9a2df4/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Game nông trại thế giới mở thư giãn, nơi cỗ máy mech của bạn lo hết việc nặng. Xây nông trại theo ý mình và tự động hóa việc chăm sóc. Nâng cấp mech để dọn cả khu rừng, cày cả cánh đồng, hoặc cùng tối đa ba người bạn ngồi ngắm hoàng hôn.",
    "nha_phat_trien": "FRAME BREAK",
    "nha_phat_hanh": "FRAME BREAK, Coffee Stain Publishing",
@@ -1000,6 +1153,8 @@
     }
    ],
    "sau_khi_cai": "Vào Settings > Language, chọn Français để bật tiếng Việt.",
+   "phien_ban_game": "1.0.7",
+   "build_steam": "",
    "tai": {
     "file": "MoonSweepers_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/MoonSweepers_VietHoa.zip",
@@ -1009,6 +1164,15 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/41e1e802dfc069cc245b91043e451a2f9ffa80e3/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/b11598a928ea1ac19bfa83eec2ab071a93ec7313/library_capsule.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/96be25d2fcd970087569af58184ede859f213256/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:MoonSweepers_Data/resources.assets",
+     "sha256": [
+      "56c74faacda04e3aed6b35d264abd8700a1c3b47bb4a3a78ee263565e50a329a",
+      "05288707936ede56fba743ae79696fefdb6366713cc4e7e6dbc71600c9f0a19b"
+     ]
+    }
+   ],
    "gioi_thieu": "Cả Mặt Trăng cần lau dọn, mà khởi đầu chỉ có một cái bàn chải. Cùng tối đa 16 người chơi gom bụi mặt trăng đem bán, nâng cấp dụng cụ và mở khóa xe dọn dẹp. Biến công việc vớ vẩn thành cơ ngơi phát đạt, nếu bạn bè chịu giúp thật.",
    "nha_phat_trien": "DragDrop Games",
    "nha_phat_hanh": "DragDrop Games",
@@ -1064,6 +1228,8 @@
     }
    ],
    "sau_khi_cai": "Mở game là chơi tiếng Việt.",
+   "phien_ban_game": "",
+   "build_steam": "",
    "tai": {
     "file": "MorbidMetal_Viethoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/MorbidMetal_Viethoa.zip",
@@ -1073,6 +1239,22 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/b92703e64b423aeb709605a4d67ae005791b8485/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/bf0282b510d66439d9bb30db430949dfc7a3f8c8/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/02cc4c2ea59283134cdd1f442e21db662cd6d758/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Morbid Metal_Data/StreamingAssets/aa/catalog.bin",
+     "sha256": [
+      "56d2a0aad452f55b19d95da8cc0960531454eb8827e37dc7b7ed191f4a8a4036",
+      "b1c159c82a0d0b11b610f81710ebc7a5d67d647992a230f32bff09d9b32a75a6"
+     ]
+    },
+    {
+     "tep": "game:Morbid Metal_Data/sharedassets3.assets",
+     "sha256": [
+      "902b0318932ea2b1a747349fe1bf66c39dbb54bdfb77ff283914154258cffa1a",
+      "fb06efcff038c94449b08467a45ff9e32fbc035a9f58f121ed3a3a013c1f14e5"
+     ]
+    }
+   ],
    "gioi_thieu": "Game hành động chặt chém roguelite, bạn biến hình qua lại giữa nhiều nhân vật mạnh mẽ ngay trong trận để tung combo riêng của từng người, quét sạch bầy máy móc và đánh bại những con trùm hung hãn.",
    "nha_phat_trien": "SCREEN JUICE",
    "nha_phat_hanh": "Ubisoft",
@@ -1128,6 +1310,8 @@
     }
    ],
    "sau_khi_cai": "Để ngôn ngữ English.",
+   "phien_ban_game": "",
+   "build_steam": "",
    "tai": {
     "file": "Spiritfall_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Spiritfall_VietHoa.zip",
@@ -1137,6 +1321,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Game hành động roguelite nhịp nhanh với lối đánh lấy cảm hứng từ game đối kháng. Chém, đập, hất tung và đập kẻ địch vào tường bằng bộ sức mạnh thần thánh thay đổi liên tục.",
    "nha_phat_trien": "Gentle Giant",
    "nha_phat_hanh": "Team17",
@@ -1192,6 +1377,8 @@
     }
    ],
    "sau_khi_cai": "Lúc khởi động bật mod \"Viet hoa (Tieng Viet)\", rồi vào Settings > Language chọn Tiếng Việt.",
+   "phien_ban_game": "1.1.2.4",
+   "build_steam": "",
    "tai": {
     "file": "Timberborn_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Timberborn_VietHoa.zip",
@@ -1201,6 +1388,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/eeb2babf15cbf4ebc175316a5d3e42a060f3d97c/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/e1e203d598f5a7d5fb77c9d3994e7d6cd5998d00/library_capsule.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/37cf8d9c5e04102133140edf4dd2aaa46cbf15c7/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Loài người đã biến mất từ lâu. Trong thế giới khô hạn và đầy chất thải độc, liệu bầy hải ly của bạn có làm tốt hơn? Game xây thành phố tự do với những chú hải ly khéo tay, công trình xây chồng nhiều tầng, nước chảy như thật và đào đắp địa hình.",
    "nha_phat_trien": "Mechanistry",
    "nha_phat_hanh": "Mechanistry",
@@ -1257,6 +1445,8 @@
     }
    ],
    "sau_khi_cai": "Vào Cài đặt > Ngôn ngữ, chọn \"Tiếng Việt\".",
+   "phien_ban_game": "",
+   "build_steam": "",
    "tai": {
     "file": "TransportFever3_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/TransportFever3_VietHoa.zip",
@@ -1266,6 +1456,7 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/4c179a79a6286b15575ca3f1a6ca620e5d159b19/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/b3b1e8be4d304f9c8405fd942edb6f91c049db16/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/1b35c7e31d4867e0055e572e8aa06d921f9645a7/library_hero.jpg",
+   "kiem": [],
    "gioi_thieu": "Game làm trùm vận tải trở lại, lớn hơn, sâu hơn và sống động hơn bao giờ hết. Xây tuyến đường bộ, đường biển, đường hàng không để thay đổi cả thế giới với hơn một thế kỷ phương tiện giao thông. Thiết kế mạng lưới vận tải theo đúng ý bạn.",
    "nha_phat_trien": "Urban Games",
    "nha_phat_hanh": "Paradox Interactive",
@@ -1326,6 +1517,8 @@
     }
    ],
    "sau_khi_cai": "Để ngôn ngữ English.",
+   "phien_ban_game": "1.0.0.9",
+   "build_steam": "",
    "tai": {
     "file": "WarriorsOrochi4U_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/WarriorsOrochi4U_VietHoa.zip",
@@ -1335,6 +1528,22 @@
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:tmp/dlc/DLINKDATA_U.IDX",
+     "sha256": [
+      "4d22040448f061499c320ce447c1abdbc37cc34a17b939d60248da9c29947ee8",
+      "7558e2652faa126346977d1cec81616f465000abad922131310e753efe086d7b"
+     ]
+    },
+    {
+     "tep": "game:module/WO4U.dll",
+     "sha256": [
+      "8e6508421157de5b15aa32dad0f0f2770ae6c240274b1a94a13f68866ae2aca9",
+      "6f4753b3371ee0ce14e98446e5ada6af81230f0cdf6c7c1179a0744fd5593d3f"
+     ]
+    }
+   ],
    "gioi_thieu": "Bản đầy đủ nhất của Warriors Orochi 4, gồm toàn bộ nội dung của gói nâng cấp Ultimate. Chém hàng nghìn quân địch cùng dàn tướng của Tam Quốc và Chiến Quốc Nhật Bản, cùng các vị thần trong thần thoại.",
    "nha_phat_trien": "KOEI TECMO GAMES CO., LTD.",
    "nha_phat_hanh": "KOEI TECMO GAMES CO., LTD.",
