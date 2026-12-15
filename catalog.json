@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612151947",
+ "phien_ban_catalog": "202612152033",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -924,6 +924,99 @@
    "web": "http://www.frostpunkgame.com/"
   },
   {
+   "id": "han-chen",
+   "ten": "Han Chen",
+   "appid": 2078910,
+   "ban": "1.0",
+   "ngay": "15/12/2026",
+   "the_loai": "Mô phỏng, sinh tồn",
+   "mo_ta": "Việt hóa toàn bộ cốt truyện, hội thoại, nhiệm vụ, vật phẩm, kỹ năng, giao diện; gõ được tên nhân vật bằng tiếng Việt có dấu (vá nhẹ GameAssembly.dll); phụ đề tiếng Việt cho phim mở đầu.",
+   "dau_hieu": [
+    "HanChen_Data",
+    "HanChen.exe"
+   ],
+   "thu_muc_steam": [
+    "HanChen\\HanChen"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "HanChen_Data/",
+     "den": "game:HanChen_Data/"
+    },
+    {
+     "kieu": "chep",
+     "tu": "GameAssembly.dll",
+     "den": "game:GameAssembly.dll"
+    }
+   ],
+   "sau_khi_cai": "Mở game chơi bình thường, chữ đã là tiếng Việt.",
+   "phien_ban_game": "",
+   "build_steam": "27201932",
+   "tai": {
+    "file": "HanChen_VietHoa_Full.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/HanChen_VietHoa_Full.zip",
+    "sha256": "290c89068bb8654e15cce418cf65af49e3294ab4ade69c719f69245eee0f5ecd",
+    "size": 204764317
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/91031900e6e68976abcdd27b978d362948068697/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/d612a61502b002e639f82ed2b088bc77163e9af0/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:HanChen_Data/StreamingAssets/yoo/HanChen/PackageManifest_HanChen_2026-12-07-989.hash",
+     "sha256": [
+      "14691ced8f8f388fc5ab4aa9c5afe0b18e371264814ea115de03c256a02ae1fc",
+      "82b1b6236b7d4464761b7321dcf613ddb48591f1f327adf7568ebd096d8d921e"
+     ]
+    },
+    {
+     "tep": "game:HanChen_Data/StreamingAssets/yoo/HanChen/PackageManifest_HanChen_2026-12-07-989.bytes",
+     "sha256": [
+      "f6dc5029e7aa257fdcea03cc510592586f4fdec34bf2ccfcbd7efd8f7df5387c",
+      "8a2f8b3357fcea7d995edb50e26d79fbd5e5894d169caeec9c6c001acf1661e2"
+     ]
+    },
+    {
+     "tep": "game:HanChen_Data/il2cpp_data/Metadata/global-metadata.dat",
+     "sha256": [
+      "57b502477db67d479806d85878ee95c0560c66ad6f476f313b114c2304a12a29",
+      "61ba3cdb9e611f738ef4a8f8fe6a27c61d61c6e09177ffaa230449b77deb6402",
+      "ae4b059d777d710123cd9368c79c36bf1021b2101a1e483e35acb8c0ad4972bf"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game mô phỏng sinh tồn và buôn bán, lấy bối cảnh những ngày cuối cùng của nhà Hán ở Trung Quốc. Bạn sống trong vai một người dân thường giữa thời loạn lạc, cùng những người quen vượt qua tháng ngày khó khăn và giữ ấm cho nhau.",
+   "nha_phat_trien": "Lanting Technology",
+   "nha_phat_hanh": "Lanting Technology",
+   "ngay_ra_mat": "21/01/2025",
+   "the_loai_steam": "Mô phỏng, Sinh tồn",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_912290456c8b423dc84a9524265f0f67f9181aba.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_53a2dd6015d96240e610c2e98d676e019482de1d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_6bc3924c2a5ce4b660d871a2e78358a27cf0ddf9.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_818f1ba6796700b4e5e61658635f03d9a0bb9ec6.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_10c24e5f3643237f92849c50361fac7dbd883467.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_7a77da9f5317a1b6ab38812e36a65acf575e8bcb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_d29e75933f4c42259a305761d14b2ce0b15cc138.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_912d102dccc7ebea0d615e715f010d2a1dd1569f.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_323c6abbd6d87f4e89fa8f65f6e4315738df9f01.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_912290456c8b423dc84a9524265f0f67f9181aba.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_53a2dd6015d96240e610c2e98d676e019482de1d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_6bc3924c2a5ce4b660d871a2e78358a27cf0ddf9.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_818f1ba6796700b4e5e61658635f03d9a0bb9ec6.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_10c24e5f3643237f92849c50361fac7dbd883467.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_7a77da9f5317a1b6ab38812e36a65acf575e8bcb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_d29e75933f4c42259a305761d14b2ce0b15cc138.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_912d102dccc7ebea0d615e715f010d2a1dd1569f.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_323c6abbd6d87f4e89fa8f65f6e4315738df9f01.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2078910/",
+   "web": ""
+  },
+  {
    "id": "house-of-legacy",
    "ten": "House of Legacy",
    "appid": 2503770,
@@ -1168,6 +1261,7 @@
     {
      "tep": "game:MoonSweepers_Data/resources.assets",
      "sha256": [
+      "020c865f23ef1f650f234cbc1bc9e9b3585d42bc4b72cd32eaa740253b16bb57",
       "56c74faacda04e3aed6b35d264abd8700a1c3b47bb4a3a78ee263565e50a329a",
       "05288707936ede56fba743ae79696fefdb6366713cc4e7e6dbc71600c9f0a19b"
      ]
