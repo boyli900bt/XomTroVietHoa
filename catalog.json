@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612111852",
+ "phien_ban_catalog": "202612151947",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -1286,6 +1286,64 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1866130/",
    "web": "https://screen-juice.com/"
+  },
+  {
+   "id": "slay-the-spire-2",
+   "ten": "Slay the Spire 2",
+   "appid": 2868840,
+   "ban": "1.0",
+   "ngay": "11/12/2026",
+   "the_loai": "Thẻ bài roguelike",
+   "mo_ta": "Dịch cả tên thẻ bài và di vật. Bản Việt hóa đè lên tiếng Nga (font tiếng Nga đủ dấu tiếng Việt).",
+   "dau_hieu": [
+    "SlayTheSpire2.exe"
+   ],
+   "thu_muc_steam": [
+    "Slay the Spire 2"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "mods/",
+     "den": "game:mods/"
+    }
+   ],
+   "sau_khi_cai": "Mở game, nếu game hỏi nạp mod (Load mods) thì chọn Đồng ý. Ở menu chính vào Settings > Language, chọn \"Русский\" (tiếng Nga).",
+   "phien_ban_game": "0.114.0",
+   "build_steam": "",
+   "tai": {
+    "file": "SlayTheSpire2_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/SlayTheSpire2_VietHoa.zip",
+    "sha256": "daf4f9e45cf34218998c3a220a7618637be28977e85f02539ed91def0d181903",
+    "size": 178986
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/142685c713492a21940cf2c01e50f85aca5780c8/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Phần tiếp theo của game thẻ bài roguelike nổi tiếng. Xây một bộ bài của riêng bạn, đối đầu với những sinh vật kỳ quái và tìm những di vật mang sức mạnh khủng khiếp trên đường leo tháp. Mỗi lần chơi là một con đường, một bộ bài và một cách thắng khác nhau.",
+   "nha_phat_trien": "Mega Crit",
+   "nha_phat_hanh": "Mega Crit",
+   "ngay_ra_mat": "05/03/2026",
+   "the_loai_steam": "Indie, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/c3db69efd984ef012ae85c5b426663720152f0a4/ss_c3db69efd984ef012ae85c5b426663720152f0a4.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0fdb2940c0d367a40b2be6433daf12e3634089cf/ss_0fdb2940c0d367a40b2be6433daf12e3634089cf.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/18e8bda7bc4cdb37b90e0e2ce546967cbec87076/ss_18e8bda7bc4cdb37b90e0e2ce546967cbec87076.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b/ss_0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/c3db69efd984ef012ae85c5b426663720152f0a4/ss_c3db69efd984ef012ae85c5b426663720152f0a4.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0fdb2940c0d367a40b2be6433daf12e3634089cf/ss_0fdb2940c0d367a40b2be6433daf12e3634089cf.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/18e8bda7bc4cdb37b90e0e2ce546967cbec87076/ss_18e8bda7bc4cdb37b90e0e2ce546967cbec87076.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b/ss_0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2868840/",
+   "web": "https://megacrit.com"
   },
   {
    "id": "spiritfall",
