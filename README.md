@@ -14,8 +14,33 @@ Launcher sẽ:
 
 Phần mềm diệt virus có thể báo nhầm vì launcher sửa file game. Hãy cho phép chạy nếu bạn tải từ đúng trang này.
 
+## Mã nguồn mở
+Toàn bộ mã nguồn launcher nằm trong thư mục [`launcher`](launcher), ai cũng đọc và kiểm tra được.
+
+Launcher chỉ làm những việc sau trên máy bạn:
+- đọc chỗ cài Steam trong registry (chỉ đọc, không ghi) để tìm game;
+- tải danh sách game và gói Việt hóa từ GitHub này, ảnh game từ Steam;
+- chép file Việt hóa vào thư mục game, sao lưu file gốc vào `%LOCALAPPDATA%\XomTroVietHoa`;
+- với vài game có trình cài riêng trong gói (ví dụ Kynseed), chạy trình cài đó;
+- nếu thư mục game cần quyền quản trị, hỏi bạn trước rồi mới chạy lại launcher bằng quyền quản trị;
+- mở trình duyệt khi bạn bấm link (Discord, trang game).
+
+Launcher không chạy ngầm, không tự khởi động cùng Windows, không thu thập thông tin của bạn.
+
+### Tự build exe từ mã nguồn
+Chỉ cần Windows và Python 3 (trình biên dịch C# có sẵn trong Windows, .NET Framework 4):
+
+```
+cd launcher
+python build.py --phathanh
+```
+
+File exe nằm ở `launcher\out\XomTroVietHoa.exe`.
+
 ## Báo lỗi, góp ý
 Discord: https://discord.gg/R8jsG7nxeh
 
 ## Ghi chú
 Các game thuộc về nhà phát triển và nhà phát hành của chúng. Đây là bản dịch của người hâm mộ, không bán, không thu phí.
+
+Mã nguồn launcher dùng giấy phép [MIT](LICENSE). Logo và hình ảnh của nhóm (thư mục `launcher\anh`) không nằm trong giấy phép này.
