@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612170229",
+ "phien_ban_catalog": "202612170230",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -460,7 +460,7 @@
    "mo_ta": "Cho bản PS4 CUSA00242 v1.47 chạy trên PC qua SanctuaryPort. Việt hóa giao diện, kỹ năng, trang bị, nhiệm vụ, hội thoại và phụ đề phim, font đủ dấu. Tên kỹ năng, trang bị, địa danh giữ tiếng Anh.",
    "anh": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3.jpg",
    "anh_doc": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_doc.jpg",
-   "anh_nen": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_nen.jpg",
+   "anh_nen": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_nen2.jpg",
    "dau_hieu": [
     "SanctuaryPort.exe"
    ],
@@ -476,10 +476,18 @@
    "phien_ban_game": "1.47",
    "build_steam": "",
    "anh_chup": [
-    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup1_nho.jpg"
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup1_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup2_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup3_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup4_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup5_nho.jpg"
    ],
    "anh_chup_lon": [
-    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup1.jpg"
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup1.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup2.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup3.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup4.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup5.jpg"
    ],
    "tai": {
     "file": "Diablo3_VietHoa.zip",
