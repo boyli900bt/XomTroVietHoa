@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612170227",
+ "phien_ban_catalog": "202612170229",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -475,6 +475,12 @@
    "sau_khi_cai": "Mở game, để ngôn ngữ English là có tiếng Việt. Khi chọn thư mục game, chọn thư mục có file SanctuaryPort.exe.",
    "phien_ban_game": "1.47",
    "build_steam": "",
+   "anh_chup": [
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup1_nho.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup1.jpg"
+   ],
    "tai": {
     "file": "Diablo3_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Diablo3_VietHoa.zip",
