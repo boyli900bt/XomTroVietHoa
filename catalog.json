@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612171924",
+ "phien_ban_catalog": "202612171926",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -1643,10 +1643,10 @@
   {
    "id": "zelda-oot",
    "ten": "The Legend of Zelda: Ocarina of Time (Bản Switch 2 chạy qua Longshot)",
-   "ban": "1.1",
+   "ban": "1.0",
    "ngay": "17/12/2026",
    "the_loai": "Phiêu lưu hành động",
-   "mo_ta": "Cho bản làm lại Switch 2 chạy trên PC qua Longshot 4.1.0 (dạng mod ngôn ngữ). Việt hóa menu, vật phẩm, thoại NPC và cảnh phim, xưng hô theo lúc Link nhỏ/lớn, font tiêu đề Alegreya SC đủ dấu (bản 1.1: thay font tiêu đề bằng font miễn phí). Tên nhân vật, địa danh giữ tiếng Anh; Credits giữ nguyên.",
+   "mo_ta": "Cho bản làm lại Switch 2 chạy trên PC qua Longshot 4.1.0 (dạng mod ngôn ngữ). Việt hóa menu, vật phẩm, thoại NPC và cảnh phim, xưng hô theo lúc Link nhỏ/lớn, font tiêu đề Alegreya SC đủ dấu. Tên nhân vật, địa danh giữ tiếng Anh; Credits giữ nguyên.",
    "dau_hieu": [
     "data/profiles/default",
     "data/versions"
