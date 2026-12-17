@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612171926",
+ "phien_ban_catalog": "202612171927",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -1660,7 +1660,7 @@
     }
    ],
    "sau_khi_cai": "Khi chọn thư mục game, chọn thư mục Longshot có chứa thư mục data. Cài xong mở Longshot: Gameplay → Interface → Game language → Tiếng Việt (Xóm Trọ Việt Hóa), rồi khởi động lại game.",
-   "phien_ban_game": "Longshot 4.1.0",
+   "phien_ban_game": "4.1.0 (Longshot)",
    "build_steam": "",
    "anh": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot.jpg",
    "anh_doc": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_doc.jpg",
