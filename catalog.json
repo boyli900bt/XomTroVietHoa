@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612170240",
+ "phien_ban_catalog": "202612171901",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -1639,6 +1639,52 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1835240/",
    "web": "https://www.gentlegiantgames.com/"
+  },
+  {
+   "id": "zelda-oot",
+   "ten": "The Legend of Zelda: Ocarina of Time (Bản Switch 2 chạy qua Longshot)",
+   "ban": "1.0",
+   "ngay": "17/12/2026",
+   "the_loai": "Phiêu lưu hành động",
+   "mo_ta": "Cho bản làm lại Switch 2 chạy trên PC qua Longshot 4.1.0 (dạng mod ngôn ngữ). Việt hóa menu, vật phẩm, thoại NPC và cảnh phim, xưng hô theo lúc Link nhỏ/lớn, font tiêu đề đủ dấu. Tên nhân vật, địa danh giữ tiếng Anh; Credits giữ nguyên.",
+   "dau_hieu": [
+    "data/profiles/default",
+    "data/versions"
+   ],
+   "thu_muc_steam": [],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "xomtro-viethoa/",
+     "den": "game:data/profiles/default/mods/xomtro-viethoa/"
+    }
+   ],
+   "sau_khi_cai": "Khi chọn thư mục game, chọn thư mục Longshot có chứa thư mục data. Cài xong mở Longshot: Gameplay → Interface → Game language → Tiếng Việt (Xóm Trọ Việt Hóa), rồi khởi động lại game.",
+   "phien_ban_game": "Longshot 4.1.0",
+   "build_steam": "",
+   "anh": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot.jpg",
+   "anh_doc": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_doc.jpg",
+   "anh_nen": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_nen.jpg",
+   "anh_chup": [
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup1_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup2_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup3_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup4_nho.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup1.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup2.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup3.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup4.jpg"
+   ],
+   "tai": {
+    "file": "ZeldaOcarinaOfTime_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/ZeldaOcarinaOfTime_VietHoa.zip",
+    "sha256": "817d47ed111d50446d350768fee9a1319555d1be6adf92f44617898988b0406e",
+    "size": 1152245
+   },
+   "kiem": [],
+   "gioi_thieu": "Bản làm lại của Ocarina of Time trên Switch 2, đồ họa mới hoàn toàn. Bạn vào vai Link, lớn lên trong rừng Kokiri, du hành qua thời gian giữa lúc còn nhỏ và lúc trưởng thành để cứu Hyrule khỏi tay Ganondorf. Khám phá hầm ngục, giải đố, cưỡi ngựa Epona và thổi sáo Ocarina để mở ra những bí mật của vùng đất này."
   },
   {
    "id": "timberborn",
