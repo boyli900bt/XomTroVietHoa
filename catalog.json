@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612171901",
+ "phien_ban_catalog": "202612171924",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -1643,10 +1643,10 @@
   {
    "id": "zelda-oot",
    "ten": "The Legend of Zelda: Ocarina of Time (Bản Switch 2 chạy qua Longshot)",
-   "ban": "1.0",
+   "ban": "1.1",
    "ngay": "17/12/2026",
    "the_loai": "Phiêu lưu hành động",
-   "mo_ta": "Cho bản làm lại Switch 2 chạy trên PC qua Longshot 4.1.0 (dạng mod ngôn ngữ). Việt hóa menu, vật phẩm, thoại NPC và cảnh phim, xưng hô theo lúc Link nhỏ/lớn, font tiêu đề đủ dấu. Tên nhân vật, địa danh giữ tiếng Anh; Credits giữ nguyên.",
+   "mo_ta": "Cho bản làm lại Switch 2 chạy trên PC qua Longshot 4.1.0 (dạng mod ngôn ngữ). Việt hóa menu, vật phẩm, thoại NPC và cảnh phim, xưng hô theo lúc Link nhỏ/lớn, font tiêu đề Alegreya SC đủ dấu (bản 1.1: thay font tiêu đề bằng font miễn phí). Tên nhân vật, địa danh giữ tiếng Anh; Credits giữ nguyên.",
    "dau_hieu": [
     "data/profiles/default",
     "data/versions"
@@ -1680,8 +1680,8 @@
    "tai": {
     "file": "ZeldaOcarinaOfTime_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/ZeldaOcarinaOfTime_VietHoa.zip",
-    "sha256": "817d47ed111d50446d350768fee9a1319555d1be6adf92f44617898988b0406e",
-    "size": 1152245
+    "sha256": "0052e3671378e56e403031d9a00665e228413f9a94b14b8a3a083dd530b28a31",
+    "size": 1729058
    },
    "kiem": [],
    "gioi_thieu": "Bản làm lại của Ocarina of Time trên Switch 2, đồ họa mới hoàn toàn. Bạn vào vai Link, lớn lên trong rừng Kokiri, du hành qua thời gian giữa lúc còn nhỏ và lúc trưởng thành để cứu Hyrule khỏi tay Ganondorf. Khám phá hầm ngục, giải đố, cưỡi ngựa Epona và thổi sáo Ocarina để mở ra những bí mật của vùng đất này."
