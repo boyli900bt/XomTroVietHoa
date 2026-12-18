@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612171930",
+ "phien_ban_catalog": "202612181204",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -356,10 +356,10 @@
    "id": "crimson-desert",
    "ten": "Crimson Desert",
    "appid": 3321460,
-   "ban": "1.0",
-   "ngay": "",
+   "ban": "1.1",
+   "ngay": "18/12/2026",
    "the_loai": "Nhập vai thế giới mở",
-   "mo_ta": "223.419 dòng, font Be Vietnam Pro. Gói lớn (~260 MB).",
+   "mo_ta": "222.629 dòng (cập nhật sự kiện Lễ hội Mùa đông), font Be Vietnam Pro. Gói lớn (~245 MB).",
    "dau_hieu": [
     "0020/0.pamt",
     "bin64",
@@ -381,13 +381,13 @@
     }
    ],
    "sau_khi_cai": "Vào game, để ngôn ngữ English.",
-   "phien_ban_game": "2.07.00",
-   "build_steam": "27279318",
+   "phien_ban_game": "2.07.03",
+   "build_steam": "27471360",
    "tai": {
     "file": "CrimsonDesert_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CrimsonDesert_VietHoa.zip",
-    "sha256": "5312d307c04a08384af999dc9834f7c05063cd4006daf77e2139cd30553f7732",
-    "size": 263622607
+    "sha256": "fb2c35831a960f12e8a21e2eb32197d10595959e46a1f635034193c1a3051dc6",
+    "size": 255751249
    },
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/85f762166594b84330761c11d3106182634c882c/library_capsule.jpg",
@@ -396,26 +396,23 @@
     {
      "tep": "game:0020/0.pamt",
      "sha256": [
-      "d14053bba7f9dcb126d0dbdf90636204e3a1f2743c9be1ca79e4baf51042b03a",
-      "dd7251319f487e1ce707bea35940cddf9dd453da41cf6806ba717a2a1d080514",
-      "81b9807be9db48eace65468c35b18978ea7b5cf7d57cde6b892170d1b6eda5ac"
+      "e72da9348ec87d767c375623d0ab071291a61c9ce6df905c2a4ffca4c9e7f543",
+      "4470c4b3ae34b1b722cc03f3fcb9924462c2c509fe202644f48c522f1db67813"
      ]
     },
     {
      "tep": "game:0012/0.pamt",
      "sha256": [
-      "5f75844d84e41b14a5b73a0cf2e3916521b87a01480526a562c4b8c5fcf575c1",
-      "cc4a6cf246c43eef278e99140502bdba0ceecfdd3a997750884dda9eb0350c9a",
       "e7b88322f16e5cacebbfc2b937f1f8b9e0f09f55e9a0009dfbca91d60fff18a9",
-      "f2660f58c9260a0c91eb48ea0b23a48485d2b2171d08201643f1bf8ecdee0334"
+      "f840600a6915b62bb25a93c0afa9a455695a91212bd253904f214db7d59d5a9d",
+      "2c719ac95c723435681c0e3f460cf34715b329786039b275bcf201a4f58a1f56"
      ]
     },
     {
      "tep": "game:0020/0.paz",
      "sha256": [
-      "521d59de85b4098cb19d6b6cd8f0c6958e14ad67f4e6751149e4280a332ee8dc",
-      "8963233d900bd6e9f3007da993f1ec3223e528bef119ebb042a0e318b578fa95",
-      "709460891c1d680f45f22e0996903ae9f7095a3680a652f59d5b7de2129a3b51"
+      "67b21d474dc21c1874d04cce0070370f520d829e42193925539df8f39c58fa22",
+      "e95f3c92200529ed2961d82deeaba6dd80a080643b58d20a76276673794886bd"
      ]
     }
    ],
@@ -1388,7 +1385,7 @@
     "sha256": "e4aba1711fe293d377ce6203f6f17a0da76a9c7e042c682612cd3104a5b15d49",
     "size": 204715031
    },
-   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/41e1e802dfc069cc245b91043e451a2f9ffa80e3/header.jpg",
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/b11598a928ea1ac19bfa83eec2ab071a93ec7313/library_capsule.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/96be25d2fcd970087569af58184ede859f213256/library_hero.jpg",
    "kiem": [
