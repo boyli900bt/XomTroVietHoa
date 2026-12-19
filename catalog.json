@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612182006",
+ "phien_ban_catalog": "202612192226",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -964,6 +964,74 @@
    ],
    "link_steam": "https://store.steampowered.com/app/323190/",
    "web": "http://www.frostpunkgame.com/"
+  },
+  {
+   "id": "guns-of-eschaton",
+   "ten": "Guns of Eschaton",
+   "appid": 3734220,
+   "ban": "1.0",
+   "ngay": "19/12/2026",
+   "the_loai": "Bắn súng, soulslike",
+   "mo_ta": "Việt hóa đầy đủ (6.299 dòng), giữ tiếng Anh tên riêng, vũ khí và kỹ năng; giữ nguyên mục Cherokee Codex và font gốc. Dạng mod ~mods không sửa file gốc.",
+   "dau_hieu": [
+    "GunsOfEschaton.exe",
+    "DG/Content/Paks",
+    "DG/Binaries"
+   ],
+   "thu_muc_steam": [
+    "Guns of Eschaton"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "DG/",
+     "den": "game:DG/"
+    }
+   ],
+   "sau_khi_cai": "Vào game, chọn ngôn ngữ \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (vị trí English) là có tiếng Việt.",
+   "phien_ban_game": "",
+   "build_steam": "",
+   "tai": {
+    "file": "GunsOfEschaton_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/GunsOfEschaton_VietHoa.zip",
+    "sha256": "4a12887fef07ccd581102bb8d4bade6855ad3e2ec8383075b4f37b1466842b30",
+    "size": 471557
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/e2af117fbe358809b6c01677796c3e2ddc870912/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/7201ae3bd3f0a0e09b3cc2b5c63709066531aa82/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game bắn súng góc nhìn thứ nhất kiểu soulslike, kéo bạn vào miền Tây hậu tận thế đầy bụi, máu và kinh dị do Viktor Antonov thiết kế. Bạn phải quan sát kẻ địch, tính từng viên đạn, rồi tự tạo lối đánh riêng bằng thuốc súng và lời cầu nguyện. Chơi đơn hoặc phối hợp cùng bạn bè — thẳng tiến về phía Tây đi, tay súng, và chết cùng vùng đất này!",
+   "nha_phat_trien": "Eschatology Entertainment",
+   "nha_phat_hanh": "4Divinity",
+   "ngay_ra_mat": "07/12/2026",
+   "the_loai_steam": "Hành động, Nhập vai (RPG)",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/b108cb5ce57acfbddd990c48a3d5638bf925060b/ss_b108cb5ce57acfbddd990c48a3d5638bf925060b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f361d3f542b5a5cc2f61e9bfa27e4b8c7a6aa036/ss_f361d3f542b5a5cc2f61e9bfa27e4b8c7a6aa036.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/6f7c4522ded2cb7f191e87dfc8f558a6a1d77da5/ss_6f7c4522ded2cb7f191e87dfc8f558a6a1d77da5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/00277e230e9da35af31a4d8916a5d3f7feb4de81/ss_00277e230e9da35af31a4d8916a5d3f7feb4de81.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/b108cb5ce57acfbddd990c48a3d5638bf925060b/ss_b108cb5ce57acfbddd990c48a3d5638bf925060b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f361d3f542b5a5cc2f61e9bfa27e4b8c7a6aa036/ss_f361d3f542b5a5cc2f61e9bfa27e4b8c7a6aa036.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/6f7c4522ded2cb7f191e87dfc8f558a6a1d77da5/ss_6f7c4522ded2cb7f191e87dfc8f558a6a1d77da5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/00277e230e9da35af31a4d8916a5d3f7feb4de81/ss_00277e230e9da35af31a4d8916a5d3f7feb4de81.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/3734220/",
+   "web": "https://www.4divinity.com/gunsofeschaton"
   },
   {
    "id": "han-chen",
