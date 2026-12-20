@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612210107",
+ "phien_ban_catalog": "202612210220",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -1708,6 +1708,81 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/71646f42503d6d8ca24bcf3f4277533c6dfae8ff/ss_71646f42503d6d8ca24bcf3f4277533c6dfae8ff.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/4150720/",
+   "web": ""
+  },
+  {
+   "id": "realm-of-ink",
+   "ten": "Realm of Ink",
+   "appid": 2597080,
+   "ban": "1.0",
+   "ngay": "21/12/2026",
+   "the_loai": "Hành động roguelite",
+   "mo_ta": "Mặc Cảnh (墨境) — Việt hóa từ tiếng Trung gốc (12.610/12.663 dòng), giữ Hán Việt tên nhân vật/địa danh/kỹ năng/Mặc Bảo/Kỳ Trân, lời thoại tự nhiên. Font NotoSans đủ dấu.",
+   "dau_hieu": [
+    "Realm of Ink_Data",
+    "Realm of Ink.exe"
+   ],
+   "thu_muc_steam": [
+    "Realm of Ink"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Realm of Ink_Data/",
+     "den": "game:Realm of Ink_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào Settings > Languages, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (đè lên English).",
+   "phien_ban_game": "",
+   "build_steam": "27493945",
+   "tai": {
+    "file": "RealmOfInk_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/RealmOfInk_VietHoa.zip",
+    "sha256": "e04f28950545a4b1854debf4aab8627b79c9a3587387c9c9448fd99b85624159",
+    "size": 7530626
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/e8946a403605c4981d38cdbbb8da27343f972cd7/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Realm of Ink_Data/StreamingAssets/bansheegz_database.bytes",
+     "sha256": [
+      "467281022b8949e81f9c0bec26dcba0ee78edc45d6b7ee77f72b7914f5c575e1",
+      "6c910807d2d223042163e6726d615bed864c954598d850516e42914799f0dc20"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game hành động roguelite phong cách thủy mặc lấy cảm hứng từ Liêu Trai Chí Dị. Vào vai nữ hiệp Đan Chu truy đuổi hồ yêu trong thế giới tranh mực, dần khám phá sự thật rằng mình chỉ là một nhân vật bị định sẵn trong cuốn sách. Kết hợp hàng chục Mặc Bảo, Kỳ Trân và hình thái chiến đấu khác nhau để tự viết lại số phận.",
+   "nha_phat_trien": "Leap Studio",
+   "nha_phat_hanh": "4Divinity",
+   "ngay_ra_mat": "26/05/2026",
+   "the_loai_steam": "Hành động, Phiêu lưu, Indie, Nhập vai (RPG)",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/16c6530443c22c23ff16d79bcf1cca2b97ede5fa/ss_16c6530443c22c23ff16d79bcf1cca2b97ede5fa.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/391361ef47d2d8b8d50c1cdd24d89019d24822da/ss_391361ef47d2d8b8d50c1cdd24d89019d24822da.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/1f127d730f3a5603ba7e26f2cc8b5beb1553b2f5/ss_1f127d730f3a5603ba7e26f2cc8b5beb1553b2f5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/239abdf50fa965b77d4dad6bff6fb1739bd4c28a/ss_239abdf50fa965b77d4dad6bff6fb1739bd4c28a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/994fb1fd646505f650980aacdd3492aa3bab239c/ss_994fb1fd646505f650980aacdd3492aa3bab239c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/f5cd072bae14b46965534a3eef1c86f6c692de57/ss_f5cd072bae14b46965534a3eef1c86f6c692de57.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/ss_3db333e70e9dfbf3d7c65b14ab727f910f1119b9.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/5bd4eb269fca701ab8672b437df901b1bb0567fb/ss_5bd4eb269fca701ab8672b437df901b1bb0567fb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/ss_f669d7a9886544f6cd64e9f86e3660253cbb0c4d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/8d09bfbed03fc5f5509bf324e4eb04cdeb447ca7/ss_8d09bfbed03fc5f5509bf324e4eb04cdeb447ca7.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/16c6530443c22c23ff16d79bcf1cca2b97ede5fa/ss_16c6530443c22c23ff16d79bcf1cca2b97ede5fa.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/391361ef47d2d8b8d50c1cdd24d89019d24822da/ss_391361ef47d2d8b8d50c1cdd24d89019d24822da.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/1f127d730f3a5603ba7e26f2cc8b5beb1553b2f5/ss_1f127d730f3a5603ba7e26f2cc8b5beb1553b2f5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/239abdf50fa965b77d4dad6bff6fb1739bd4c28a/ss_239abdf50fa965b77d4dad6bff6fb1739bd4c28a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/994fb1fd646505f650980aacdd3492aa3bab239c/ss_994fb1fd646505f650980aacdd3492aa3bab239c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/f5cd072bae14b46965534a3eef1c86f6c692de57/ss_f5cd072bae14b46965534a3eef1c86f6c692de57.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/ss_3db333e70e9dfbf3d7c65b14ab727f910f1119b9.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/5bd4eb269fca701ab8672b437df901b1bb0567fb/ss_5bd4eb269fca701ab8672b437df901b1bb0567fb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/ss_f669d7a9886544f6cd64e9f86e3660253cbb0c4d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/8d09bfbed03fc5f5509bf324e4eb04cdeb447ca7/ss_8d09bfbed03fc5f5509bf324e4eb04cdeb447ca7.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2597080/",
    "web": ""
   },
   {
