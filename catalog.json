@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612192226",
+ "phien_ban_catalog": "202612210107",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -351,6 +351,73 @@
    ],
    "link_steam": "https://store.steampowered.com/app/949230/",
    "web": ""
+  },
+  {
+   "id": "citystate-metropolis",
+   "ten": "Citystate Metropolis",
+   "appid": 2828020,
+   "ban": "1.0",
+   "ngay": "21/12/2026",
+   "the_loai": "Xây thành phố",
+   "mo_ta": "Mod Việt hóa chính chủ của game (cài vào thư mục Mods), không sửa file game. Đã trau chuốt câu chữ và thống nhất thuật ngữ.",
+   "dau_hieu": [
+    "Citystate Metropolis.exe",
+    "Citystate Metropolis_Data/Managed"
+   ],
+   "thu_muc_steam": [
+    "Citystate Metropolis"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Xom Tro Viet Hoa/",
+     "den": "locallow:Andy Sztark/Citystate Metropolis/Mods/Xom Tro Viet Hoa/"
+    }
+   ],
+   "sau_khi_cai": "Mở game là có tiếng Việt (để ngôn ngữ English). Nếu game hỏi về mod có chứa mã (Contains code) thì cứ để bật.",
+   "phien_ban_game": "Early Access v1.2",
+   "build_steam": "",
+   "tai": {
+    "file": "CitystateMetropolis_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CitystateMetropolis_VietHoa.zip",
+    "sha256": "474333cb173113ffee4157632832d0c762de19dfe28602f6927febced865f601",
+    "size": 84214
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/ff1991f541f1146276e1770d1a170b1cd1ca5c93/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/bf23e66af681cc7a908cee3d897d62e2ec0fc299/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game xây dựng thành phố sáng tạo, không giới hạn: từ thị trấn nhỏ bền vững đến đại đô thị tương lai. Tòa nhà tự sinh theo quy trình, quy hoạch không bó theo lưới ô vuông và bộ công cụ chỉnh sửa mạnh tay giúp bạn tùy biến mọi thứ. Thành phố là của bạn.",
+   "nha_phat_trien": "Andy Sztark",
+   "nha_phat_hanh": "Andy Sztark",
+   "ngay_ra_mat": "10/12/2026",
+   "the_loai_steam": "Đơn giản, Indie, Mô phỏng, Chiến thuật, Chơi miễn phí",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/965579be65a4139c7b7330be55606f1ce4fcacb9/ss_965579be65a4139c7b7330be55606f1ce4fcacb9.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/c8278470f0ff5a2c514e2bbf5cd2cdcfc5028bb2/ss_c8278470f0ff5a2c514e2bbf5cd2cdcfc5028bb2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/c1fe569c25236780f5e01f06b3705f730a7a5996/ss_c1fe569c25236780f5e01f06b3705f730a7a5996.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/bd1df5a57be6e82ed8e3bc6f7fcb788bd1fadabb/ss_bd1df5a57be6e82ed8e3bc6f7fcb788bd1fadabb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/f8c5b8b038cf12a442f7056f16cf5510c2dd785e/ss_f8c5b8b038cf12a442f7056f16cf5510c2dd785e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/e255b7abc67d7d9e5b6af3c262409f062b768161/ss_e255b7abc67d7d9e5b6af3c262409f062b768161.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/b463c27fefa0b60cf17a8d52650d0b01b4115672/ss_b463c27fefa0b60cf17a8d52650d0b01b4115672.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/466f1c6bf11dc74ecfa0eaa7773d360febfda94c/ss_466f1c6bf11dc74ecfa0eaa7773d360febfda94c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/f33cf290a7c5903bc6ffe109f0bee2e2089e9eb1/ss_f33cf290a7c5903bc6ffe109f0bee2e2089e9eb1.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/cb9c1136c595f1929213b999c7566756eeb2bd45/ss_cb9c1136c595f1929213b999c7566756eeb2bd45.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/965579be65a4139c7b7330be55606f1ce4fcacb9/ss_965579be65a4139c7b7330be55606f1ce4fcacb9.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/c8278470f0ff5a2c514e2bbf5cd2cdcfc5028bb2/ss_c8278470f0ff5a2c514e2bbf5cd2cdcfc5028bb2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/c1fe569c25236780f5e01f06b3705f730a7a5996/ss_c1fe569c25236780f5e01f06b3705f730a7a5996.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/bd1df5a57be6e82ed8e3bc6f7fcb788bd1fadabb/ss_bd1df5a57be6e82ed8e3bc6f7fcb788bd1fadabb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/f8c5b8b038cf12a442f7056f16cf5510c2dd785e/ss_f8c5b8b038cf12a442f7056f16cf5510c2dd785e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/e255b7abc67d7d9e5b6af3c262409f062b768161/ss_e255b7abc67d7d9e5b6af3c262409f062b768161.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/b463c27fefa0b60cf17a8d52650d0b01b4115672/ss_b463c27fefa0b60cf17a8d52650d0b01b4115672.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/466f1c6bf11dc74ecfa0eaa7773d360febfda94c/ss_466f1c6bf11dc74ecfa0eaa7773d360febfda94c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/f33cf290a7c5903bc6ffe109f0bee2e2089e9eb1/ss_f33cf290a7c5903bc6ffe109f0bee2e2089e9eb1.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/cb9c1136c595f1929213b999c7566756eeb2bd45/ss_cb9c1136c595f1929213b999c7566756eeb2bd45.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2828020/",
+   "web": "https://www.citystategame.com"
   },
   {
    "id": "crimson-desert",
