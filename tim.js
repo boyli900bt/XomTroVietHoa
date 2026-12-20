@@ -1,0 +1,95 @@
+const XT_GAME = [{"id": "alchemy-factory", "ten": "Alchemy Factory", "phu": "Tự động hóa", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/aac08735e85a10978fb8f49e0e841e739bf654e0/library_600x900.jpg"}, {"id": "blazblue-entropy-effect", "ten": "BlazBlue Entropy Effect", "phu": "Hành động", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/fe242e88c41d7425c5269d4f5e49d5eebe82565d/library_capsule.jpg"}, {"id": "bloody-spell", "ten": "Bloody Spell", "phu": "Hành động", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/library_600x900.jpg"}, {"id": "captain-of-industry", "ten": "Captain of Industry", "phu": "Tự động hóa", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/f8b1e81fa610b51bab5f2c57a2b87ecabec92945/library_capsule.jpg"}, {"id": "cities-skylines-2", "ten": "Cities: Skylines II", "phu": "Xây thành phố", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/library_600x900.jpg"}, {"id": "crimson-desert", "ten": "Crimson Desert", "phu": "Nhập vai thế giới mở", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/85f762166594b84330761c11d3106182634c882c/library_capsule.jpg"}, {"id": "diablo-3", "ten": "Diablo 3 Ultimate Evil Edition", "phu": "Bản Port PS4 · Nhập vai hành động", "anh": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_doc.jpg"}, {"id": "dinghai", "ten": "Dinghai: The Ocean Pillar", "phu": "Hành động", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/f014a8ebd1b365c20bd8538102f811e2744a8ca3/library_capsule.jpg"}, {"id": "dressmaker", "ten": "Dressmaker", "phu": "Mô phỏng", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/6182ce74d95456b557ef361a78866173dc157b58/library_capsule.jpg"}, {"id": "dumpster-gang", "ten": "Dumpster Gang", "phu": "Hành động", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/e369314d4800a6210b766c6ff60c5d53fb232df9/library_capsule.jpg"}, {"id": "dyson-sphere-program", "ten": "Dyson Sphere Program", "phu": "Tự động hóa", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/library_600x900.jpg"}, {"id": "fields-of-mistria", "ten": "Fields of Mistria", "phu": "Nông trại", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/382c0b0cca3c106195c81eb9e04097175b7e8af7/library_600x900.jpg"}, {"id": "frostpunk", "ten": "Frostpunk", "phu": "Sinh tồn, xây thành phố", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/library_600x900.jpg"}, {"id": "guns-of-eschaton", "ten": "Guns of Eschaton", "phu": "Bắn súng, soulslike", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/e2af117fbe358809b6c01677796c3e2ddc870912/library_capsule.jpg"}, {"id": "han-chen", "ten": "Han Chen", "phu": "汉尘：腐草为萤 · Mô phỏng, sinh tồn", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/91031900e6e68976abcdd27b978d362948068697/library_600x900.jpg"}, {"id": "hollow-knight-silksong", "ten": "Hollow Knight: Silksong", "phu": "Hành động, phiêu lưu", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/5a63944159e3d0bf21246b87faaaf87bed08ce36/library_capsule.jpg"}, {"id": "house-of-legacy", "ten": "House of Legacy", "phu": "Mô phỏng gia tộc", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/2f847a5213d5d8a05e231f5cbcaad44477841613/library_600x900.jpg"}, {"id": "kynseed", "ten": "Kynseed", "phu": "Nông trại, phiêu lưu", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/library_600x900.jpg"}, {"id": "lightyear-frontier", "ten": "Lightyear Frontier", "phu": "Nông trại, khám phá", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/2d800bfcb05d3902fc42cfe42b4fbd89be9b4dbe/library_capsule.jpg"}, {"id": "moon-sweepers", "ten": "Moon Sweepers", "phu": "Hợp tác", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/b11598a928ea1ac19bfa83eec2ab071a93ec7313/library_capsule.jpg"}, {"id": "morbid-metal", "ten": "Morbid Metal", "phu": "Hành động", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/bf0282b510d66439d9bb30db430949dfc7a3f8c8/library_600x900.jpg"}, {"id": "pukey-goddess-shot-trick", "ten": "PUKEY GODDESS SHOT TRICK", "phu": "Drunken Goddess Reflux · Thẻ bài, sinh tồn", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/2115f81764d926edd8bf36ad837495c2adce1f10/library_capsule.jpg"}, {"id": "slay-the-spire-2", "ten": "Slay the Spire 2", "phu": "Thẻ bài roguelike", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg"}, {"id": "spiritfall", "ten": "Spiritfall", "phu": "Hành động roguelite", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/library_600x900.jpg"}, {"id": "zelda-oot", "ten": "The Legend of Zelda: Ocarina of Time", "phu": "Bản Switch 2 chạy qua Longshot · Phiêu lưu hành động", "anh": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_doc.jpg"}, {"id": "timberborn", "ten": "Timberborn", "phu": "Xây thành phố", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/e1e203d598f5a7d5fb77c9d3994e7d6cd5998d00/library_capsule.jpg"}, {"id": "transport-fever-3", "ten": "Transport Fever 3", "phu": "Mô phỏng giao thông", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/b3b1e8be4d304f9c8405fd942edb6f91c049db16/library_600x900.jpg"}, {"id": "warriors-orochi-4-ultimate", "ten": "Warriors Orochi 4 Ultimate", "phu": "Hành động", "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/library_600x900.jpg"}];
+// O tim game: go chu thi so danh sach duoi o, Enter moi loc luoi "Tat ca game" o trang chu.
+// tao_web.py ghi danh sach game (const XT_GAME) vao dau file nay khi dung web.
+{
+const goc = new URL('.', document.currentScript.src).href;
+const gon = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const kho = XT_GAME.map(g => ({...g, t: gon(g.ten), k: gon(g.ten + ' ' + g.phu)}));
+const tim = chu => {
+  const q = gon(chu);
+  if (!q) return [];
+  const tu = q.split(' ');
+  // ten bat dau bang chu go > co tu bat dau bang chu go > chu nam trong ten > khop the loai
+  const hang = g => g.t.startsWith(q) ? 0 : (' ' + g.t).includes(' ' + q) ? 1 : tu.every(w => g.t.includes(w)) ? 2 : tu.every(w => g.k.includes(w)) ? 3 : 9;
+  return kho.map(g => [hang(g), g]).filter(x => x[0] < 9).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+};
+
+const luoi = document.getElementById('luoi'), khu = document.getElementById('game');
+const cacO = [...document.querySelectorAll('input[type=search]')];
+const loc = chu => {
+  const co = new Set(tim(chu).map(g => g.id)), dang = !!gon(chu);
+  let n = 0;
+  for (const x of luoi.children) { x.hidden = dang && !co.has(x.dataset.id); n += !x.hidden; }
+  document.getElementById('trong').hidden = n > 0;
+  document.getElementById('so').textContent = dang ? n + ' game' : '';
+  khu.classList.toggle('dang-loc', dang);   // giu chieu cao de trang khong bi giat khi luoi ngan lai
+  cacO.forEach(o => o.value = chu);
+};
+const the = (ten, lop, chu) => { const x = document.createElement(ten); if (lop) x.className = lop; if (chu) x.textContent = chu; return x; };
+
+cacO.forEach((o, so) => {
+  const hop = the('div', 'goi-y'), ds = the('div'), nut = the('button', '', 'Enter để tìm kiếm');
+  hop.hidden = true; ds.id = 'goi-y-' + so; ds.setAttribute('role', 'listbox'); ds.setAttribute('aria-label', 'Game gợi ý'); nut.type = 'button';
+  hop.append(ds, nut); o.after(hop);
+  o.setAttribute('role', 'combobox'); o.setAttribute('aria-autocomplete', 'list'); o.setAttribute('aria-controls', ds.id);
+  let chon = -1;
+  const dong = () => { hop.hidden = true; chon = -1; o.setAttribute('aria-expanded', 'false'); o.removeAttribute('aria-activedescendant'); };
+  const danh = i => {
+    const a = ds.querySelectorAll('a');
+    chon = i;
+    a.forEach((x, j) => x.setAttribute('aria-selected', j === i));
+    if (a[i]) { o.setAttribute('aria-activedescendant', a[i].id); ds.scrollTop = Math.max(Math.min(ds.scrollTop, a[i].offsetTop), a[i].offsetTop + a[i].offsetHeight - ds.clientHeight); }
+    else o.removeAttribute('aria-activedescendant');
+  };
+  const mo = () => {
+    if (!gon(o.value)) return dong();
+    const kq = tim(o.value).slice(0, 6);
+    ds.replaceChildren(...kq.map((g, i) => {
+      const a = the('a'), anh = the('img'), chu = the('span');
+      a.href = goc + 'viet-hoa/' + g.id + '/'; a.id = ds.id + '-' + i; a.tabIndex = -1; a.setAttribute('role', 'option');
+      anh.src = g.anh; anh.alt = ''; anh.width = 46; anh.height = 69;
+      chu.append(the('b', '', g.ten), the('small', '', g.phu)); a.append(anh, chu);
+      return a;
+    }));
+    if (!kq.length) ds.append(the('p', '', 'Chưa có bản Việt hóa cho game này.'));
+    nut.hidden = !kq.length;
+    ds.scrollTop = 0; hop.hidden = false; o.setAttribute('aria-expanded', 'true'); danh(-1);
+  };
+  const xem = () => {
+    const chu = o.value.trim();
+    dong();
+    if (!luoi) { location.href = goc + (chu ? '?tim=' + encodeURIComponent(chu) : '') + '#game'; return; }
+    loc(chu); khu.scrollIntoView();
+  };
+  dong();
+  o.addEventListener('input', () => { if (luoi && !o.value) loc(''); mo(); });
+  o.addEventListener('focus', mo);
+  o.addEventListener('keydown', v => {
+    if (v.isComposing) return;
+    const a = ds.querySelectorAll('a');
+    if (v.key === 'Enter') { v.preventDefault(); if (!hop.hidden && a[chon]) a[chon].click(); else xem(); }
+    else if (v.key === 'Escape' && !hop.hidden) { v.preventDefault(); dong(); }
+    else if ((v.key === 'ArrowDown' || v.key === 'ArrowUp') && a.length) {
+      v.preventDefault();
+      if (hop.hidden) mo();
+      else danh(v.key === 'ArrowDown' ? (chon + 1) % a.length : (chon <= 0 ? a.length : chon) - 1);
+    }
+  });
+  nut.addEventListener('click', xem);
+  hop.addEventListener('mousedown', v => v.preventDefault());   // bam vao danh sach khong lam o tim mat tieu diem
+  o.addEventListener('blur', dong);
+  if (o.form) o.form.addEventListener('submit', v => { v.preventDefault(); xem(); });
+});
+
+if (luoi) {
+  // sap xep "Tat ca game": khong co ngay / so nguoi choi thi nam cuoi, giu thu tu ten
+  const goc_ten = [...luoi.children], cac = [...document.querySelectorAll('.xep button')];
+  cac.forEach(n => n.addEventListener('click', () => {
+    const k = n.dataset.xep;
+    luoi.append(...(k === 'ten' ? goc_ten : [...goc_ten].sort((a, b) => b.dataset[k] - a.dataset[k])));
+    cac.forEach(x => x.setAttribute('aria-pressed', x === n));
+  }));
+  const chu = new URLSearchParams(location.search).get('tim') || '';
+  if (chu.trim()) { loc(chu.trim()); khu.scrollIntoView(); }
+}
+}
