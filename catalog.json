@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612210223",
+ "phien_ban_catalog": "202612212001",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -1784,6 +1784,81 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2597080/",
    "web": ""
+  },
+  {
+   "id": "sandcastle",
+   "ten": "Sandcastle",
+   "appid": 3216520,
+   "ban": "1.0",
+   "ngay": "21/12/2026",
+   "the_loai": "Mô phỏng, thư giãn",
+   "mo_ta": "Bản Việt hóa Sandcastle miễn phí, dịch đầy đủ giao diện, vật phẩm, mục tiêu, hướng dẫn và 16 mẩu nhật ký trong chai. Dùng font gốc đủ dấu Việt rõ nét, cài và gỡ chỉ với một nút.",
+   "dau_hieu": [
+    "Sandcastle_Data",
+    "Sandcastle.exe"
+   ],
+   "thu_muc_steam": [
+    "Sandcastle"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Sandcastle_Data/",
+     "den": "game:Sandcastle_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào game là có tiếng Việt luôn (đã đè lên English). Trong Cài đặt > Ngôn ngữ hiển thị \"Tiếng Việt (Xóm Trọ Việt Hóa)\".",
+   "phien_ban_game": "",
+   "build_steam": "",
+   "tai": {
+    "file": "Sandcastle_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Sandcastle_VietHoa.zip",
+    "sha256": "5c87b1fcbdb723a72a3e773897b54c7d5a7e70811c2a56efd1e1a3bd58362f95",
+    "size": 47491776
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/32a096d34be1472a135bf1cf2dfd60d1660f8f4a/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/5e1426c06e5e9f399abfcd73cee0fb5bc3c7fd02/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/75e98837900dd4f2596f3baf3e8519b91a7f6c69/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Sandcastle_Data/sharedassets0.assets",
+     "sha256": [
+      "69dcfc025985d0340de9ea149daf0366d6df1652b99349421f5d2a4e4d067dab",
+      "bd3079120173ba0b4aa10015d000dd41cb190005e78234182ad366b5df4461fa"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game mô phỏng xây lâu đài cát thư giãn trên bờ biển nhiệt đới đầy nắng. Tự tay đào hào, dựng tháp và tường thành, rồi trang trí bằng gỗ trôi, sỏi đá, vỏ sò và rong biển. Sóng vỗ nhẹ nhàng, thủy triều êm dịu và bảng màu ấm áp biến mỗi lần xây dựng thành một phút giây yên bình.",
+   "nha_phat_trien": "Bubblebird Studio",
+   "nha_phat_hanh": "Future Friends Games",
+   "ngay_ra_mat": "15/12/2026",
+   "the_loai_steam": "Đơn giản, Indie, Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/405c05941c64dc93e574064e2dae1c061f9c51ef/ss_405c05941c64dc93e574064e2dae1c061f9c51ef.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/09e2e028b7a1d9a4b5540cf121534dfeead1885b/ss_09e2e028b7a1d9a4b5540cf121534dfeead1885b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/c3e7475233b1980adef0fa4d95c8eb7b98623670/ss_c3e7475233b1980adef0fa4d95c8eb7b98623670.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/8b551a2509013d896d218a8fb728c94fe23bc99c/ss_8b551a2509013d896d218a8fb728c94fe23bc99c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/ebb58738f532601419962284488620eb1cce5b8b/ss_ebb58738f532601419962284488620eb1cce5b8b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/9749688d626884660fff7ed3f5f76624699f9206/ss_9749688d626884660fff7ed3f5f76624699f9206.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/3ecb52d5aba7c31964a1d8f760e9b6f21afd7f50/ss_3ecb52d5aba7c31964a1d8f760e9b6f21afd7f50.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7b0555eaa1e9847555e063694ed9addc9afd0a12/ss_7b0555eaa1e9847555e063694ed9addc9afd0a12.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7a5746de462373bf2565d25e27f0c1204eb462eb/ss_7a5746de462373bf2565d25e27f0c1204eb462eb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/4c754b1544209e5b719780712dc8b603b45a9343/ss_4c754b1544209e5b719780712dc8b603b45a9343.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/405c05941c64dc93e574064e2dae1c061f9c51ef/ss_405c05941c64dc93e574064e2dae1c061f9c51ef.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/09e2e028b7a1d9a4b5540cf121534dfeead1885b/ss_09e2e028b7a1d9a4b5540cf121534dfeead1885b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/c3e7475233b1980adef0fa4d95c8eb7b98623670/ss_c3e7475233b1980adef0fa4d95c8eb7b98623670.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/8b551a2509013d896d218a8fb728c94fe23bc99c/ss_8b551a2509013d896d218a8fb728c94fe23bc99c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/ebb58738f532601419962284488620eb1cce5b8b/ss_ebb58738f532601419962284488620eb1cce5b8b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/9749688d626884660fff7ed3f5f76624699f9206/ss_9749688d626884660fff7ed3f5f76624699f9206.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/3ecb52d5aba7c31964a1d8f760e9b6f21afd7f50/ss_3ecb52d5aba7c31964a1d8f760e9b6f21afd7f50.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7b0555eaa1e9847555e063694ed9addc9afd0a12/ss_7b0555eaa1e9847555e063694ed9addc9afd0a12.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7a5746de462373bf2565d25e27f0c1204eb462eb/ss_7a5746de462373bf2565d25e27f0c1204eb462eb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/4c754b1544209e5b719780712dc8b603b45a9343/ss_4c754b1544209e5b719780712dc8b603b45a9343.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/3216520/",
+   "web": "https://sandcastlegame.com/"
   },
   {
    "id": "slay-the-spire-2",
