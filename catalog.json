@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612212001",
+ "phien_ban_catalog": "202612220122",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -1917,6 +1917,88 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2868840/",
    "web": "https://megacrit.com"
+  },
+  {
+   "id": "slime-rancher",
+   "ten": "Slime Rancher",
+   "appid": 433340,
+   "ban": "1.0",
+   "ngay": "22/12/2026",
+   "the_loai": "Mô phỏng, phiêu lưu",
+   "mo_ta": "Bản Việt hóa Slime Rancher v1.4.4 miễn phí (2.640 dòng): giao diện, Slimepedia, StarMail, Range Exchange, nhật ký Hobson và thành tựu. Dùng font OpenSans-Semibold đủ dấu Việt sắc nét, giữ nguyên tên riêng tiếng Anh, cài và gỡ chỉ với một nút.",
+   "dau_hieu": [
+    "SlimeRancher_Data",
+    "SlimeRancher.exe"
+   ],
+   "thu_muc_steam": [
+    "Slime Rancher"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "SlimeRancher_Data/",
+     "den": "game:SlimeRancher_Data/"
+    }
+   ],
+   "sau_khi_cai": "Mở game là có tiếng Việt luôn (đã đè lên English). Trong Tùy chọn > Ngôn ngữ hiển thị \"Tiếng Việt (Xóm Trọ Việt Hóa)\".",
+   "phien_ban_game": "1.4.4",
+   "build_steam": "",
+   "tai": {
+    "file": "SlimeRancher_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/SlimeRancher_VietHoa.zip",
+    "sha256": "b5f7b39656f2edbe689a6fe771ea942bfc1a4d1c98920c05904fd997a070d440",
+    "size": 28703499
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:SlimeRancher_Data/sharedassets0.assets",
+     "sha256": [
+      "b968072823b93534119b820e097d429250984cfd5b902a9e6e590ea4509cc7d1",
+      "39becff4e4be65cfbd3efe71c7a1560512c92f041b1b77107f57fca85975dc42"
+     ]
+    },
+    {
+     "tep": "game:SlimeRancher_Data/resources.assets",
+     "sha256": [
+      "1a1a952d2c0475cd7668f64bd1ccdeb68588d0f783024682060c5c08464df58f",
+      "54773b4d11d40735b8ac4aff7714cf5e7119da8eefbb563b30d4f50134daa726"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game phiêu lưu nông trại góc nhìn thứ nhất đầy màu sắc và thư giãn. Bạn vào vai Beatrix LeBeau, một cô chủ trại trẻ chuyển tới hành tinh xa xôi Far, Far Range để bắt, nuôi và chăm sóc hàng chục loài slime đáng yêu bằng chiếc Vacpack đa năng. Trồng trọt, chăn gà, thu hoạch Plort đem bán kiếm tiền mở rộng trang trại, khám phá các vùng đất bí ẩn và đọc những bức thư ấm áp gửi từ bạn bè lẫn người yêu cũ trên Trái Đất.",
+   "nha_phat_trien": "Monomi Park",
+   "nha_phat_hanh": "Monomi Park",
+   "ngay_ra_mat": "01/08/2017",
+   "the_loai_steam": "Hành động, Phiêu lưu, Indie, Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_5339a74c4563d40a1d8a5638db2a9ed59c5b883b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d0e6a30325a9f7ff4fb3d6ba344c4131bb5f98cb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_58bea16c1d3147c47b0b36cef82008b949c18d97.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e03a3526536a7da15dc1b89dc4e6285a87e8e2db.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d923566424cee1c6d82ccde7336b02057d3409fc.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_633faaacb74e2da5baa356e0f18f9f73e777c4d2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e43a384a5d5ab9bcb943423c1e264a54ce840c43.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d8956627f92cd7b2b17ea024ac0fcbbaad6bdeb7.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e1d6bd4263c77432a77a4e2daed6d46f7dd269ee.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_45ecc7441cfd2a3dcbbfb68fd25b57bc959717a9.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_5339a74c4563d40a1d8a5638db2a9ed59c5b883b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d0e6a30325a9f7ff4fb3d6ba344c4131bb5f98cb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_58bea16c1d3147c47b0b36cef82008b949c18d97.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e03a3526536a7da15dc1b89dc4e6285a87e8e2db.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d923566424cee1c6d82ccde7336b02057d3409fc.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_633faaacb74e2da5baa356e0f18f9f73e777c4d2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e43a384a5d5ab9bcb943423c1e264a54ce840c43.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d8956627f92cd7b2b17ea024ac0fcbbaad6bdeb7.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e1d6bd4263c77432a77a4e2daed6d46f7dd269ee.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_45ecc7441cfd2a3dcbbfb68fd25b57bc959717a9.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/433340/",
+   "web": "http://slimerancher.com"
   },
   {
    "id": "spiritfall",
