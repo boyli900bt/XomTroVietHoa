@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612221429",
+ "phien_ban_catalog": "202612222101",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -623,6 +623,79 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4542740/",
    "web": ""
+  },
+  {
+   "id": "dragon-ball-xenoverse-2",
+   "ten": "Dragon Ball Xenoverse 2",
+   "appid": 454650,
+   "ban": "1.0",
+   "ngay": "22/12/2026",
+   "the_loai": "Hành động nhập vai",
+   "mo_ta": "Dịch toàn bộ giao diện, kỹ năng, nhiệm vụ, thoại nhân vật và toàn bộ cutscene từ nguyên tác tiếng Nhật; giữ tên riêng tiếng Anh, xưng hô đúng manga/anime, kèm font tiếng Việt đầy đủ dấu (chỉ dùng chơi Offline).",
+   "dau_hieu": [
+    "bin/DBXV2.exe",
+    "cpk/data2.cpk"
+   ],
+   "thu_muc_steam": [
+    "DB Xenoverse 2",
+    "DRAGON BALL XENOVERSE 2"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "cpk/",
+     "den": "game:cpk/"
+    },
+    {
+     "kieu": "chep",
+     "tu": "bin/",
+     "den": "game:bin/"
+    }
+   ],
+   "sau_khi_cai": "Chạy game bằng bin\\DBXV2.exe (chơi Offline, không bật EasyAntiCheat), để ngôn ngữ English là có tiếng Việt đầy đủ dấu.",
+   "phien_ban_game": "1.26 / 1.27 (Offline)",
+   "build_steam": "",
+   "tai": {
+    "file": "DragonBallXenoverse2_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/DragonBallXenoverse2_VietHoa.zip",
+    "sha256": "3d72b37db67e75ba5c1f209407e08ce4774ed63d490110174e6674f762774b2e",
+    "size": 10667037
+   },
+   "anh": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:cpk/data2.cpk",
+     "sha256": [
+      "864f717a99fcf8fab4bcf3a7866f97638b5bcc00f22908768c0c77b58d16c721",
+      "969d0ba42119b62172417f051a31f77f9f88a2692d10c6c8549b509e5bd5c4d0"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game hành động nhập vai đối kháng lấy bối cảnh vũ trụ Dragon Ball quen thuộc. Bạn tự tạo chiến binh Time Patroller của riêng mình, đặt chân tới Conton City và du hành xuyên thời gian để ngăn chặn những kẻ âm mưu bẻ cong lịch sử. Tập luyện cùng Goku, Vegeta, Piccolo hay Frieza, học hàng trăm tuyệt kỹ kinh điển như Kamehameha, Special Beam Cannon và sát cánh trong những trận chiến rực lửa.",
+   "nha_phat_trien": "QLOC, Dimps Corporation",
+   "nha_phat_hanh": "Bandai Namco Entertainment",
+   "ngay_ra_mat": "Oct 27, 2016",
+   "the_loai_steam": "Hành động, Phiêu lưu, Đơn giản, Nhiều người chơi",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_d38e04f3f4278fb2bf0dd5be4587d1577f8e53a0.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_412fe476f8d59c6d6c6b2b8da97f2ea4fd4b5356.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_1bc6848427f580686e56fc659c937ea108beef51.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_e1cf234b04a51d0ce3167042393a8c31d39925bb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_3c46d9e3c3c853a2543c0fb54ba06bc3c6a9750d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_2369b7e77769e9fc8a7312cb5a3167df67b2c869.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_d38e04f3f4278fb2bf0dd5be4587d1577f8e53a0.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_412fe476f8d59c6d6c6b2b8da97f2ea4fd4b5356.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_1bc6848427f580686e56fc659c937ea108beef51.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_e1cf234b04a51d0ce3167042393a8c31d39925bb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_3c46d9e3c3c853a2543c0fb54ba06bc3c6a9750d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_2369b7e77769e9fc8a7312cb5a3167df67b2c869.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/454650/",
+   "web": "http://www.dragonballxenoverse2.com/"
   },
   {
    "id": "dressmaker",
