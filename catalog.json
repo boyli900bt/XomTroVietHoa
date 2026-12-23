@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612240131",
+ "phien_ban_catalog": "202612240133",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -96,7 +96,7 @@
     }
    ],
    "sau_khi_cai": "Vào game, chọn ngôn ngữ English là có tiếng Việt.",
-   "phien_ban_game": "",
+   "phien_ban_game": "1.1.5024",
    "build_steam": "",
    "tai": {
     "file": "AlchemyFactory_VietHoa.zip",
@@ -867,7 +867,7 @@
     }
    ],
    "sau_khi_cai": "Để ngôn ngữ English là có tiếng Việt.",
-   "phien_ban_game": "",
+   "phien_ban_game": "1.0",
    "build_steam": "",
    "tai": {
     "file": "DumpsterGang_VietHoa.zip",
@@ -1196,7 +1196,7 @@
     }
    ],
    "sau_khi_cai": "Vào game, chọn ngôn ngữ \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (vị trí English) là có tiếng Việt.",
-   "phien_ban_game": "",
+   "phien_ban_game": "1.0.3.3",
    "build_steam": "",
    "tai": {
     "file": "GunsOfEschaton_VietHoa.zip",
