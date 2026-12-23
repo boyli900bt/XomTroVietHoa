@@ -1,0 +1,29 @@
+name: Build launcher
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'launcher/**'
+      - '.github/workflows/build-launcher.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build XomTroVietHoa.exe
+        working-directory: launcher
+        run: python -I build.py --phathanh
+      - name: SHA256
+        shell: pwsh
+        run: Get-FileHash launcher/out/XomTroVietHoa.exe -Algorithm SHA256 | Format-List
+      - uses: actions/upload-artifact@v7
+        with:
+          name: XomTroVietHoa-unsigned
+          path: launcher/out/XomTroVietHoa.exe
+          if-no-files-found: error
