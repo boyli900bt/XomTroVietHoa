@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612232059",
+ "phien_ban_catalog": "202612232236",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -728,7 +728,7 @@
     "sha256": "3d72b37db67e75ba5c1f209407e08ce4774ed63d490110174e6674f762774b2e",
     "size": 10667037
    },
-   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
+   "anh": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_hero.jpg",
    "kiem": [
@@ -1855,10 +1855,10 @@
    "id": "realm-of-ink",
    "ten": "Realm of Ink",
    "appid": 2597080,
-   "ban": "1.0",
-   "ngay": "21/12/2026",
+   "ban": "1.1",
+   "ngay": "23/12/2026",
    "the_loai": "Hành động roguelite",
-   "mo_ta": "Bản Việt hóa Realm of Ink (Mặc Cảnh) miễn phí, dịch đầy đủ giao diện, kỹ năng, vật phẩm và cốt truyện từ tiếng Trung gốc. Font tiếng Việt rõ nét, cài và gỡ chỉ với một nút.",
+   "mo_ta": "Bản Việt hóa Realm of Ink (Mặc Cảnh) miễn phí, dịch 100% giao diện, kỹ năng, vật phẩm và cốt truyện từ tiếng Trung gốc (cập nhật cho bản game mới nhất). Font tiếng Việt rõ nét, cài và gỡ chỉ với một nút.",
    "dau_hieu": [
     "Realm of Ink_Data",
     "Realm of Ink.exe"
@@ -1879,8 +1879,8 @@
    "tai": {
     "file": "RealmOfInk_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/RealmOfInk_VietHoa.zip",
-    "sha256": "e04f28950545a4b1854debf4aab8627b79c9a3587387c9c9448fd99b85624159",
-    "size": 7530626
+    "sha256": "ac6654b3ca81c77dc5d6b2cb9be6c360f4330eab72bf803ac0bf17fad5c8965a",
+    "size": 7530163
    },
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/e8946a403605c4981d38cdbbb8da27343f972cd7/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/library_600x900.jpg",
@@ -1889,8 +1889,8 @@
     {
      "tep": "game:Realm of Ink_Data/StreamingAssets/bansheegz_database.bytes",
      "sha256": [
-      "467281022b8949e81f9c0bec26dcba0ee78edc45d6b7ee77f72b7914f5c575e1",
-      "6c910807d2d223042163e6726d615bed864c954598d850516e42914799f0dc20"
+      "5c9c4cf0c5e92e9f7f8a0aacc0b20fe9e8e42651c7be320e2f37d05461a2bea4",
+      "8dd7844b84a0139447904e44e898f3a9c7207dc047acff8a60276bd52b74de25"
      ]
     }
    ],
