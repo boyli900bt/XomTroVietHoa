@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612232236",
+ "phien_ban_catalog": "202612232244",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -728,7 +728,7 @@
     "sha256": "3d72b37db67e75ba5c1f209407e08ce4774ed63d490110174e6674f762774b2e",
     "size": 10667037
    },
-   "anh": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_hero.jpg",
    "kiem": [
@@ -1858,7 +1858,7 @@
    "ban": "1.1",
    "ngay": "23/12/2026",
    "the_loai": "Hành động roguelite",
-   "mo_ta": "Bản Việt hóa Realm of Ink (Mặc Cảnh) miễn phí, dịch 100% giao diện, kỹ năng, vật phẩm và cốt truyện từ tiếng Trung gốc (cập nhật cho bản game mới nhất). Font tiếng Việt rõ nét, cài và gỡ chỉ với một nút.",
+   "mo_ta": "Bản dịch 1.1 (23/12/2026) — Bản Việt hóa Realm of Ink (Mặc Cảnh) miễn phí, dịch 100% giao diện, kỹ năng, vật phẩm và cốt truyện từ tiếng Trung gốc (cập nhật cho bản game mới nhất). Font tiếng Việt rõ nét, cài và gỡ chỉ với một nút.",
    "dau_hieu": [
     "Realm of Ink_Data",
     "Realm of Ink.exe"
