@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612240124",
+ "phien_ban_catalog": "202612240131",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -728,7 +728,7 @@
     "sha256": "3d72b37db67e75ba5c1f209407e08ce4774ed63d490110174e6674f762774b2e",
     "size": 10667037
    },
-   "anh": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_hero.jpg",
    "kiem": [
@@ -1518,8 +1518,8 @@
     }
    ],
    "sau_khi_cai": "Vào Options > Language, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\".",
-   "phien_ban_game": "1.0.0.9100",
-   "build_steam": "",
+   "phien_ban_game": "1.3.2.14761",
+   "build_steam": "26295747",
    "tai": {
     "file": "Kynseed_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Kynseed_VietHoa.zip",
