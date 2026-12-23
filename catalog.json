@@ -1,11 +1,78 @@
 {
- "phien_ban_catalog": "202612231736",
+ "phien_ban_catalog": "202612232043",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
  "launcher_ban": "1.0.0",
  "launcher_url": "https://github.com/boyli900bt/XomTroVietHoa/releases/tag/launcher",
  "games": [
+  {
+   "id": "abyssal-lapidary",
+   "ten": "Abyssal Lapidary",
+   "appid": 3797790,
+   "ban": "1.0",
+   "ngay": "23/12/2026",
+   "the_loai": "Mô phỏng, bí ẩn",
+   "mo_ta": "Bản Việt hóa Abyssal Lapidary v1.0.7: dịch giao diện, hướng dẫn, thuật ngữ khoáng vật/đá quý, ủy thác, vật phẩm, công cụ, sách báo, nhật ký và toàn bộ hội thoại. Giữ nguyên tên riêng tiếng Anh, giữ nguyên font gốc đủ dấu tiếng Việt sắc nét, cài và gỡ chỉ với một nút.",
+   "dau_hieu": [
+    "GCMC/Content/Paks",
+    "GCMC.exe"
+   ],
+   "thu_muc_steam": [
+    "Abyssal Lapidary"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "GCMC/Content/Paks/~mods/",
+     "den": "game:GCMC/Content/Paks/~mods/"
+    }
+   ],
+   "sau_khi_cai": "Mở game. Nếu đang hiện tiếng Trung hoặc ngôn ngữ khác, vào Cài đặt chọn ngôn ngữ \"English\" để hiển thị tiếng Việt.",
+   "phien_ban_game": "1.0.7",
+   "build_steam": "",
+   "tai": {
+    "file": "AbyssalLapidary_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/AbyssalLapidary_VietHoa.zip",
+    "sha256": "50311f0def780262f800078e326acd9178f95e6a642c6d00d347cf6214ec9f35",
+    "size": 362633
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/10c84a75abdbfd06c6e21505db6ec0503b314a86/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/535134ebde4eaba57640a975b6032fd3b812f59b/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game mô phỏng nghề chế tác đá quý pha chút bí ẩn siêu nhiên lấy bối cảnh thành phố ngầm Fathomholm mang phong cách Victoria u ám. Bạn thừa kế cửa tiệm cổ Vermilion House từ người chị gái mất tích, ngày đêm xử lý quặng thô, mài mặt đá quý, thiết kế trang sức và đón tiếp đủ kiểu khách hàng kỳ lạ. Càng đào sâu vào những viên đá và đơn ủy thác, bạn sẽ càng chạm tới các bí mật đáng sợ ẩn sau Động cơ Thành phố, căn bệnh Sốt Mất Trí và những bia đá dị thường.",
+   "nha_phat_trien": "Light Worm",
+   "nha_phat_hanh": "XD",
+   "ngay_ra_mat": "09/12/2026",
+   "the_loai_steam": "Indie, Nhập vai (RPG), Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/a7e43b11743b6da9ec901dcb9795ab317e204bbb/ss_a7e43b11743b6da9ec901dcb9795ab317e204bbb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/384c5a1faca7ebad9388074a0da5c9140181f0cf/ss_384c5a1faca7ebad9388074a0da5c9140181f0cf.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/7607f38e2cf250476ebe29f122c484a11fe464d8/ss_7607f38e2cf250476ebe29f122c484a11fe464d8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/5b888df2ae6bffd3ff44a3b67fa1a278af406c4d/ss_5b888df2ae6bffd3ff44a3b67fa1a278af406c4d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/eacbc046c638a76ba085207fd49827749242fe86/ss_eacbc046c638a76ba085207fd49827749242fe86.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/e57d0db2d04f9570292e999b29e80f1de1cd2eb8/ss_e57d0db2d04f9570292e999b29e80f1de1cd2eb8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/7961c94b1262ca23c16e31be56bdd3b66d6aed78/ss_7961c94b1262ca23c16e31be56bdd3b66d6aed78.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/19c700e415dc0b3802ca74c1e380130b666870be/ss_19c700e415dc0b3802ca74c1e380130b666870be.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/26a6a844a193fb9b5ee5e9710cc13744ff7790b5/ss_26a6a844a193fb9b5ee5e9710cc13744ff7790b5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/04f318479b8dcd45ac4321e0be7f0706433574b2/ss_04f318479b8dcd45ac4321e0be7f0706433574b2.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/a7e43b11743b6da9ec901dcb9795ab317e204bbb/ss_a7e43b11743b6da9ec901dcb9795ab317e204bbb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/384c5a1faca7ebad9388074a0da5c9140181f0cf/ss_384c5a1faca7ebad9388074a0da5c9140181f0cf.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/7607f38e2cf250476ebe29f122c484a11fe464d8/ss_7607f38e2cf250476ebe29f122c484a11fe464d8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/5b888df2ae6bffd3ff44a3b67fa1a278af406c4d/ss_5b888df2ae6bffd3ff44a3b67fa1a278af406c4d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/eacbc046c638a76ba085207fd49827749242fe86/ss_eacbc046c638a76ba085207fd49827749242fe86.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/e57d0db2d04f9570292e999b29e80f1de1cd2eb8/ss_e57d0db2d04f9570292e999b29e80f1de1cd2eb8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/7961c94b1262ca23c16e31be56bdd3b66d6aed78/ss_7961c94b1262ca23c16e31be56bdd3b66d6aed78.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/19c700e415dc0b3802ca74c1e380130b666870be/ss_19c700e415dc0b3802ca74c1e380130b666870be.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/26a6a844a193fb9b5ee5e9710cc13744ff7790b5/ss_26a6a844a193fb9b5ee5e9710cc13744ff7790b5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/04f318479b8dcd45ac4321e0be7f0706433574b2/ss_04f318479b8dcd45ac4321e0be7f0706433574b2.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/3797790/",
+   "web": ""
+  },
   {
    "id": "alchemy-factory",
    "ten": "Alchemy Factory",
