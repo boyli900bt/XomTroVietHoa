@@ -38,7 +38,7 @@ python build.py --phathanh
 File exe nằm ở `launcher\out\XomTroVietHoa.exe`.
 
 ## Code signing policy
-Exe hiện chưa có chữ ký số. Cách build, người duyệt và quyền riêng tư: xem [Code signing policy](CODE_SIGNING_POLICY.md).
+Exe hiện chưa có chữ ký số, Xóm Trọ đang xin ký miễn phí qua [SignPath Foundation](https://signpath.org/). Cách build, người duyệt và quyền riêng tư: xem [Code signing policy](CODE_SIGNING_POLICY.md).
 
 ## Báo lỗi, góp ý
 Discord: https://discord.gg/R8jsG7nxeh

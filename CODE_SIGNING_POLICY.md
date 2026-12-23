@@ -1,6 +1,10 @@
 # Code signing policy
 
-**Status: `XomTroVietHoa.exe` is not digitally signed yet.** This page describes how releases will be signed once a certificate is available. We plan to apply to the [SignPath Foundation](https://signpath.org/) program for open source projects.
+**Status: `XomTroVietHoa.exe` is not digitally signed yet.** This page describes how releases will be signed once a certificate is available. We are applying to the [SignPath Foundation](https://signpath.org/) program for open source projects.
+
+Once the application is approved, the following applies to signed releases:
+
+> Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/)
 
 ## What gets signed
 Only `XomTroVietHoa.exe`, built from the source code in [`launcher`](launcher) by the [Build launcher](.github/workflows/build-launcher.yml) workflow on GitHub Actions. Translation packages and game files are not signed.
