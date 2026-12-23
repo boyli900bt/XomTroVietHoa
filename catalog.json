@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612240055",
+ "phien_ban_catalog": "202612240124",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -164,7 +164,7 @@
    ],
    "sau_khi_cai": "Vào Settings > Language, chọn English là chơi tiếng Việt.",
    "phien_ban_game": "",
-   "build_steam": "",
+   "build_steam": "26424974",
    "tai": {
     "file": "BlazBlueEntropyEffect_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/BlazBlueEntropyEffect_VietHoa.zip",
@@ -231,7 +231,7 @@
     }
    ],
    "sau_khi_cai": "Vào Options > Language, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" rồi Áp dụng.",
-   "phien_ban_game": "",
+   "phien_ban_game": "1.0",
    "build_steam": "",
    "tai": {
     "file": "BloodySpell_VietHoa.zip",
@@ -306,7 +306,7 @@
     }
    ],
    "sau_khi_cai": "Vào Settings > Language, chọn British English.",
-   "phien_ban_game": "",
+   "phien_ban_game": "0.8.8d",
    "build_steam": "",
    "tai": {
     "file": "CaptainOfIndustry_VietHoa.zip",
@@ -381,7 +381,7 @@
     }
    ],
    "sau_khi_cai": "Vào Options > Interface > Language, chọn Tiếng Việt (nếu chưa có thì chọn tiếng Nga Русский).",
-   "phien_ban_game": "",
+   "phien_ban_game": "1.6.4f1",
    "build_steam": "",
    "tai": {
     "file": "CitiesSkylines2_VietHoa.zip",
@@ -728,7 +728,7 @@
     "sha256": "3d72b37db67e75ba5c1f209407e08ce4774ed63d490110174e6674f762774b2e",
     "size": 10667037
    },
-   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
+   "anh": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_hero.jpg",
    "kiem": [
@@ -788,7 +788,7 @@
    ],
    "sau_khi_cai": "Để ngôn ngữ mặc định English.",
    "phien_ban_game": "",
-   "build_steam": "",
+   "build_steam": "27172267",
    "tai": {
     "file": "Dressmaker_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Dressmaker_VietHoa.zip",
@@ -1730,7 +1730,7 @@
    ],
    "sau_khi_cai": "Mở game là chơi tiếng Việt.",
    "phien_ban_game": "",
-   "build_steam": "",
+   "build_steam": "25881919",
    "tai": {
     "file": "MorbidMetal_Viethoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/MorbidMetal_Viethoa.zip",
@@ -1950,7 +1950,7 @@
    ],
    "sau_khi_cai": "Vào game là có tiếng Việt luôn (đã đè lên English). Trong Cài đặt > Ngôn ngữ hiển thị \"Tiếng Việt (Xóm Trọ Việt Hóa)\".",
    "phien_ban_game": "",
-   "build_steam": "",
+   "build_steam": "27471280",
    "tai": {
     "file": "Sandcastle_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Sandcastle_VietHoa.zip",
@@ -2253,8 +2253,8 @@
     }
    ],
    "sau_khi_cai": "Để ngôn ngữ English.",
-   "phien_ban_game": "",
-   "build_steam": "",
+   "phien_ban_game": "1.6.27",
+   "build_steam": "19118040",
    "tai": {
     "file": "Spiritfall_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Spiritfall_VietHoa.zip",
@@ -2434,7 +2434,7 @@
     }
    ],
    "sau_khi_cai": "Vào Cài đặt > Ngôn ngữ, chọn \"Tiếng Việt\".",
-   "phien_ban_game": "",
+   "phien_ban_game": "build 40444",
    "build_steam": "",
    "tai": {
     "file": "TransportFever3_VietHoa.zip",
