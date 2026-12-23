@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612222101",
+ "phien_ban_catalog": "202612231728",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -1566,10 +1566,10 @@
    "id": "moon-sweepers",
    "ten": "Moon Sweepers",
    "appid": 5335510,
-   "ban": "1.0.7",
-   "ngay": "",
+   "ban": "2.0",
+   "ngay": "23/12/2026",
    "the_loai": "Hợp tác",
-   "mo_ta": "Dành cho game bản 1.0.7. Tiếng Việt nằm ở vị trí tiếng Pháp.",
+   "mo_ta": "Cập nhật cho game bản 1.1.2 (thêm phần phòng nghiên cứu, Moon Pinball và Sao Hỏa), đồng nhất thuật ngữ toàn bộ bản dịch. Tiếng Việt nằm ở vị trí tiếng Pháp.",
    "dau_hieu": [
     "MoonSweepers_Data",
     "MoonSweepers.exe"
@@ -1585,13 +1585,13 @@
     }
    ],
    "sau_khi_cai": "Vào Settings > Language, chọn Français để bật tiếng Việt.",
-   "phien_ban_game": "1.0.7",
+   "phien_ban_game": "1.1.2",
    "build_steam": "",
    "tai": {
     "file": "MoonSweepers_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/MoonSweepers_VietHoa.zip",
-    "sha256": "e4aba1711fe293d377ce6203f6f17a0da76a9c7e042c682612cd3104a5b15d49",
-    "size": 204715031
+    "sha256": "3c7163b40bdecf3e2923a01d6737a00b07ee111a0462b8286e039d2c8854a0e1",
+    "size": 302504652
    },
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/b11598a928ea1ac19bfa83eec2ab071a93ec7313/library_capsule.jpg",
@@ -1602,7 +1602,8 @@
      "sha256": [
       "020c865f23ef1f650f234cbc1bc9e9b3585d42bc4b72cd32eaa740253b16bb57",
       "56c74faacda04e3aed6b35d264abd8700a1c3b47bb4a3a78ee263565e50a329a",
-      "05288707936ede56fba743ae79696fefdb6366713cc4e7e6dbc71600c9f0a19b"
+      "e16a04f2c30d66754f98b1296b3a29c3c2c9efc0434da54a79a7dbd54df4814e",
+      "51254c35461c891f81400b3f9c8e13a88c4c2e3abcf9b0ce18013fbeda371fcb"
      ]
     }
    ],
