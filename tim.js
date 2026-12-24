@@ -16,15 +16,24 @@ const tim = chu => {
 
 const luoi = document.getElementById('luoi'), khu = document.getElementById('game');
 const cacO = [...document.querySelectorAll('input[type=search]')];
-const loc = chu => {
-  const co = new Set(tim(chu).map(g => g.id)), dang = !!gon(chu);
+const nutLoai = [...document.querySelectorAll('.loai button')], them = document.getElementById('them');
+let chuLoc = '', loaiLoc = '', moHet = false;
+const DAU = 12;   // dien thoai chi hien truoc bay nhieu game
+const ve = () => {
+  const co = new Set(tim(chuLoc).map(g => g.id)), dang = !!gon(chuLoc);
   let n = 0;
-  for (const x of luoi.children) { x.hidden = dang && !co.has(x.dataset.id); n += !x.hidden; }
+  for (const x of luoi.children) {
+    x.hidden = (dang && !co.has(x.dataset.id)) || (!!loaiLoc && !x.dataset.loai.split(' ').includes(loaiLoc));
+    if (!x.hidden) n++;
+    x.classList.toggle('du', !x.hidden && n > DAU && !moHet);
+  }
   document.getElementById('trong').hidden = n > 0;
-  document.getElementById('so').textContent = dang ? n + ' game' : '';
-  khu.classList.toggle('dang-loc', dang);   // giu chieu cao de trang khong bi giat khi luoi ngan lai
-  cacO.forEach(o => o.value = chu);
+  document.getElementById('so').textContent = n + ' game';
+  them.hidden = moHet || n <= DAU; them.textContent = 'Xem thêm ' + (n - DAU) + ' game';
+  khu.classList.toggle('dang-loc', dang || !!loaiLoc);   // giu chieu cao de trang khong bi giat khi luoi ngan lai
 };
+const datLoai = m => { loaiLoc = m; nutLoai.forEach(b => b.setAttribute('aria-pressed', b.dataset.loai === m)); };
+const loc = chu => { chuLoc = chu; if (gon(chu)) datLoai(''); ve(); cacO.forEach(o => o.value = chu); };
 const the = (ten, lop, chu) => { const x = document.createElement(ten); if (lop) x.className = lop; if (chu) x.textContent = chu; return x; };
 
 cacO.forEach((o, so) => {
@@ -58,7 +67,7 @@ cacO.forEach((o, so) => {
   const xem = () => {
     const chu = o.value.trim();
     dong();
-    if (!luoi) { location.href = goc + (chu ? '?tim=' + encodeURIComponent(chu) : '') + '#game'; return; }
+    if (!luoi) { location.href = goc + 'game/' + (chu ? '?tim=' + encodeURIComponent(chu) : ''); return; }
     loc(chu); khu.scrollIntoView();
   };
   dong();
@@ -81,15 +90,62 @@ cacO.forEach((o, so) => {
   if (o.form) o.form.addEventListener('submit', v => { v.preventDefault(); xem(); });
 });
 
+// o tim to trong trang dang hien thi an o tim tren thanh menu, cuon qua roi moi hien
+const to = document.getElementById('tim-to');
+if (to) new IntersectionObserver(v => document.body.classList.toggle('qua-o', !v[0].isIntersecting)).observe(to);
+
 if (luoi) {
-  // sap xep "Tat ca game": khong co ngay / so nguoi choi thi nam cuoi, giu thu tu ten
-  const goc_ten = [...luoi.children], cac = [...document.querySelectorAll('.xep button')];
-  cac.forEach(n => n.addEventListener('click', () => {
-    const k = n.dataset.xep;
+  // sap xep: khong co ngay / so nguoi choi thi nam cuoi, giu thu tu ten
+  const goc_ten = [...luoi.children], xep = document.getElementById('xep');
+  const sap = () => {
+    const k = xep.value;
     luoi.append(...(k === 'ten' ? goc_ten : [...goc_ten].sort((a, b) => b.dataset[k] - a.dataset[k])));
-    cac.forEach(x => x.setAttribute('aria-pressed', x === n));
-  }));
-  const chu = new URLSearchParams(location.search).get('tim') || '';
-  if (chu.trim()) { loc(chu.trim()); khu.scrollIntoView(); }
+    luoi.classList.toggle('theo-choi', k === 'choi'); document.getElementById('ngay-choi').hidden = k !== 'choi'; ve();
+  };
+  xep.addEventListener('change', sap);
+  nutLoai.forEach(b => b.addEventListener('click', () => { chuLoc = ''; cacO.forEach(o => o.value = ''); datLoai(b.dataset.loai); ve(); }));
+  them.addEventListener('click', () => { const x = luoi.querySelector('.du a'); moHet = true; ve(); if (x) x.focus({preventScroll: true}); });
+  sap();
+  // mo tu trang dau: ?tim=chu, ?loai=ma the loai, ?xep=cach xep
+  const q = new URLSearchParams(location.search), chu = (q.get('tim') || '').trim();
+  if (nutLoai.some(b => b.dataset.loai === q.get('loai'))) { datLoai(q.get('loai')); ve(); }
+  if ([...xep.options].some(o => o.value === q.get('xep'))) { xep.value = q.get('xep'); sap(); }
+  if (chu) loc(chu);
 }
+
+// link tim kieu cu o trang dau (?tim=...#game) chuyen sang trang Danh sach game
+if (document.querySelector('.gioi-lc') && (location.hash === '#game' || new URLSearchParams(location.search).get('tim'))) location.replace(goc + 'game/' + location.search);
+
+// hai day "Duoc tai nhieu" / "Game hot" dung chung mot cho, bam ten de doi
+document.querySelectorAll('.doi').forEach(khoi => {
+  const cac = [...khoi.children], hien = k => cac.forEach((x, i) => { x.hidden = i !== k; });
+  cac.forEach((x, i) => {
+    const h = x.querySelector('h2'); h.className = 'tab'; h.textContent = '';
+    cac.forEach((y, k) => { const n = the('button', '', y.dataset.ten); n.type = 'button'; n.setAttribute('aria-pressed', k === i); n.addEventListener('click', () => { hien(k); cac[k].querySelectorAll('.tab button')[k].focus({preventScroll: true}); }); h.append(n); });
+  });
+  hien(0);
+});
+
+// cac day bia: nhan doi danh sach de lap vong khong thay diem noi, 4 giay truot mot bia.
+// Dung lai khi re chuot, dang chon bang phim, vua tu vuot, day ngoai man hinh, hoac may tat hieu ung chuyen dong.
+const it = matchMedia('(prefers-reduced-motion: reduce)');
+document.querySelectorAll('.ray').forEach((ray, so) => {
+  const ds = ray.querySelector('ul'), goc_li = [...ds.children];
+  goc_li.forEach(x => { const b = x.cloneNode(true); b.setAttribute('aria-hidden', 'true'); b.querySelector('a').tabIndex = -1; ds.append(b); });
+  const vong = () => ds.children[goc_li.length].offsetLeft - goc_li[0].offsetLeft, buoc = () => goc_li[1].offsetLeft - goc_li[0].offsetLeft;
+  const di = n => {
+    const v = vong();
+    if (n > 0 && ds.scrollLeft >= v - 2) ds.scrollLeft -= v;
+    if (n < 0 && ds.scrollLeft < buoc() * -n) ds.scrollLeft += v;
+    ds.scrollTo({left: Math.round(ds.scrollLeft / buoc() + n) * buoc(), behavior: it.matches ? 'auto' : 'smooth'});
+  };
+  let thay = false, dung = false, nghi = 0;
+  const cho = () => { nghi = Date.now() + 8000; };
+  new IntersectionObserver(v => { thay = v[0].isIntersecting; }, {threshold: .4}).observe(ray);
+  ray.addEventListener('pointerenter', v => { if (v.pointerType === 'mouse') dung = true; }); ray.addEventListener('pointerleave', () => { dung = false; });
+  ray.addEventListener('touchstart', cho, {passive: true}); ds.addEventListener('wheel', cho, {passive: true});
+  const trang = () => Math.max(1, Math.floor(ds.clientWidth / buoc()) - 1);
+  [['.lui', -1], ['.toi', 1]].forEach(([c, h]) => { const n = ray.querySelector(c); n.hidden = false; n.addEventListener('click', () => { cho(); di(h * trang()); }); });
+  setTimeout(() => setInterval(() => { if (thay && !dung && !document.hidden && !it.matches && Date.now() > nghi && !ray.querySelector(':focus-visible')) di(1); }, 4000), so * 1300);
+});
 }
