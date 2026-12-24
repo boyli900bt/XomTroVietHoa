@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612241527",
+ "phien_ban_catalog": "202612241825",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -1686,6 +1686,75 @@
    "link_steam": "https://store.steampowered.com/app/1677110/",
    "web": "https://lightyearfrontier.com/",
    "nguoi_choi": 397
+  },
+  {
+   "id": "marvels-midnight-suns",
+   "ten": "Marvel's Midnight Suns",
+   "appid": 368260,
+   "ban": "1.5",
+   "ngay": "24/12/2026",
+   "the_loai": "Nhập vai, thẻ bài, chiến thuật",
+   "mo_ta": "Hỗ trợ game gốc + 4 DLC (Deadpool, Venom, Morbius, Storm). Việt hóa 97.306/97.359 chuỗi (giao diện, thẻ bài, hướng dẫn, cốt truyện, hội thoại), kèm font Chakra Petch đủ dấu tiếng Việt sắc nét. Dạng mod ~mods, không sửa file gốc.",
+   "dau_hieu": [
+    "MidnightSuns/Content/Paks",
+    "MidnightSuns.exe"
+   ],
+   "thu_muc_steam": [
+    "Marvel's Midnight Suns",
+    "Marvels Midnight Suns"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "MidnightSuns/Content/Paks/~mods/",
+     "den": "game:MidnightSuns/Content/Paks/~mods/"
+    }
+   ],
+   "sau_khi_cai": "Mở game, để ngôn ngữ English là có tiếng Việt đầy đủ dấu.",
+   "phien_ban_game": "build 1335213",
+   "build_steam": "",
+   "tai": {
+    "file": "MarvelsMidnightSuns_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/MarvelsMidnightSuns_VietHoa.zip",
+    "sha256": "1436e94a9e267ccd28dd058a2134314859336582872cfce9dc24fa0a019cfce7",
+    "size": 14110204
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/d196b7c7f06339695d602b59f654893bddb11085/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game nhập vai chiến thuật theo lượt kết hợp thẻ bài lấy bối cảnh thế giới siêu anh hùng Marvel u tối. Bạn hóa thân thành The Hunter — đứa con huyền thoại của Lilith, sát cánh cùng Iron Man, Captain America, Wolverine, Spider-Man, Doctor Strange, Blade và nhóm Midnight Suns để ngăn chặn lời tiên tri tận thế. Ban ngày trò chuyện, gắn kết tình bạn và khám phá bí mật quanh Abbey; ban đêm tung những combo lá bài mãn nhãn trên chiến trường.",
+   "nha_phat_trien": "Firaxis Games",
+   "nha_phat_hanh": "2K",
+   "ngay_ra_mat": "01/12/2022",
+   "the_loai_steam": "Nhập vai (RPG), Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_c0f0441356bbad5922c0f0c91ba0798762f3fc5d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_b51816bfef37944e1d0973c62ee4441dd43ed23f.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_54800f81215b8494ea5eea0367e29394a628cecf.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_25d7501c1db6998ce4398aa9be4e0bf71f77d402.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_bb3b18ea8e960fea1d0b2ea1d13b1b6cb4cb3964.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_4799b23d473dffd58f1eb5771bf94a235c48261d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_0221de76207668cc07a2e70fe41f669cf8cc7f3e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_c2feea223d21daf2380f0d0589a3fd1d626d0ed7.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_40b4a9ceecd557af7a20014f5269232ddb9d2c3b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_582f4f6c1d07a3e2559844e4528476b1960fa494.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_c0f0441356bbad5922c0f0c91ba0798762f3fc5d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_b51816bfef37944e1d0973c62ee4441dd43ed23f.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_54800f81215b8494ea5eea0367e29394a628cecf.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_25d7501c1db6998ce4398aa9be4e0bf71f77d402.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_bb3b18ea8e960fea1d0b2ea1d13b1b6cb4cb3964.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_4799b23d473dffd58f1eb5771bf94a235c48261d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_0221de76207668cc07a2e70fe41f669cf8cc7f3e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_c2feea223d21daf2380f0d0589a3fd1d626d0ed7.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_40b4a9ceecd557af7a20014f5269232ddb9d2c3b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_582f4f6c1d07a3e2559844e4528476b1960fa494.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/368260/",
+   "web": "https://midnightsuns.2k.com/",
+   "nguoi_choi": 0
   },
   {
    "id": "moon-sweepers",
