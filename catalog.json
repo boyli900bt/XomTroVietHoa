@@ -1,0 +1,2650 @@
+{
+ "phien_ban_catalog": "202612241307",
+ "bao_loi": "https://discord.gg/R8jsG7nxeh",
+ "link_de_xuat": "",
+ "link_cap_nhat": "",
+ "launcher_ban": "1.1.0",
+ "launcher_url": "https://github.com/boyli900bt/XomTroVietHoa/releases/tag/launcher",
+ "launcher_exe": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/launcher/XomTroVietHoa.exe",
+ "launcher_sha256": "0ee5a3df9318b1fe8bf8afc9d273779d37f6938a14a05a21667237a74eb3e423",
+ "launcher_size": 328704,
+ "thong_bao": {},
+ "games": [
+  {
+   "id": "abyssal-lapidary",
+   "ten": "Abyssal Lapidary",
+   "appid": 3797790,
+   "ban": "1.0",
+   "ngay": "23/12/2026",
+   "the_loai": "Mô phỏng, bí ẩn",
+   "mo_ta": "Bản Việt hóa Abyssal Lapidary v1.0.7: dịch giao diện, hướng dẫn, thuật ngữ khoáng vật/đá quý, ủy thác, vật phẩm, công cụ, sách báo, nhật ký và toàn bộ hội thoại. Giữ nguyên tên riêng tiếng Anh, giữ nguyên font gốc đủ dấu tiếng Việt sắc nét, cài và gỡ chỉ với một nút.",
+   "dau_hieu": [
+    "GCMC/Content/Paks",
+    "GCMC.exe"
+   ],
+   "thu_muc_steam": [
+    "Abyssal Lapidary"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "GCMC/Content/Paks/~mods/",
+     "den": "game:GCMC/Content/Paks/~mods/"
+    }
+   ],
+   "sau_khi_cai": "Mở game. Nếu đang hiện tiếng Trung hoặc ngôn ngữ khác, vào Cài đặt chọn ngôn ngữ \"English\" để hiển thị tiếng Việt.",
+   "phien_ban_game": "1.0.7",
+   "build_steam": "",
+   "tai": {
+    "file": "AbyssalLapidary_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/AbyssalLapidary_VietHoa.zip",
+    "sha256": "50311f0def780262f800078e326acd9178f95e6a642c6d00d347cf6214ec9f35",
+    "size": 362633
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/10c84a75abdbfd06c6e21505db6ec0503b314a86/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/535134ebde4eaba57640a975b6032fd3b812f59b/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game mô phỏng nghề chế tác đá quý pha chút bí ẩn siêu nhiên lấy bối cảnh thành phố ngầm Fathomholm mang phong cách Victoria u ám. Bạn thừa kế cửa tiệm cổ Vermilion House từ người chị gái mất tích, ngày đêm xử lý quặng thô, mài mặt đá quý, thiết kế trang sức và đón tiếp đủ kiểu khách hàng kỳ lạ. Càng đào sâu vào những viên đá và đơn ủy thác, bạn sẽ càng chạm tới các bí mật đáng sợ ẩn sau Động cơ Thành phố, căn bệnh Sốt Mất Trí và những bia đá dị thường.",
+   "nha_phat_trien": "Light Worm",
+   "nha_phat_hanh": "XD",
+   "ngay_ra_mat": "09/12/2026",
+   "the_loai_steam": "Indie, Nhập vai (RPG), Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/a7e43b11743b6da9ec901dcb9795ab317e204bbb/ss_a7e43b11743b6da9ec901dcb9795ab317e204bbb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/384c5a1faca7ebad9388074a0da5c9140181f0cf/ss_384c5a1faca7ebad9388074a0da5c9140181f0cf.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/7607f38e2cf250476ebe29f122c484a11fe464d8/ss_7607f38e2cf250476ebe29f122c484a11fe464d8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/5b888df2ae6bffd3ff44a3b67fa1a278af406c4d/ss_5b888df2ae6bffd3ff44a3b67fa1a278af406c4d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/eacbc046c638a76ba085207fd49827749242fe86/ss_eacbc046c638a76ba085207fd49827749242fe86.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/e57d0db2d04f9570292e999b29e80f1de1cd2eb8/ss_e57d0db2d04f9570292e999b29e80f1de1cd2eb8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/7961c94b1262ca23c16e31be56bdd3b66d6aed78/ss_7961c94b1262ca23c16e31be56bdd3b66d6aed78.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/19c700e415dc0b3802ca74c1e380130b666870be/ss_19c700e415dc0b3802ca74c1e380130b666870be.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/26a6a844a193fb9b5ee5e9710cc13744ff7790b5/ss_26a6a844a193fb9b5ee5e9710cc13744ff7790b5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/04f318479b8dcd45ac4321e0be7f0706433574b2/ss_04f318479b8dcd45ac4321e0be7f0706433574b2.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/a7e43b11743b6da9ec901dcb9795ab317e204bbb/ss_a7e43b11743b6da9ec901dcb9795ab317e204bbb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/384c5a1faca7ebad9388074a0da5c9140181f0cf/ss_384c5a1faca7ebad9388074a0da5c9140181f0cf.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/7607f38e2cf250476ebe29f122c484a11fe464d8/ss_7607f38e2cf250476ebe29f122c484a11fe464d8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/5b888df2ae6bffd3ff44a3b67fa1a278af406c4d/ss_5b888df2ae6bffd3ff44a3b67fa1a278af406c4d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/eacbc046c638a76ba085207fd49827749242fe86/ss_eacbc046c638a76ba085207fd49827749242fe86.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/e57d0db2d04f9570292e999b29e80f1de1cd2eb8/ss_e57d0db2d04f9570292e999b29e80f1de1cd2eb8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/7961c94b1262ca23c16e31be56bdd3b66d6aed78/ss_7961c94b1262ca23c16e31be56bdd3b66d6aed78.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/19c700e415dc0b3802ca74c1e380130b666870be/ss_19c700e415dc0b3802ca74c1e380130b666870be.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/26a6a844a193fb9b5ee5e9710cc13744ff7790b5/ss_26a6a844a193fb9b5ee5e9710cc13744ff7790b5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/04f318479b8dcd45ac4321e0be7f0706433574b2/ss_04f318479b8dcd45ac4321e0be7f0706433574b2.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/3797790/",
+   "web": "",
+   "nguoi_choi": 5337
+  },
+  {
+   "id": "alchemy-factory",
+   "ten": "Alchemy Factory",
+   "appid": 3669570,
+   "ban": "1.0",
+   "ngay": "",
+   "the_loai": "Tự động hóa",
+   "mo_ta": "Xây xưởng giả kim, nối dây chuyền và tối ưu sản xuất.",
+   "dau_hieu": [
+    "AlchemyFactory/Content/Paks",
+    "AlchemyFactory/Binaries"
+   ],
+   "thu_muc_steam": [
+    "Alchemy Factory"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Chep_vao_mods/",
+     "den": "game:AlchemyFactory/Content/Paks/~mods/"
+    }
+   ],
+   "sau_khi_cai": "Vào game, chọn ngôn ngữ English là có tiếng Việt.",
+   "phien_ban_game": "1.1.5024",
+   "build_steam": "",
+   "tai": {
+    "file": "AlchemyFactory_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/AlchemyFactory_VietHoa.zip",
+    "sha256": "cc73b7084d44e3618667fa91e1356a108ae57a4dc027dfcd74a3e9bde279d359",
+    "size": 327903
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/da84f32f1e93388acac5b683e52e9ea143f10f38/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/aac08735e85a10978fb8f49e0e841e739bf654e0/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/538886234ca5326ae641503f5dcd4636528e7b6b/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Khởi đầu từ một xưởng nhỏ, rủ bạn bè cùng chơi và tự động hóa sản xuất bằng băng chuyền, đường ống và máy móc phép thuật. Bày bán thuốc, trang sức và cổ vật trong cửa hàng, nhận đơn đặt hàng và gây dựng cả một đế chế giả kim. Bản 1.0 có thêm hệ thống xe hàng và phần bán hàng được làm lại.",
+   "nha_phat_trien": "D5 Copperhead",
+   "nha_phat_hanh": " Gamirror Games",
+   "ngay_ra_mat": "07/09/2026",
+   "the_loai_steam": "Đơn giản, Indie, Mô phỏng, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/e33451180ae74c1d2ecb51f4577e37f8f5e71491/ss_e33451180ae74c1d2ecb51f4577e37f8f5e71491.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/8837624f416ff92d44d0ae3c875a6b6e864554e3/ss_8837624f416ff92d44d0ae3c875a6b6e864554e3.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/3068234d7290da20d5f40ed111bee27bac67025e/ss_3068234d7290da20d5f40ed111bee27bac67025e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/aa703078e12e22fe3917f5b105574336b706e00f/ss_aa703078e12e22fe3917f5b105574336b706e00f.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/362303e3ad87393627d99ecd87815cd6920288c2/ss_362303e3ad87393627d99ecd87815cd6920288c2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/91710f2466051d8feebcf50ab8d95bc0a4e17703/ss_91710f2466051d8feebcf50ab8d95bc0a4e17703.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/cedb1c39144b5006f0841a521a3f88149fb16539/ss_cedb1c39144b5006f0841a521a3f88149fb16539.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/b2e0a0e2ab371afee8673cb5f89534844825b8d6/ss_b2e0a0e2ab371afee8673cb5f89534844825b8d6.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/82e42b2ab1e9eb3ff8fe8010df9d1f052541de70/ss_82e42b2ab1e9eb3ff8fe8010df9d1f052541de70.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/df4fbb2acd94acf14f6b124f38d894f54e30ebe8/ss_df4fbb2acd94acf14f6b124f38d894f54e30ebe8.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/e33451180ae74c1d2ecb51f4577e37f8f5e71491/ss_e33451180ae74c1d2ecb51f4577e37f8f5e71491.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/8837624f416ff92d44d0ae3c875a6b6e864554e3/ss_8837624f416ff92d44d0ae3c875a6b6e864554e3.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/3068234d7290da20d5f40ed111bee27bac67025e/ss_3068234d7290da20d5f40ed111bee27bac67025e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/aa703078e12e22fe3917f5b105574336b706e00f/ss_aa703078e12e22fe3917f5b105574336b706e00f.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/362303e3ad87393627d99ecd87815cd6920288c2/ss_362303e3ad87393627d99ecd87815cd6920288c2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/91710f2466051d8feebcf50ab8d95bc0a4e17703/ss_91710f2466051d8feebcf50ab8d95bc0a4e17703.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/cedb1c39144b5006f0841a521a3f88149fb16539/ss_cedb1c39144b5006f0841a521a3f88149fb16539.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/b2e0a0e2ab371afee8673cb5f89534844825b8d6/ss_b2e0a0e2ab371afee8673cb5f89534844825b8d6.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/82e42b2ab1e9eb3ff8fe8010df9d1f052541de70/ss_82e42b2ab1e9eb3ff8fe8010df9d1f052541de70.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/df4fbb2acd94acf14f6b124f38d894f54e30ebe8/ss_df4fbb2acd94acf14f6b124f38d894f54e30ebe8.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/3669570/",
+   "web": "",
+   "nguoi_choi": 610
+  },
+  {
+   "id": "blazblue-entropy-effect",
+   "ten": "BlazBlue Entropy Effect",
+   "appid": 2273430,
+   "ban": "1.0",
+   "ngay": "",
+   "the_loai": "Hành động",
+   "mo_ta": "Roguelite hành động 2D, Việt hóa đầy đủ giao diện, kỹ năng, cốt truyện.",
+   "dau_hieu": [
+    "BlazblueEntropyEffect_Data",
+    "BlazblueEntropyEffect.exe"
+   ],
+   "thu_muc_steam": [
+    "BlazBlue Entropy Effect"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "BlazblueEntropyEffect_Data/",
+     "den": "game:BlazblueEntropyEffect_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào Settings > Language, chọn English là chơi tiếng Việt.",
+   "phien_ban_game": "",
+   "build_steam": "26424974",
+   "tai": {
+    "file": "BlazBlueEntropyEffect_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/BlazBlueEntropyEffect_VietHoa.zip",
+    "sha256": "41609f59903962590255f0a876bdf421b930f05d1b98e3a44f000d85cbabaaa5",
+    "size": 1876380
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/fe242e88c41d7425c5269d4f5e49d5eebe82565d/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/25c92a8b5f99b70cb13a140752df80c91d9460f1/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game hành động roguelike với những trận đánh nhanh, đẹp mắt, combo đã tay và điều khiển rất nhạy. Có nhiều nhân vật, mỗi người một lối đánh riêng, cùng vô số chiêu thức và nâng cấp để mở khóa dần.",
+   "nha_phat_trien": "91Act",
+   "nha_phat_hanh": "91Act, Astrolabe Games",
+   "ngay_ra_mat": "14/02/2024",
+   "the_loai_steam": "Hành động, Phiêu lưu, Indie",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/7010b54ec865e58eb0ed1bffbf93dbd758b3710b/ss_7010b54ec865e58eb0ed1bffbf93dbd758b3710b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/362000316a5eec9b3000d5d171d42bb786ec45d9/ss_362000316a5eec9b3000d5d171d42bb786ec45d9.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/eeb22a9aeea6f0be63ea98bcd716011d558f3d7a/ss_eeb22a9aeea6f0be63ea98bcd716011d558f3d7a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/131837773ef53fbb0f7675d363f526fa4d1d4878/ss_131837773ef53fbb0f7675d363f526fa4d1d4878.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/ss_8a670ff757f165907162508bd23b66315e2a4437.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/5a81cabaf5d22dd029c44f575220eade4316f652/ss_5a81cabaf5d22dd029c44f575220eade4316f652.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/28a77ba10b9fc233c31fe9bb13b7ac555ca8a82b/ss_28a77ba10b9fc233c31fe9bb13b7ac555ca8a82b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/5275fed879f1310e7f6cdf42fa1b71349933cd66/ss_5275fed879f1310e7f6cdf42fa1b71349933cd66.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/96e048a35f26b8268d922aaef6b70b77c809d660/ss_96e048a35f26b8268d922aaef6b70b77c809d660.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/106b3620b64eae1a6d0641963ee24022c188a1cb/ss_106b3620b64eae1a6d0641963ee24022c188a1cb.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/7010b54ec865e58eb0ed1bffbf93dbd758b3710b/ss_7010b54ec865e58eb0ed1bffbf93dbd758b3710b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/362000316a5eec9b3000d5d171d42bb786ec45d9/ss_362000316a5eec9b3000d5d171d42bb786ec45d9.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/eeb22a9aeea6f0be63ea98bcd716011d558f3d7a/ss_eeb22a9aeea6f0be63ea98bcd716011d558f3d7a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/131837773ef53fbb0f7675d363f526fa4d1d4878/ss_131837773ef53fbb0f7675d363f526fa4d1d4878.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/ss_8a670ff757f165907162508bd23b66315e2a4437.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/5a81cabaf5d22dd029c44f575220eade4316f652/ss_5a81cabaf5d22dd029c44f575220eade4316f652.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/28a77ba10b9fc233c31fe9bb13b7ac555ca8a82b/ss_28a77ba10b9fc233c31fe9bb13b7ac555ca8a82b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/5275fed879f1310e7f6cdf42fa1b71349933cd66/ss_5275fed879f1310e7f6cdf42fa1b71349933cd66.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/96e048a35f26b8268d922aaef6b70b77c809d660/ss_96e048a35f26b8268d922aaef6b70b77c809d660.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/106b3620b64eae1a6d0641963ee24022c188a1cb/ss_106b3620b64eae1a6d0641963ee24022c188a1cb.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2273430/",
+   "web": "",
+   "nguoi_choi": 635
+  },
+  {
+   "id": "bloody-spell",
+   "ten": "Bloody Spell",
+   "appid": 992300,
+   "ban": "1.0",
+   "ngay": "",
+   "the_loai": "Hành động",
+   "mo_ta": "Hành động võ hiệp (嗜血印), Việt hóa 100% kèm font.",
+   "dau_hieu": [
+    "BloodySpell_Data",
+    "BloodySpell.exe"
+   ],
+   "thu_muc_steam": [
+    "Bloody Spell",
+    "BloodySpell"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "BloodySpell_Data/",
+     "den": "game:BloodySpell_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào Options > Language, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" rồi Áp dụng.",
+   "phien_ban_game": "1.0",
+   "build_steam": "",
+   "tai": {
+    "file": "BloodySpell_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/BloodySpell_VietHoa.zip",
+    "sha256": "65c24b15d8fdd42ded036c5c75d32348e0034466782b8e88ebbef89f470e1eff",
+    "size": 1630788
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:BloodySpell_Data/globalgamemanagers",
+     "sha256": [
+      "1287c45d2686be5b15da9b5963b5821e4ada4ad1a14982ca156b0349c3f53d36",
+      "fe1401c5cff5c0af57e42f911cc0fee45d871ff3a4917303011c42848dc158c3"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game nhập vai hành động võ hiệp, lấy chiến đấu làm trọng tâm và kết hợp nhiều lối đánh khác nhau. Nếu bạn thích những trận đấu máu lửa và dám thử thách giới hạn của mình, đây là game dành cho bạn.",
+   "nha_phat_trien": "艺龙游戏",
+   "nha_phat_hanh": "艺龙游戏",
+   "ngay_ra_mat": "26/01/2022",
+   "the_loai_steam": "Hành động, Phiêu lưu, Indie, Nhập vai (RPG)",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_089bc6322dbc05794b3ac224d799e304cd477469.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_003a92b0c3c6adba9db4a6995df604dd3aa0d271.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_26b6017564d5ec5452bd450c8f3c27a0b97da74f.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_a9cee508745350162cf6736a155f32eb1f793bfc.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_6b9393ad8c4c19aed30234b32d1028f485fd0945.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_a34e40db21e6d2477bef42d477e2238feda45ce4.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_53eb5683e703893b9a5ddf709249c9a61f04061d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_04f87dc4dc00a9a84ccaae2029fc27e98ba37320.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_c1d5a23e1cf5c9c281ec9bf010edd53ea805e5ba.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_364a681c0abb46ee4fdfbb06c458716dac62aacd.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_089bc6322dbc05794b3ac224d799e304cd477469.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_003a92b0c3c6adba9db4a6995df604dd3aa0d271.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_26b6017564d5ec5452bd450c8f3c27a0b97da74f.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_a9cee508745350162cf6736a155f32eb1f793bfc.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_6b9393ad8c4c19aed30234b32d1028f485fd0945.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_a34e40db21e6d2477bef42d477e2238feda45ce4.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_53eb5683e703893b9a5ddf709249c9a61f04061d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_04f87dc4dc00a9a84ccaae2029fc27e98ba37320.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_c1d5a23e1cf5c9c281ec9bf010edd53ea805e5ba.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_364a681c0abb46ee4fdfbb06c458716dac62aacd.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/992300/",
+   "web": "https://weibo.com/2042172087/profile",
+   "nguoi_choi": 134
+  },
+  {
+   "id": "captain-of-industry",
+   "ten": "Captain of Industry",
+   "appid": 1594320,
+   "ban": "1.0",
+   "ngay": "",
+   "the_loai": "Tự động hóa",
+   "mo_ta": "Xây dựng thuộc địa công nghiệp trên đảo hoang.",
+   "dau_hieu": [
+    "Translations/en_GB.json",
+    "*.exe"
+   ],
+   "thu_muc_steam": [
+    "Captain of Industry"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "en_GB.json",
+     "den": "game:Translations/en_GB.json"
+    }
+   ],
+   "sau_khi_cai": "Vào Settings > Language, chọn British English.",
+   "phien_ban_game": "0.8.8d",
+   "build_steam": "",
+   "tai": {
+    "file": "CaptainOfIndustry_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CaptainOfIndustry_VietHoa.zip",
+    "sha256": "34cde3676b21b902f91348e3adbea6c5648d81ff1c0656bb5618331cbf4d5757",
+    "size": 131147
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/9a604b771ff99f83f21020ac2c0a2a54a7d18627/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/f8b1e81fa610b51bab5f2c57a2b87ecabec92945/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/1022188c32e643d41679307f10fb9cff6d7cccc7/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Translations/en_GB.json",
+     "sha256": [
+      "49afe3ee18abec4afa0a1df7da2f311db4d9a22f31182057776751afda9eebe8",
+      "3ad9313e0cacc149f3b8d987b8beef71d5bcfdc05b3ce23116e03cbc89e2f66c"
+     ]
+    }
+   ],
+   "gioi_thieu": "Gây dựng một đế chế công nghiệp trên hòn đảo xa xôi. Khai thác tài nguyên, dùng máy xúc san phẳng địa hình, trồng lương thực, xây nhà máy, đặt đường ray và buôn bán với thế giới bên ngoài. Nghiên cứu hơn 100 công nghệ, đi từ luyện kim cơ bản lên tới điện hạt nhân và bay vào vũ trụ.",
+   "nha_phat_trien": "MaFi Games",
+   "nha_phat_hanh": "MaFi Games",
+   "ngay_ra_mat": "31/05/2022",
+   "the_loai_steam": "Indie, Mô phỏng, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/b5f5c1cc40fd7916b7368e50cd1dd95e3cc43937/ss_b5f5c1cc40fd7916b7368e50cd1dd95e3cc43937.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/593896e03ea936f4ee09bb915ba168821ab9abb0/ss_593896e03ea936f4ee09bb915ba168821ab9abb0.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/1e33aad1bf5a583c9dd527927c62f374e77bb4d3/ss_1e33aad1bf5a583c9dd527927c62f374e77bb4d3.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/5468524958e320fe17617bb86a2f44bef35c7f03/ss_5468524958e320fe17617bb86a2f44bef35c7f03.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/1957683ce88e918040a60bccb75242a896989417/ss_1957683ce88e918040a60bccb75242a896989417.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/90fcdca8c2aa9523b677d78819dcd84c4b00fdbf/ss_90fcdca8c2aa9523b677d78819dcd84c4b00fdbf.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/30d59e4edaa641f003c8eab15a8c4a96b28affe6/ss_30d59e4edaa641f003c8eab15a8c4a96b28affe6.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/f655dbfb235784c6994768f2a6d5e201a0eea3f8/ss_f655dbfb235784c6994768f2a6d5e201a0eea3f8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/4a938e83aadda721bbae04073e7cc18c562063a0/ss_4a938e83aadda721bbae04073e7cc18c562063a0.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/0233a414e540a98500780850f2a95993852cb5fb/ss_0233a414e540a98500780850f2a95993852cb5fb.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/b5f5c1cc40fd7916b7368e50cd1dd95e3cc43937/ss_b5f5c1cc40fd7916b7368e50cd1dd95e3cc43937.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/593896e03ea936f4ee09bb915ba168821ab9abb0/ss_593896e03ea936f4ee09bb915ba168821ab9abb0.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/1e33aad1bf5a583c9dd527927c62f374e77bb4d3/ss_1e33aad1bf5a583c9dd527927c62f374e77bb4d3.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/5468524958e320fe17617bb86a2f44bef35c7f03/ss_5468524958e320fe17617bb86a2f44bef35c7f03.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/1957683ce88e918040a60bccb75242a896989417/ss_1957683ce88e918040a60bccb75242a896989417.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/90fcdca8c2aa9523b677d78819dcd84c4b00fdbf/ss_90fcdca8c2aa9523b677d78819dcd84c4b00fdbf.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/30d59e4edaa641f003c8eab15a8c4a96b28affe6/ss_30d59e4edaa641f003c8eab15a8c4a96b28affe6.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/f655dbfb235784c6994768f2a6d5e201a0eea3f8/ss_f655dbfb235784c6994768f2a6d5e201a0eea3f8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/4a938e83aadda721bbae04073e7cc18c562063a0/ss_4a938e83aadda721bbae04073e7cc18c562063a0.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/0233a414e540a98500780850f2a95993852cb5fb/ss_0233a414e540a98500780850f2a95993852cb5fb.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/1594320/",
+   "web": "https://www.captain-of-industry.com/",
+   "nguoi_choi": 1409
+  },
+  {
+   "id": "cities-skylines-2",
+   "ten": "Cities: Skylines II",
+   "appid": 949230,
+   "ban": "1.0",
+   "ngay": "",
+   "the_loai": "Xây thành phố",
+   "mo_ta": "Mod ngôn ngữ, không sửa file game.",
+   "dau_hieu": [
+    "Cities2_Data",
+    "Cities2.exe"
+   ],
+   "thu_muc_steam": [
+    "Cities Skylines II"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "VietHoaCS2/",
+     "den": "locallow:Colossal Order/Cities Skylines II/Mods/VietHoaCS2/"
+    }
+   ],
+   "sau_khi_cai": "Vào Options > Interface > Language, chọn Tiếng Việt (nếu chưa có thì chọn tiếng Nga Русский).",
+   "phien_ban_game": "1.6.4f1",
+   "build_steam": "",
+   "tai": {
+    "file": "CitiesSkylines2_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CitiesSkylines2_VietHoa.zip",
+    "sha256": "6c05b77bfd3d21a3eb6c368e5b1eb04be40608fa1030631ff88c45d1da2b9b7d",
+    "size": 500618
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Xây một thành phố từ bãi đất trống rồi biến nó thành đô thị sầm uất. Thử sức sáng tạo và khả năng giải quyết vấn đề với hệ thống mô phỏng chi tiết và nền kinh tế sống động. Cứ nghĩ ra là xây được.",
+   "nha_phat_trien": "Iceflake Studios, Colossal Order",
+   "nha_phat_hanh": "Paradox Interactive",
+   "ngay_ra_mat": "24/10/2023",
+   "the_loai_steam": "Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/ddeb0387afd486d345172a049da56f51aa08f38b/ss_ddeb0387afd486d345172a049da56f51aa08f38b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/cedb08924ea98f4707c566da3070a9dccd6fbc89/ss_cedb08924ea98f4707c566da3070a9dccd6fbc89.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/d4d026f575a122df399763c566cecaa625cc41be/ss_d4d026f575a122df399763c566cecaa625cc41be.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/f3f5a5fde092dd801c1a8a83061a433b7877f325/ss_f3f5a5fde092dd801c1a8a83061a433b7877f325.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/8d67f8204d7dc432fbd976da0d755a73674bd6f3/ss_8d67f8204d7dc432fbd976da0d755a73674bd6f3.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/4e91229d37b29c252e1200b5c70471f27edfd435/ss_4e91229d37b29c252e1200b5c70471f27edfd435.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/b57dbc93a756030183746776588274f54e641eef/ss_b57dbc93a756030183746776588274f54e641eef.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/ddeb0387afd486d345172a049da56f51aa08f38b/ss_ddeb0387afd486d345172a049da56f51aa08f38b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/cedb08924ea98f4707c566da3070a9dccd6fbc89/ss_cedb08924ea98f4707c566da3070a9dccd6fbc89.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/d4d026f575a122df399763c566cecaa625cc41be/ss_d4d026f575a122df399763c566cecaa625cc41be.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/f3f5a5fde092dd801c1a8a83061a433b7877f325/ss_f3f5a5fde092dd801c1a8a83061a433b7877f325.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/8d67f8204d7dc432fbd976da0d755a73674bd6f3/ss_8d67f8204d7dc432fbd976da0d755a73674bd6f3.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/4e91229d37b29c252e1200b5c70471f27edfd435/ss_4e91229d37b29c252e1200b5c70471f27edfd435.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/b57dbc93a756030183746776588274f54e641eef/ss_b57dbc93a756030183746776588274f54e641eef.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/949230/",
+   "web": "",
+   "nguoi_choi": 7216
+  },
+  {
+   "id": "citystate-metropolis",
+   "ten": "Citystate Metropolis",
+   "appid": 2828020,
+   "ban": "1.0",
+   "ngay": "21/12/2026",
+   "the_loai": "Xây thành phố",
+   "mo_ta": "Mod Việt hóa chính chủ của game (cài vào thư mục Mods), không sửa file game. Đã trau chuốt câu chữ và thống nhất thuật ngữ.",
+   "dau_hieu": [
+    "Citystate Metropolis.exe",
+    "Citystate Metropolis_Data/Managed"
+   ],
+   "thu_muc_steam": [
+    "Citystate Metropolis"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Xom Tro Viet Hoa/",
+     "den": "locallow:Andy Sztark/Citystate Metropolis/Mods/Xom Tro Viet Hoa/"
+    }
+   ],
+   "sau_khi_cai": "Mở game là có tiếng Việt (để ngôn ngữ English). Nếu game hỏi về mod có chứa mã (Contains code) thì cứ để bật.",
+   "phien_ban_game": "Early Access v1.2",
+   "build_steam": "",
+   "tai": {
+    "file": "CitystateMetropolis_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CitystateMetropolis_VietHoa.zip",
+    "sha256": "474333cb173113ffee4157632832d0c762de19dfe28602f6927febced865f601",
+    "size": 84214
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/ff1991f541f1146276e1770d1a170b1cd1ca5c93/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/bf23e66af681cc7a908cee3d897d62e2ec0fc299/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game xây dựng thành phố sáng tạo, không giới hạn: từ thị trấn nhỏ bền vững đến đại đô thị tương lai. Tòa nhà tự sinh theo quy trình, quy hoạch không bó theo lưới ô vuông và bộ công cụ chỉnh sửa mạnh tay giúp bạn tùy biến mọi thứ. Thành phố là của bạn.",
+   "nha_phat_trien": "Andy Sztark",
+   "nha_phat_hanh": "Andy Sztark",
+   "ngay_ra_mat": "10/12/2026",
+   "the_loai_steam": "Đơn giản, Indie, Mô phỏng, Chiến thuật, Chơi miễn phí",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/965579be65a4139c7b7330be55606f1ce4fcacb9/ss_965579be65a4139c7b7330be55606f1ce4fcacb9.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/c8278470f0ff5a2c514e2bbf5cd2cdcfc5028bb2/ss_c8278470f0ff5a2c514e2bbf5cd2cdcfc5028bb2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/c1fe569c25236780f5e01f06b3705f730a7a5996/ss_c1fe569c25236780f5e01f06b3705f730a7a5996.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/bd1df5a57be6e82ed8e3bc6f7fcb788bd1fadabb/ss_bd1df5a57be6e82ed8e3bc6f7fcb788bd1fadabb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/f8c5b8b038cf12a442f7056f16cf5510c2dd785e/ss_f8c5b8b038cf12a442f7056f16cf5510c2dd785e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/e255b7abc67d7d9e5b6af3c262409f062b768161/ss_e255b7abc67d7d9e5b6af3c262409f062b768161.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/b463c27fefa0b60cf17a8d52650d0b01b4115672/ss_b463c27fefa0b60cf17a8d52650d0b01b4115672.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/466f1c6bf11dc74ecfa0eaa7773d360febfda94c/ss_466f1c6bf11dc74ecfa0eaa7773d360febfda94c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/f33cf290a7c5903bc6ffe109f0bee2e2089e9eb1/ss_f33cf290a7c5903bc6ffe109f0bee2e2089e9eb1.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/cb9c1136c595f1929213b999c7566756eeb2bd45/ss_cb9c1136c595f1929213b999c7566756eeb2bd45.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/965579be65a4139c7b7330be55606f1ce4fcacb9/ss_965579be65a4139c7b7330be55606f1ce4fcacb9.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/c8278470f0ff5a2c514e2bbf5cd2cdcfc5028bb2/ss_c8278470f0ff5a2c514e2bbf5cd2cdcfc5028bb2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/c1fe569c25236780f5e01f06b3705f730a7a5996/ss_c1fe569c25236780f5e01f06b3705f730a7a5996.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/bd1df5a57be6e82ed8e3bc6f7fcb788bd1fadabb/ss_bd1df5a57be6e82ed8e3bc6f7fcb788bd1fadabb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/f8c5b8b038cf12a442f7056f16cf5510c2dd785e/ss_f8c5b8b038cf12a442f7056f16cf5510c2dd785e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/e255b7abc67d7d9e5b6af3c262409f062b768161/ss_e255b7abc67d7d9e5b6af3c262409f062b768161.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/b463c27fefa0b60cf17a8d52650d0b01b4115672/ss_b463c27fefa0b60cf17a8d52650d0b01b4115672.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/466f1c6bf11dc74ecfa0eaa7773d360febfda94c/ss_466f1c6bf11dc74ecfa0eaa7773d360febfda94c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/f33cf290a7c5903bc6ffe109f0bee2e2089e9eb1/ss_f33cf290a7c5903bc6ffe109f0bee2e2089e9eb1.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/cb9c1136c595f1929213b999c7566756eeb2bd45/ss_cb9c1136c595f1929213b999c7566756eeb2bd45.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2828020/",
+   "web": "https://www.citystategame.com",
+   "nguoi_choi": 708
+  },
+  {
+   "id": "crimson-desert",
+   "ten": "Crimson Desert",
+   "appid": 3321460,
+   "ban": "1.1",
+   "ngay": "18/12/2026",
+   "the_loai": "Nhập vai thế giới mở",
+   "mo_ta": "222.629 dòng (cập nhật sự kiện Lễ hội Mùa đông), font Be Vietnam Pro. Gói lớn (~245 MB).",
+   "dau_hieu": [
+    "0020/0.pamt",
+    "bin64",
+    "meta"
+   ],
+   "thu_muc_steam": [
+    "Crimson Desert"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "CrimsonDesert_VietHoa/0012/",
+     "den": "game:0012/"
+    },
+    {
+     "kieu": "chep",
+     "tu": "CrimsonDesert_VietHoa/0020/",
+     "den": "game:0020/"
+    }
+   ],
+   "sau_khi_cai": "Vào game, để ngôn ngữ English.",
+   "phien_ban_game": "2.07.03",
+   "build_steam": "27471360",
+   "thay_doi": [
+    {
+     "ban": "1.1",
+     "ngay": "18/12/2026",
+     "muc": [
+      "Theo kịp bản game 2.07.03.",
+      "Dịch thêm sự kiện Lễ hội Mùa đông."
+     ]
+    }
+   ],
+   "tai": {
+    "file": "CrimsonDesert_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CrimsonDesert_VietHoa.zip",
+    "sha256": "fb2c35831a960f12e8a21e2eb32197d10595959e46a1f635034193c1a3051dc6",
+    "size": 255751249
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/85f762166594b84330761c11d3106182634c882c/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/fa05258232b2b970e2730d2ad5917842e914283c/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:0020/0.pamt",
+     "sha256": [
+      "e72da9348ec87d767c375623d0ab071291a61c9ce6df905c2a4ffca4c9e7f543",
+      "4470c4b3ae34b1b722cc03f3fcb9924462c2c509fe202644f48c522f1db67813"
+     ]
+    },
+    {
+     "tep": "game:0012/0.pamt",
+     "sha256": [
+      "e7b88322f16e5cacebbfc2b937f1f8b9e0f09f55e9a0009dfbca91d60fff18a9",
+      "f840600a6915b62bb25a93c0afa9a455695a91212bd253904f214db7d59d5a9d",
+      "2c719ac95c723435681c0e3f460cf34715b329786039b275bcf201a4f58a1f56"
+     ]
+    },
+    {
+     "tep": "game:0020/0.paz",
+     "sha256": [
+      "67b21d474dc21c1874d04cce0070370f520d829e42193925539df8f39c58fa22",
+      "e95f3c92200529ed2961d82deeaba6dd80a080643b58d20a76276673794886bd"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game hành động phiêu lưu thế giới mở lấy bối cảnh lục địa Pywel. Cùng Kliff gây dựng lại nhóm lính đánh thuê Greymane và cứu vùng đất khỏi hiểm họa đang kéo tới. Băng qua đồng hoang, thành phố, tàn tích và vực Abyss bí ẩn, vừa chiến đấu vừa khám phá.",
+   "nha_phat_trien": "Pearl Abyss",
+   "nha_phat_hanh": "Pearl Abyss",
+   "ngay_ra_mat": "19/03/2026",
+   "the_loai_steam": "Hành động, Phiêu lưu",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/667d1763ae26137aafbc3140963621f530b43289/ss_667d1763ae26137aafbc3140963621f530b43289.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b154a083ff9a746c71a1513334042e1bb9403a8b/ss_b154a083ff9a746c71a1513334042e1bb9403a8b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/286938f408f5f0c6409f49584f33e8d497433123/ss_286938f408f5f0c6409f49584f33e8d497433123.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/91f6ddd6a4cc0f704bee1956701a3f36447fe02a/ss_91f6ddd6a4cc0f704bee1956701a3f36447fe02a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/a14943bf53cb2d32075ed7c42ee50ea085e49fea/ss_a14943bf53cb2d32075ed7c42ee50ea085e49fea.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b24b12cb001104fe90753f043a7f788c705593c2/ss_b24b12cb001104fe90753f043a7f788c705593c2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/669119c3747653f41a46c59f213168448d094e04/ss_669119c3747653f41a46c59f213168448d094e04.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/4b178bdd24ed576458116d8d3383b5352dad0fae/ss_4b178bdd24ed576458116d8d3383b5352dad0fae.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/55e514af688f459364b3d0ffb288faf73580c8e5/ss_55e514af688f459364b3d0ffb288faf73580c8e5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/d889c95c5f37b3a081cc7be68daf4ad2ffb9e291/ss_d889c95c5f37b3a081cc7be68daf4ad2ffb9e291.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/667d1763ae26137aafbc3140963621f530b43289/ss_667d1763ae26137aafbc3140963621f530b43289.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b154a083ff9a746c71a1513334042e1bb9403a8b/ss_b154a083ff9a746c71a1513334042e1bb9403a8b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/286938f408f5f0c6409f49584f33e8d497433123/ss_286938f408f5f0c6409f49584f33e8d497433123.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/91f6ddd6a4cc0f704bee1956701a3f36447fe02a/ss_91f6ddd6a4cc0f704bee1956701a3f36447fe02a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/a14943bf53cb2d32075ed7c42ee50ea085e49fea/ss_a14943bf53cb2d32075ed7c42ee50ea085e49fea.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b24b12cb001104fe90753f043a7f788c705593c2/ss_b24b12cb001104fe90753f043a7f788c705593c2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/669119c3747653f41a46c59f213168448d094e04/ss_669119c3747653f41a46c59f213168448d094e04.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/4b178bdd24ed576458116d8d3383b5352dad0fae/ss_4b178bdd24ed576458116d8d3383b5352dad0fae.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/55e514af688f459364b3d0ffb288faf73580c8e5/ss_55e514af688f459364b3d0ffb288faf73580c8e5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/d889c95c5f37b3a081cc7be68daf4ad2ffb9e291/ss_d889c95c5f37b3a081cc7be68daf4ad2ffb9e291.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/3321460/",
+   "web": "https://crimsondesert.pearlabyss.com",
+   "nguoi_choi": 9655
+  },
+  {
+   "id": "diablo-3",
+   "ten": "Diablo 3 Ultimate Evil Edition (Bản Port PS4)",
+   "ban": "1.0",
+   "ngay": "17/12/2026",
+   "the_loai": "Nhập vai hành động",
+   "mo_ta": "Cho bản PS4 CUSA00242 v1.47 chạy trên PC qua SanctuaryPort. Việt hóa giao diện, kỹ năng, trang bị, nhiệm vụ, hội thoại và phụ đề phim, font đủ dấu. Tên kỹ năng, trang bị, địa danh giữ tiếng Anh.",
+   "anh": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3.jpg",
+   "anh_doc": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_doc.jpg",
+   "anh_nen": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_nen2.jpg",
+   "dau_hieu": [
+    "SanctuaryPort.exe"
+   ],
+   "thu_muc_steam": [],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "VietHoa/",
+     "den": "game:mods/VietHoa/"
+    }
+   ],
+   "sau_khi_cai": "Mở game, để ngôn ngữ English là có tiếng Việt. Khi chọn thư mục game, chọn thư mục có file SanctuaryPort.exe.",
+   "phien_ban_game": "1.47",
+   "build_steam": "",
+   "anh_chup": [
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup1_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup2_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup3_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup4_nho.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup1.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup2.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup3.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/diablo-3_chup4.jpg"
+   ],
+   "tai": {
+    "file": "Diablo3_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Diablo3_VietHoa.zip",
+    "sha256": "12a5dc6bed6f4ea10c465e014d3a7719b5f7ecc3a1ffabc44fac4e740d0f4a88",
+    "size": 12437915
+   },
+   "kiem": [],
+   "gioi_thieu": "Game nhập vai chặt chém trong thế giới tăm tối Sanctuary: chọn một trong bảy lớp nhân vật, diệt quỷ, săn đồ huyền thoại và ngăn Thần Chết Malthael. Bản Việt hóa này dành cho bản PS4 chạy trên PC bằng SanctuaryPort.",
+   "nguoi_choi": 0
+  },
+  {
+   "id": "dinghai",
+   "ten": "Dinghai: The Ocean Pillar",
+   "appid": 4542740,
+   "ban": "2",
+   "ngay": "05/12/2026",
+   "the_loai": "Hành động",
+   "mo_ta": "Định Hải Thần Châm, 9.421 dòng.",
+   "dau_hieu": [
+    "Project/Content/Paks",
+    "Project/Binaries"
+   ],
+   "thu_muc_steam": [
+    "Dinghai",
+    "Dinghai The Ocean Pillar"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Project/Content/Paks/~mods/",
+     "den": "game:Project/Content/Paks/~mods/"
+    }
+   ],
+   "sau_khi_cai": "Vào Settings, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (vị trí English).",
+   "phien_ban_game": "1.108.131.189",
+   "build_steam": "",
+   "tai": {
+    "file": "Dinghai_The_Ocean_Pillar_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Dinghai_The_Ocean_Pillar_VietHoa.zip",
+    "sha256": "21c5454900cfa662f23abe9cd0beffb986af6f0a3b8acf875a5f0d635798704e",
+    "size": 1327236
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/c2104ff0ffa50786d50e03c4344db53fcff7bbd7/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/f014a8ebd1b365c20bd8538102f811e2744a8ca3/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/00985f65073fa3a1a473a65797f7ad424a922834/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game nhập vai hành động kiểu roguelike lấy bối cảnh thế giới thần thoại Sơn Hải Kinh, nơi thần linh cổ xưa, yêu ma và những sức mạnh bị lãng quên đối đầu nhau.",
+   "nha_phat_trien": "Justdan",
+   "nha_phat_hanh": "Justdan",
+   "ngay_ra_mat": "02/12/2026",
+   "the_loai_steam": "Hành động, Nhập vai (RPG)",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/fb5b9015c1e6535e74ada686a43cc6b6b18486ce/ss_fb5b9015c1e6535e74ada686a43cc6b6b18486ce.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/515ec34724d555f112a52a3c9b7f67e21726efca/ss_515ec34724d555f112a52a3c9b7f67e21726efca.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/7566a73ca5826d75290c28c5446e4506cf15265a/ss_7566a73ca5826d75290c28c5446e4506cf15265a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/70e4f719c133f28d33ad34155e73101e1c8c9bde/ss_70e4f719c133f28d33ad34155e73101e1c8c9bde.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/ee0c454476b586f080dcf0f53b8fe9b2f24be83a/ss_ee0c454476b586f080dcf0f53b8fe9b2f24be83a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/afe5c9d7b10ac5228506dd486b48b785e8942be0/ss_afe5c9d7b10ac5228506dd486b48b785e8942be0.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/131efe0caf2ff15ef3252618f445e94a4eda4325/ss_131efe0caf2ff15ef3252618f445e94a4eda4325.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/1c3701d57dfa2dfcd409e3702dfa2ee823da0aca/ss_1c3701d57dfa2dfcd409e3702dfa2ee823da0aca.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/fb5b9015c1e6535e74ada686a43cc6b6b18486ce/ss_fb5b9015c1e6535e74ada686a43cc6b6b18486ce.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/515ec34724d555f112a52a3c9b7f67e21726efca/ss_515ec34724d555f112a52a3c9b7f67e21726efca.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/7566a73ca5826d75290c28c5446e4506cf15265a/ss_7566a73ca5826d75290c28c5446e4506cf15265a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/70e4f719c133f28d33ad34155e73101e1c8c9bde/ss_70e4f719c133f28d33ad34155e73101e1c8c9bde.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/ee0c454476b586f080dcf0f53b8fe9b2f24be83a/ss_ee0c454476b586f080dcf0f53b8fe9b2f24be83a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/afe5c9d7b10ac5228506dd486b48b785e8942be0/ss_afe5c9d7b10ac5228506dd486b48b785e8942be0.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/131efe0caf2ff15ef3252618f445e94a4eda4325/ss_131efe0caf2ff15ef3252618f445e94a4eda4325.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/1c3701d57dfa2dfcd409e3702dfa2ee823da0aca/ss_1c3701d57dfa2dfcd409e3702dfa2ee823da0aca.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/4542740/",
+   "web": "",
+   "nguoi_choi": 38
+  },
+  {
+   "id": "dragon-ball-xenoverse-2",
+   "ten": "Dragon Ball Xenoverse 2",
+   "appid": 454650,
+   "ban": "1.0",
+   "ngay": "22/12/2026",
+   "the_loai": "Hành động nhập vai",
+   "mo_ta": "Dịch toàn bộ giao diện, kỹ năng, nhiệm vụ, thoại nhân vật và toàn bộ cutscene từ nguyên tác tiếng Nhật; giữ tên riêng tiếng Anh, xưng hô đúng manga/anime, kèm font tiếng Việt đầy đủ dấu (chỉ dùng chơi Offline).",
+   "dau_hieu": [
+    "bin/DBXV2.exe",
+    "cpk/data2.cpk"
+   ],
+   "thu_muc_steam": [
+    "DB Xenoverse 2",
+    "DRAGON BALL XENOVERSE 2"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "cpk/",
+     "den": "game:cpk/"
+    },
+    {
+     "kieu": "chep",
+     "tu": "bin/",
+     "den": "game:bin/"
+    }
+   ],
+   "sau_khi_cai": "Chạy game bằng bin\\DBXV2.exe (chơi Offline, không bật EasyAntiCheat), để ngôn ngữ English là có tiếng Việt đầy đủ dấu.",
+   "phien_ban_game": "1.26 / 1.27 (Offline)",
+   "build_steam": "",
+   "tai": {
+    "file": "DragonBallXenoverse2_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/DragonBallXenoverse2_VietHoa.zip",
+    "sha256": "3d72b37db67e75ba5c1f209407e08ce4774ed63d490110174e6674f762774b2e",
+    "size": 10667037
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:cpk/data2.cpk",
+     "sha256": [
+      "864f717a99fcf8fab4bcf3a7866f97638b5bcc00f22908768c0c77b58d16c721",
+      "969d0ba42119b62172417f051a31f77f9f88a2692d10c6c8549b509e5bd5c4d0"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game hành động nhập vai đối kháng lấy bối cảnh vũ trụ Dragon Ball quen thuộc. Bạn tự tạo chiến binh Time Patroller của riêng mình, đặt chân tới Conton City và du hành xuyên thời gian để ngăn chặn những kẻ âm mưu bẻ cong lịch sử. Tập luyện cùng Goku, Vegeta, Piccolo hay Frieza, học hàng trăm tuyệt kỹ kinh điển như Kamehameha, Special Beam Cannon và sát cánh trong những trận chiến rực lửa.",
+   "nha_phat_trien": "QLOC, Dimps Corporation",
+   "nha_phat_hanh": "Bandai Namco Entertainment",
+   "ngay_ra_mat": "Oct 27, 2016",
+   "the_loai_steam": "Hành động, Phiêu lưu, Đơn giản, Nhiều người chơi",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_d38e04f3f4278fb2bf0dd5be4587d1577f8e53a0.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_412fe476f8d59c6d6c6b2b8da97f2ea4fd4b5356.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_1bc6848427f580686e56fc659c937ea108beef51.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_e1cf234b04a51d0ce3167042393a8c31d39925bb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_3c46d9e3c3c853a2543c0fb54ba06bc3c6a9750d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_2369b7e77769e9fc8a7312cb5a3167df67b2c869.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_d38e04f3f4278fb2bf0dd5be4587d1577f8e53a0.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_412fe476f8d59c6d6c6b2b8da97f2ea4fd4b5356.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_1bc6848427f580686e56fc659c937ea108beef51.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_e1cf234b04a51d0ce3167042393a8c31d39925bb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_3c46d9e3c3c853a2543c0fb54ba06bc3c6a9750d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_2369b7e77769e9fc8a7312cb5a3167df67b2c869.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/454650/",
+   "web": "http://www.dragonballxenoverse2.com/",
+   "nguoi_choi": 804
+  },
+  {
+   "id": "dressmaker",
+   "ten": "Dressmaker",
+   "appid": 4019220,
+   "ban": "1.0",
+   "ngay": "",
+   "the_loai": "Mô phỏng",
+   "mo_ta": "Việt hóa 100% kèm font EB Garamond.",
+   "dau_hieu": [
+    "Dressmaker_Data",
+    "Dressmaker.exe"
+   ],
+   "thu_muc_steam": [
+    "Dressmaker"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Dressmaker_Data/",
+     "den": "game:Dressmaker_Data/"
+    }
+   ],
+   "sau_khi_cai": "Để ngôn ngữ mặc định English.",
+   "phien_ban_game": "",
+   "build_steam": "27172267",
+   "tai": {
+    "file": "Dressmaker_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Dressmaker_VietHoa.zip",
+    "sha256": "eaa6c9c7bdf4c38a4265450c975645f25a05fd5f0111069e952b3dcca2cb20f8",
+    "size": 53568949
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/6182ce74d95456b557ef361a78866173dc157b58/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/122eb9b7e28c9db5679448517302037834d70309/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Dressmaker_Data/StreamingAssets/aa/catalog.bin",
+     "sha256": [
+      "74e1f2c8889a020d56dc7549faa227baae7e1282d9e3f32d85435826ee30f2e1",
+      "acd78ac06ae241a0e439ef2779c6bce7e5318e35dcf7eaf474d9911e86a1db87",
+      "dfee286c032390e905dbf09df10414dc0416dd92d9775e1c9f70a9d6e2c83efb"
+     ]
+    },
+    {
+     "tep": "game:Dressmaker_Data/resources.assets",
+     "sha256": [
+      "42011d10a9a5ab9037d24233d1107b75fe0242f13f1d956e92505a0a062ca593",
+      "4addebdd17995c06fb49fbad4b8037136f395429703ed7216923080af8c959e6",
+      "c4027f0b175ba81102327f8574c27f1ba8f4408fd328b9607cdcedb4cc05c291"
+     ]
+    }
+   ],
+   "gioi_thieu": "Trở thành thợ may váy! Chọn vải, cắt rập rồi khâu từng mảnh lại để tạo ra chiếc váy trong mơ. Một game thủ công nhẹ nhàng, làm theo đúng các bước may váy ngoài đời.",
+   "nha_phat_trien": "Cozy Lives",
+   "nha_phat_hanh": "Free Lives",
+   "ngay_ra_mat": "21/09/2026",
+   "the_loai_steam": "Đơn giản, Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/6b964f0ee4ad9041718877ec563b0079c3353ce1/ss_6b964f0ee4ad9041718877ec563b0079c3353ce1.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/9324e5f5fcaec804ef925bc5e79e8f3f15dfe329/ss_9324e5f5fcaec804ef925bc5e79e8f3f15dfe329.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/5a0c735e4ad61e32550704fc22a9864c3af9b16f/ss_5a0c735e4ad61e32550704fc22a9864c3af9b16f.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/e7426269a07832be128e05f6a62f5c9bc0654569/ss_e7426269a07832be128e05f6a62f5c9bc0654569.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/26b0be4bf9a1c283fa89c0cb5be5fd637daefd64/ss_26b0be4bf9a1c283fa89c0cb5be5fd637daefd64.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/fb8fad2fab70dbae67ed0056062de7dd5ec7b5d3/ss_fb8fad2fab70dbae67ed0056062de7dd5ec7b5d3.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/2bcee905a030f3748072c55215d265a5f948455b/ss_2bcee905a030f3748072c55215d265a5f948455b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/bdf823cda17b7da3c77fd9a3fc5e7a7048d80d86/ss_bdf823cda17b7da3c77fd9a3fc5e7a7048d80d86.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/6b964f0ee4ad9041718877ec563b0079c3353ce1/ss_6b964f0ee4ad9041718877ec563b0079c3353ce1.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/9324e5f5fcaec804ef925bc5e79e8f3f15dfe329/ss_9324e5f5fcaec804ef925bc5e79e8f3f15dfe329.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/5a0c735e4ad61e32550704fc22a9864c3af9b16f/ss_5a0c735e4ad61e32550704fc22a9864c3af9b16f.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/e7426269a07832be128e05f6a62f5c9bc0654569/ss_e7426269a07832be128e05f6a62f5c9bc0654569.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/26b0be4bf9a1c283fa89c0cb5be5fd637daefd64/ss_26b0be4bf9a1c283fa89c0cb5be5fd637daefd64.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/fb8fad2fab70dbae67ed0056062de7dd5ec7b5d3/ss_fb8fad2fab70dbae67ed0056062de7dd5ec7b5d3.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/2bcee905a030f3748072c55215d265a5f948455b/ss_2bcee905a030f3748072c55215d265a5f948455b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/bdf823cda17b7da3c77fd9a3fc5e7a7048d80d86/ss_bdf823cda17b7da3c77fd9a3fc5e7a7048d80d86.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/4019220/",
+   "web": "https://www.freelives.net",
+   "nguoi_choi": 9721
+  },
+  {
+   "id": "dumpster-gang",
+   "ten": "Dumpster Gang",
+   "appid": 2870790,
+   "ban": "1.0",
+   "ngay": "",
+   "the_loai": "Hành động",
+   "mo_ta": "Băng gấu mèo lục thùng rác.",
+   "dau_hieu": [
+    "RaccoonGame/Content/Paks",
+    "RaccoonGame/Binaries"
+   ],
+   "thu_muc_steam": [
+    "Dumpster Gang"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "~mods/",
+     "den": "game:RaccoonGame/Content/Paks/~mods/"
+    }
+   ],
+   "sau_khi_cai": "Để ngôn ngữ English là có tiếng Việt.",
+   "phien_ban_game": "1.0",
+   "build_steam": "",
+   "tai": {
+    "file": "DumpsterGang_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/DumpsterGang_VietHoa.zip",
+    "sha256": "2ee438edb8c12e6261319764b0d5a987656f101c10e47252a192c62c5b26ec59",
+    "size": 374096
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/e369314d4800a6210b766c6ff60c5d53fb232df9/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/8e35005c7a08f04f463e375dbf6e7597333a1acb/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Vào vai một băng gấu mèo nghịch ngợm trong game hợp tác hỗn loạn cho 1 đến 4 người. Làm những nhiệm vụ trời ơi đất hỡi, trộm mọi thứ mang được và qua mặt gã diệt chuột quyết tống cả băng vào tù.",
+   "nha_phat_trien": "Coyote House Games",
+   "nha_phat_hanh": "Curve Games",
+   "ngay_ra_mat": "03/12/2026",
+   "the_loai_steam": "Hành động, Đơn giản, Indie, Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/78f2469a13d077c3cb200e0d4b4a84faa2d5c2bb/ss_78f2469a13d077c3cb200e0d4b4a84faa2d5c2bb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/de523918832d9cf1d42ee0c0162f63c4aac3d6b7/ss_de523918832d9cf1d42ee0c0162f63c4aac3d6b7.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/027635822dfa792d4bf143a1b629d72dad0495be/ss_027635822dfa792d4bf143a1b629d72dad0495be.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/a839a46ea3155b227c51badc9e88a65f346b8aa5/ss_a839a46ea3155b227c51badc9e88a65f346b8aa5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/684072f18e4e70078c68371fb1364ac89f9bb5f8/ss_684072f18e4e70078c68371fb1364ac89f9bb5f8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/dac4a4f14c7735be4bb1aed032ac5c376122790b/ss_dac4a4f14c7735be4bb1aed032ac5c376122790b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/8c60bf45203f69d8b77bff6cb1890918abd6e1ef/ss_8c60bf45203f69d8b77bff6cb1890918abd6e1ef.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/419db2d6cd53886a32dead67d7da074bda16914c/ss_419db2d6cd53886a32dead67d7da074bda16914c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/410e90657e553aa584496d2596d760c5ef1a9a9b/ss_410e90657e553aa584496d2596d760c5ef1a9a9b.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/78f2469a13d077c3cb200e0d4b4a84faa2d5c2bb/ss_78f2469a13d077c3cb200e0d4b4a84faa2d5c2bb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/de523918832d9cf1d42ee0c0162f63c4aac3d6b7/ss_de523918832d9cf1d42ee0c0162f63c4aac3d6b7.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/027635822dfa792d4bf143a1b629d72dad0495be/ss_027635822dfa792d4bf143a1b629d72dad0495be.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/a839a46ea3155b227c51badc9e88a65f346b8aa5/ss_a839a46ea3155b227c51badc9e88a65f346b8aa5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/684072f18e4e70078c68371fb1364ac89f9bb5f8/ss_684072f18e4e70078c68371fb1364ac89f9bb5f8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/dac4a4f14c7735be4bb1aed032ac5c376122790b/ss_dac4a4f14c7735be4bb1aed032ac5c376122790b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/8c60bf45203f69d8b77bff6cb1890918abd6e1ef/ss_8c60bf45203f69d8b77bff6cb1890918abd6e1ef.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/419db2d6cd53886a32dead67d7da074bda16914c/ss_419db2d6cd53886a32dead67d7da074bda16914c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/410e90657e553aa584496d2596d760c5ef1a9a9b/ss_410e90657e553aa584496d2596d760c5ef1a9a9b.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2870790/",
+   "web": "https://playdumpstergang.com/",
+   "nguoi_choi": 1944
+  },
+  {
+   "id": "dyson-sphere-program",
+   "ten": "Dyson Sphere Program",
+   "appid": 1366540,
+   "ban": "0.10.35",
+   "ngay": "07/12/2026",
+   "the_loai": "Tự động hóa",
+   "mo_ta": "Giao diện, Sổ tay hướng dẫn và font phim mở đầu. Dành cho game bản 0.10.35.",
+   "dau_hieu": [
+    "DSPGAME.exe"
+   ],
+   "thu_muc_steam": [
+    "Dyson Sphere Program"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Locale/",
+     "den": "game:Locale/"
+    },
+    {
+     "kieu": "chep",
+     "tu": "Wiki/",
+     "den": "game:Wiki/"
+    },
+    {
+     "kieu": "chep",
+     "tu": "DSPGAME_Data/",
+     "den": "game:DSPGAME_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào Settings > Language, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" rồi khởi động lại game.",
+   "phien_ban_game": "0.10.35",
+   "build_steam": "27202173",
+   "tai": {
+    "file": "DysonSphereProgram_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/DysonSphereProgram_VietHoa.zip",
+    "sha256": "dcd1df8c2e11d8f5cc23770c99e0002a406aee80db59433cb0417684a8b5fb2e",
+    "size": 28609935
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/2521472f3f71b6f179515fdcfa33d27c212ba3ce/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/0467874bc14dbfb65b8590750bab47e612c4276f/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Locale/Header.txt",
+     "sha256": [
+      "a3be805da2aed43ccde553db23231556a07e2d34bf11cd152d36ae4d926723c6",
+      "d3dd3857b253724ec47a35d0c4a1189b9962184921070c8052e368452d1c358b"
+     ]
+    },
+    {
+     "tep": "game:DSPGAME_Data/sharedassets0.assets",
+     "sha256": [
+      "9a6b40f6637b0300aebbf86497485348f78569198e7dd7e484db518f36ffc4c8",
+      "ff8c0aa59b2e0151043c85e28695393e9662df0aa0c0e9dac9f90b51b8b28aee"
+     ]
+    }
+   ],
+   "gioi_thieu": "Xây nhà máy liên hành tinh hiệu quả nhất trong game mô phỏng chiến thuật không gian. Khai thác năng lượng của các vì sao, thu thập tài nguyên, lên kế hoạch dây chuyền sản xuất và phát triển từ một xưởng nhỏ thành đế chế công nghiệp trải khắp thiên hà.",
+   "nha_phat_trien": "Youthcat Studio",
+   "nha_phat_hanh": "Gamirror Games",
+   "ngay_ra_mat": "20/01/2021",
+   "the_loai_steam": "Indie, Mô phỏng, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_7886f76352c9e2bf2bf2fe74434b8a50bb3312d3.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_ca1c8ba11e539cbeb8f4d91f6685b0fa01ddf705.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_322d8cbffdd077e743ad1dbe82fee756c77659a2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_36242c2930a50355982a0da128f37e23e25a1047.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_602b6ca003277c4a70f63bd723a494a5558e1aee.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_7b635ae1ca6d88b52fca183407f06cfd94850b26.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_b5fdcae44ab61e86820d156a74bd030b4782b8a8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_475933730894ab89e3a8b961f8fc18399ee2a1df.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_995e50fbac3e936624d0bd4d1493140f77f78d11.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_1b22058e7b58db0f2d9770757974af6a7fb719c0.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_7886f76352c9e2bf2bf2fe74434b8a50bb3312d3.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_ca1c8ba11e539cbeb8f4d91f6685b0fa01ddf705.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_322d8cbffdd077e743ad1dbe82fee756c77659a2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_36242c2930a50355982a0da128f37e23e25a1047.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_602b6ca003277c4a70f63bd723a494a5558e1aee.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_7b635ae1ca6d88b52fca183407f06cfd94850b26.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_b5fdcae44ab61e86820d156a74bd030b4782b8a8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_475933730894ab89e3a8b961f8fc18399ee2a1df.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_995e50fbac3e936624d0bd4d1493140f77f78d11.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_1b22058e7b58db0f2d9770757974af6a7fb719c0.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/1366540/",
+   "web": "",
+   "nguoi_choi": 2760
+  },
+  {
+   "id": "fields-of-mistria",
+   "ten": "Fields of Mistria",
+   "appid": 2142790,
+   "ban": "1.0.8",
+   "ngay": "",
+   "the_loai": "Nông trại",
+   "mo_ta": "Dành cho game bản 1.0.8. Tiếng Việt nằm ở vị trí tiếng Pháp.",
+   "dau_hieu": [
+    "assets.zip",
+    "FieldsOfMistria.exe"
+   ],
+   "thu_muc_steam": [
+    "Fields of Mistria"
+   ],
+   "cai": [
+    {
+     "kieu": "vao_zip",
+     "tu": "assets/",
+     "zip": "game:assets.zip",
+     "trong_zip": "assets/"
+    }
+   ],
+   "sau_khi_cai": "Vào Settings > Language, chọn Tiếng Việt.",
+   "phien_ban_game": "1.0.8",
+   "build_steam": "",
+   "tai": {
+    "file": "FieldsOfMistria_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/FieldsOfMistria_VietHoa.zip",
+    "sha256": "fafbc7c0c08c8c4eacb2b82f3f0c5f3c362bb88a2070fa6b6cba5ceb7c4cbabc",
+    "size": 1376297
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/f65314989c7779a45a674bcc950092eed32c0b0f/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/382c0b0cca3c106195c81eb9e04097175b7e8af7/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/06190f2982158cf0e2252f2956ac3ef6aef788c4/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Bắt đầu cuộc sống mới! Xây nông trại trong mơ và khám phá một thế giới đầy điều thú vị. Phép thuật, chuyện tình và những chuyến phiêu lưu đang chờ bạn trong game nông trại kiểu hoài niệm này.",
+   "nha_phat_trien": "NPC Studio",
+   "nha_phat_hanh": "NPC Studio",
+   "ngay_ra_mat": "05/08/2026",
+   "the_loai_steam": "Indie, Nhập vai (RPG), Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/da8367fe734a77cc4d400199a9661eeea84170b1/ss_da8367fe734a77cc4d400199a9661eeea84170b1.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/9933944638583f30c37fc4a51977de639f86624c/ss_9933944638583f30c37fc4a51977de639f86624c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/72a83ad1fd494bca5a01d876137f545d562ee735/ss_72a83ad1fd494bca5a01d876137f545d562ee735.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/72b3122d8f42afe7359eeac6cef959cf03caabcf/ss_72b3122d8f42afe7359eeac6cef959cf03caabcf.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/54ee7238977f0c2b75a075916a6f7cf396eabe8a/ss_54ee7238977f0c2b75a075916a6f7cf396eabe8a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/a3b1416dc3b0152fa31b359fc492316b5c331c5b/ss_a3b1416dc3b0152fa31b359fc492316b5c331c5b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/112dfdf3da5d25a4ace70b38e26d45057f24d3b6/ss_112dfdf3da5d25a4ace70b38e26d45057f24d3b6.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/f3fd357617beff6d53c9cf5f3ebbf9e5f992582e/ss_f3fd357617beff6d53c9cf5f3ebbf9e5f992582e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/04443b009de65574f816f5373f18efffb54f231d/ss_04443b009de65574f816f5373f18efffb54f231d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/aed9a60bdd3d1cec4884ca271624626d036cafaa/ss_aed9a60bdd3d1cec4884ca271624626d036cafaa.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/da8367fe734a77cc4d400199a9661eeea84170b1/ss_da8367fe734a77cc4d400199a9661eeea84170b1.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/9933944638583f30c37fc4a51977de639f86624c/ss_9933944638583f30c37fc4a51977de639f86624c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/72a83ad1fd494bca5a01d876137f545d562ee735/ss_72a83ad1fd494bca5a01d876137f545d562ee735.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/72b3122d8f42afe7359eeac6cef959cf03caabcf/ss_72b3122d8f42afe7359eeac6cef959cf03caabcf.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/54ee7238977f0c2b75a075916a6f7cf396eabe8a/ss_54ee7238977f0c2b75a075916a6f7cf396eabe8a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/a3b1416dc3b0152fa31b359fc492316b5c331c5b/ss_a3b1416dc3b0152fa31b359fc492316b5c331c5b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/112dfdf3da5d25a4ace70b38e26d45057f24d3b6/ss_112dfdf3da5d25a4ace70b38e26d45057f24d3b6.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/f3fd357617beff6d53c9cf5f3ebbf9e5f992582e/ss_f3fd357617beff6d53c9cf5f3ebbf9e5f992582e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/04443b009de65574f816f5373f18efffb54f231d/ss_04443b009de65574f816f5373f18efffb54f231d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/aed9a60bdd3d1cec4884ca271624626d036cafaa/ss_aed9a60bdd3d1cec4884ca271624626d036cafaa.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2142790/",
+   "web": "https://fieldsofmistria.com",
+   "nguoi_choi": 2742
+  },
+  {
+   "id": "frostpunk",
+   "ten": "Frostpunk",
+   "appid": 323190,
+   "ban": "1.6.2.5",
+   "ngay": "",
+   "the_loai": "Sinh tồn, xây thành phố",
+   "mo_ta": "Dành cho game bản 1.6.2.5.",
+   "dau_hieu": [
+    "Frostpunk.exe",
+    "common.dat"
+   ],
+   "thu_muc_steam": [
+    "Frostpunk"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Chep_vao_game/localizations.dat",
+     "den": "game:localizations.dat"
+    },
+    {
+     "kieu": "chep",
+     "tu": "Chep_vao_game/localizations.idx",
+     "den": "game:localizations.idx"
+    },
+    {
+     "kieu": "chep",
+     "tu": "Chep_vao_game/common.idx",
+     "den": "game:common.idx"
+    },
+    {
+     "kieu": "noi",
+     "goc": "game:common.dat",
+     "them": "Chep_vao_game/font_viet_tail.bin"
+    }
+   ],
+   "sau_khi_cai": "Để ngôn ngữ English.",
+   "phien_ban_game": "1.6.2.5",
+   "build_steam": "",
+   "tai": {
+    "file": "Frostpunk_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Frostpunk_VietHoa.zip",
+    "sha256": "415c1c508d939cc287238a3c8008b11ec5ac6fade0f93105607aa28891212a3d",
+    "size": 22105670
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/94b63e411bf4537e1782dc578e310d6b6a927e94/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:localizations.idx",
+     "sha256": [
+      "1ae6017bcecc931e9cf9df2764cd040539502eebd69363d91fc77b613b0b842e",
+      "e6ce2a6b036b62b0ccc7705641f261806ba1e44e1525c3ae7afb8e5a069893a4"
+     ]
+    },
+    {
+     "tep": "game:common.idx",
+     "sha256": [
+      "1fed33fa1888c7c83542bb6106beff3be86929d33ded66b87333d421717d6350",
+      "e7d8fcbf84ba52017c5dd4ccd5007877014e4d1fad4a48ec845c2804ed89030d"
+     ]
+    },
+    {
+     "tep": "game:localizations.dat",
+     "sha256": [
+      "615a015966751e05b36e221763d0311b4b4ad44dd0f2234ecc39003f825efb61",
+      "67da55e37a4a8bab65abd37703b7495d72a234795491d0fe3dd99edc1f4849b1"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game sinh tồn xã hội đầu tiên. Là người đứng đầu thành phố cuối cùng trên Trái Đất, bạn phải lo cho cả người dân lẫn công trình. Bạn sẽ đưa ra quyết định gì để mọi người sống sót? Bạn sẽ làm gì khi bị dồn tới đường cùng, và bạn sẽ trở thành người như thế nào?",
+   "nha_phat_trien": "11 bit studios",
+   "nha_phat_hanh": "11 bit studios",
+   "ngay_ra_mat": "24/04/2018",
+   "the_loai_steam": "Mô phỏng, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_98f6b65baef49d0557a04aa701c1b72b66b33c55.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_2fc6ed1e46755d6ad6091d8c1f75d94b912d1144.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_28db92509d505c855b07d480d749119fc147c84c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_710aea3085400765ce450261ecb405ab1207552c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_03fc3089daf0785e3bf34b32c385e80defefaeb4.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_a14917814ab134f26326aca4b97dadf1c9db060b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_3bc7fec657def7156a22aae79e303492015c2b0e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_680799fc8f335607924c5703e10eb62780f91d97.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_5f9c9d5944a98b68b3b57c418f4267a459c757f8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_9f89445fe1e07acc39d3537037f33eb90ad5834e.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_98f6b65baef49d0557a04aa701c1b72b66b33c55.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_2fc6ed1e46755d6ad6091d8c1f75d94b912d1144.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_28db92509d505c855b07d480d749119fc147c84c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_710aea3085400765ce450261ecb405ab1207552c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_03fc3089daf0785e3bf34b32c385e80defefaeb4.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_a14917814ab134f26326aca4b97dadf1c9db060b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_3bc7fec657def7156a22aae79e303492015c2b0e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_680799fc8f335607924c5703e10eb62780f91d97.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_5f9c9d5944a98b68b3b57c418f4267a459c757f8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_9f89445fe1e07acc39d3537037f33eb90ad5834e.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/323190/",
+   "web": "http://www.frostpunkgame.com/",
+   "nguoi_choi": 1842
+  },
+  {
+   "id": "guns-of-eschaton",
+   "ten": "Guns of Eschaton",
+   "appid": 3734220,
+   "ban": "1.0",
+   "ngay": "19/12/2026",
+   "the_loai": "Bắn súng, soulslike",
+   "mo_ta": "Việt hóa đầy đủ (6.299 dòng), giữ tiếng Anh tên riêng, vũ khí và kỹ năng; giữ nguyên mục Cherokee Codex và font gốc. Dạng mod ~mods không sửa file gốc.",
+   "dau_hieu": [
+    "GunsOfEschaton.exe",
+    "DG/Content/Paks",
+    "DG/Binaries"
+   ],
+   "thu_muc_steam": [
+    "Guns of Eschaton"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "DG/",
+     "den": "game:DG/"
+    }
+   ],
+   "sau_khi_cai": "Vào game, chọn ngôn ngữ \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (vị trí English) là có tiếng Việt.",
+   "phien_ban_game": "1.0.3.3",
+   "build_steam": "",
+   "tai": {
+    "file": "GunsOfEschaton_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/GunsOfEschaton_VietHoa.zip",
+    "sha256": "4a12887fef07ccd581102bb8d4bade6855ad3e2ec8383075b4f37b1466842b30",
+    "size": 471557
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/e2af117fbe358809b6c01677796c3e2ddc870912/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/7201ae3bd3f0a0e09b3cc2b5c63709066531aa82/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game bắn súng góc nhìn thứ nhất kiểu soulslike, kéo bạn vào miền Tây hậu tận thế đầy bụi, máu và kinh dị do Viktor Antonov thiết kế. Bạn phải quan sát kẻ địch, tính từng viên đạn, rồi tự tạo lối đánh riêng bằng thuốc súng và lời cầu nguyện. Chơi đơn hoặc phối hợp cùng bạn bè — thẳng tiến về phía Tây đi, tay súng, và chết cùng vùng đất này!",
+   "nha_phat_trien": "Eschatology Entertainment",
+   "nha_phat_hanh": "4Divinity",
+   "ngay_ra_mat": "07/12/2026",
+   "the_loai_steam": "Hành động, Nhập vai (RPG)",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/b108cb5ce57acfbddd990c48a3d5638bf925060b/ss_b108cb5ce57acfbddd990c48a3d5638bf925060b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f361d3f542b5a5cc2f61e9bfa27e4b8c7a6aa036/ss_f361d3f542b5a5cc2f61e9bfa27e4b8c7a6aa036.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/6f7c4522ded2cb7f191e87dfc8f558a6a1d77da5/ss_6f7c4522ded2cb7f191e87dfc8f558a6a1d77da5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/00277e230e9da35af31a4d8916a5d3f7feb4de81/ss_00277e230e9da35af31a4d8916a5d3f7feb4de81.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/adcafe6f1033b2630e001d054920542d10f1c0ac/ss_adcafe6f1033b2630e001d054920542d10f1c0ac.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f0e9555446d19b8c0a0e43511c49a13e50c1593d/ss_f0e9555446d19b8c0a0e43511c49a13e50c1593d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/bb232e03dde58a20358613b090f70af506789a5d/ss_bb232e03dde58a20358613b090f70af506789a5d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d7e3367534d38d4133d7a96830bd3a5b2240879d/ss_d7e3367534d38d4133d7a96830bd3a5b2240879d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/33b87d1b36c2e1d062b5ede7336e0e2d8723eecd/ss_33b87d1b36c2e1d062b5ede7336e0e2d8723eecd.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/500b77cac36c0020e9bf99fa12c3b503c007ecbb/ss_500b77cac36c0020e9bf99fa12c3b503c007ecbb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/b108cb5ce57acfbddd990c48a3d5638bf925060b/ss_b108cb5ce57acfbddd990c48a3d5638bf925060b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/f361d3f542b5a5cc2f61e9bfa27e4b8c7a6aa036/ss_f361d3f542b5a5cc2f61e9bfa27e4b8c7a6aa036.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/6f7c4522ded2cb7f191e87dfc8f558a6a1d77da5/ss_6f7c4522ded2cb7f191e87dfc8f558a6a1d77da5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/00277e230e9da35af31a4d8916a5d3f7feb4de81/ss_00277e230e9da35af31a4d8916a5d3f7feb4de81.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/3734220/",
+   "web": "https://www.4divinity.com/gunsofeschaton",
+   "nguoi_choi": 269
+  },
+  {
+   "id": "han-chen",
+   "ten": "Han Chen (汉尘：腐草为萤)",
+   "appid": 2078910,
+   "ban": "1.0",
+   "ngay": "15/12/2026",
+   "the_loai": "Mô phỏng, sinh tồn",
+   "mo_ta": "Việt hóa toàn bộ cốt truyện, hội thoại, nhiệm vụ, vật phẩm, kỹ năng, giao diện; gõ được tên nhân vật bằng tiếng Việt có dấu (vá nhẹ GameAssembly.dll); phụ đề tiếng Việt cho phim mở đầu.",
+   "dau_hieu": [
+    "HanChen_Data",
+    "HanChen.exe"
+   ],
+   "thu_muc_steam": [
+    "HanChen\\HanChen"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "HanChen_Data/",
+     "den": "game:HanChen_Data/"
+    },
+    {
+     "kieu": "chep",
+     "tu": "GameAssembly.dll",
+     "den": "game:GameAssembly.dll"
+    }
+   ],
+   "sau_khi_cai": "Mở game chơi bình thường, chữ đã là tiếng Việt.",
+   "phien_ban_game": "",
+   "build_steam": "27201932",
+   "tai": {
+    "file": "HanChen_VietHoa_Full.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/HanChen_VietHoa_Full.zip",
+    "sha256": "290c89068bb8654e15cce418cf65af49e3294ab4ade69c719f69245eee0f5ecd",
+    "size": 204764317
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/91031900e6e68976abcdd27b978d362948068697/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/d612a61502b002e639f82ed2b088bc77163e9af0/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:HanChen_Data/StreamingAssets/yoo/HanChen/PackageManifest_HanChen_2026-12-07-989.hash",
+     "sha256": [
+      "14691ced8f8f388fc5ab4aa9c5afe0b18e371264814ea115de03c256a02ae1fc",
+      "82b1b6236b7d4464761b7321dcf613ddb48591f1f327adf7568ebd096d8d921e"
+     ]
+    },
+    {
+     "tep": "game:HanChen_Data/StreamingAssets/yoo/HanChen/PackageManifest_HanChen_2026-12-07-989.bytes",
+     "sha256": [
+      "f6dc5029e7aa257fdcea03cc510592586f4fdec34bf2ccfcbd7efd8f7df5387c",
+      "8a2f8b3357fcea7d995edb50e26d79fbd5e5894d169caeec9c6c001acf1661e2"
+     ]
+    },
+    {
+     "tep": "game:HanChen_Data/il2cpp_data/Metadata/global-metadata.dat",
+     "sha256": [
+      "57b502477db67d479806d85878ee95c0560c66ad6f476f313b114c2304a12a29",
+      "61ba3cdb9e611f738ef4a8f8fe6a27c61d61c6e09177ffaa230449b77deb6402",
+      "ae4b059d777d710123cd9368c79c36bf1021b2101a1e483e35acb8c0ad4972bf"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game mô phỏng sinh tồn và buôn bán, lấy bối cảnh những ngày cuối cùng của nhà Hán ở Trung Quốc. Bạn sống trong vai một người dân thường giữa thời loạn lạc, cùng những người quen vượt qua tháng ngày khó khăn và giữ ấm cho nhau.",
+   "nha_phat_trien": "Lanting Technology",
+   "nha_phat_hanh": "Lanting Technology",
+   "ngay_ra_mat": "21/01/2025",
+   "the_loai_steam": "Mô phỏng, Sinh tồn",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_912290456c8b423dc84a9524265f0f67f9181aba.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_53a2dd6015d96240e610c2e98d676e019482de1d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_6bc3924c2a5ce4b660d871a2e78358a27cf0ddf9.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_818f1ba6796700b4e5e61658635f03d9a0bb9ec6.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_10c24e5f3643237f92849c50361fac7dbd883467.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_7a77da9f5317a1b6ab38812e36a65acf575e8bcb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_d29e75933f4c42259a305761d14b2ce0b15cc138.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_912d102dccc7ebea0d615e715f010d2a1dd1569f.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_323c6abbd6d87f4e89fa8f65f6e4315738df9f01.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_912290456c8b423dc84a9524265f0f67f9181aba.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_53a2dd6015d96240e610c2e98d676e019482de1d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_6bc3924c2a5ce4b660d871a2e78358a27cf0ddf9.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_818f1ba6796700b4e5e61658635f03d9a0bb9ec6.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_10c24e5f3643237f92849c50361fac7dbd883467.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_7a77da9f5317a1b6ab38812e36a65acf575e8bcb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_d29e75933f4c42259a305761d14b2ce0b15cc138.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_912d102dccc7ebea0d615e715f010d2a1dd1569f.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_323c6abbd6d87f4e89fa8f65f6e4315738df9f01.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2078910/",
+   "web": "",
+   "nguoi_choi": 7
+  },
+  {
+   "id": "hollow-knight-silksong",
+   "ten": "Hollow Knight: Silksong",
+   "appid": 1030300,
+   "ban": "1.0",
+   "ngay": "16/12/2026",
+   "the_loai": "Hành động, phiêu lưu",
+   "mo_ta": "Việt hóa toàn bộ thoại, mô tả, nhật ký thợ săn, menu, có cả DLC Sea of Sorrow. Kèm font có đủ dấu tiếng Việt. Tên nhân vật, boss, địa danh giữ tiếng Anh.",
+   "dau_hieu": [
+    "Hollow Knight Silksong_Data",
+    "Hollow Knight Silksong.exe"
+   ],
+   "thu_muc_steam": [
+    "Hollow Knight Silksong"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Hollow Knight Silksong_Data/",
+     "den": "game:Hollow Knight Silksong_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào Tùy chọn > Ngôn ngữ, chọn English (bản Việt hóa đè lên tiếng Anh).",
+   "phien_ban_game": "1.1.33404",
+   "build_steam": "",
+   "tai": {
+    "file": "HollowKnightSilksong_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/HollowKnightSilksong_VietHoa.zip",
+    "sha256": "81003bf0fe5d5565b7d0ebf4bd71e90569afaef94240efd9c8e9acb63a723907",
+    "size": 13380679
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/5a63944159e3d0bf21246b87faaaf87bed08ce36/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/76b04e3e326ddf123c44996fc01c53feb2ecfd03/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Hollow Knight Silksong_Data/ScriptingAssemblies.json",
+     "sha256": [
+      "2a01f30be4367cf28ba0afa88983856d6305fde6ba27507bcf0db1ab46820074",
+      "fa5c43eb8d3733c749cb0d2f344a078607dc02167ea58bf8964251396cce6e1d"
+     ]
+    },
+    {
+     "tep": "game:Hollow Knight Silksong_Data/RuntimeInitializeOnLoads.json",
+     "sha256": [
+      "0fd7f2d6342daf0072c6486065f9b4a7dd1e99ba8dbe100b5f73f66c2a0ecbcd",
+      "8c8f98435444342589efd7d0a6d200e7ce8fc22dcb5009387bbf3b0e73f78914"
+     ]
+    },
+    {
+     "tep": "game:Hollow Knight Silksong_Data/resources.assets",
+     "sha256": [
+      "6ff99a1de262f738bbba42d8b4a34121239242f68089ca38767f09befb356b8f",
+      "0adafcbbe9c467025abe56b24b1e0f9c24c4fa8e7e1e4a6a582105b72bd42d87"
+     ]
+    }
+   ],
+   "gioi_thieu": "Phần tiếp theo của Hollow Knight. Bạn vào vai Hornet, nữ chiến binh bị bắt đến một vương quốc xa lạ do tơ và tiếng hát cai trị. Khám phá thế giới rộng lớn, chiến đấu với hàng trăm loại quái và boss, leo dần lên đỉnh của vương quốc để tìm ra bí mật ẩn giấu ở đó.",
+   "nha_phat_trien": "Team Cherry",
+   "nha_phat_hanh": "Team Cherry",
+   "ngay_ra_mat": "04/09/2025",
+   "the_loai_steam": "Hành động, Phiêu lưu, Indie",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d1a893ec6357b347a55ed929833ba793b57a79d2/ss_d1a893ec6357b347a55ed929833ba793b57a79d2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/856e33e755a0b9a785c645d116036516ea08812b/ss_856e33e755a0b9a785c645d116036516ea08812b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478/ss_8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d907d0cc2b10b5ea4788b8d502cc27787d520c1d/ss_d907d0cc2b10b5ea4788b8d502cc27787d520c1d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/1b93e8131cb6f4bd9e3791a606d0da8f9ee78276/ss_1b93e8131cb6f4bd9e3791a606d0da8f9ee78276.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d20b045b8bdaea6ace2ca4170875772b439c2c2e/ss_d20b045b8bdaea6ace2ca4170875772b439c2c2e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e/ss_2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/dae3a0798c6c59a433b46de8f5ec18b21ad97fcd/ss_dae3a0798c6c59a433b46de8f5ec18b21ad97fcd.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d1a893ec6357b347a55ed929833ba793b57a79d2/ss_d1a893ec6357b347a55ed929833ba793b57a79d2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/856e33e755a0b9a785c645d116036516ea08812b/ss_856e33e755a0b9a785c645d116036516ea08812b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478/ss_8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d907d0cc2b10b5ea4788b8d502cc27787d520c1d/ss_d907d0cc2b10b5ea4788b8d502cc27787d520c1d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/1b93e8131cb6f4bd9e3791a606d0da8f9ee78276/ss_1b93e8131cb6f4bd9e3791a606d0da8f9ee78276.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d20b045b8bdaea6ace2ca4170875772b439c2c2e/ss_d20b045b8bdaea6ace2ca4170875772b439c2c2e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e/ss_2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/dae3a0798c6c59a433b46de8f5ec18b21ad97fcd/ss_dae3a0798c6c59a433b46de8f5ec18b21ad97fcd.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/1030300/",
+   "web": "http://hollowknightsilksong.com/",
+   "nguoi_choi": 24635
+  },
+  {
+   "id": "house-of-legacy",
+   "ten": "House of Legacy",
+   "appid": 2503770,
+   "ban": "0.9.03",
+   "ngay": "",
+   "the_loai": "Mô phỏng gia tộc",
+   "mo_ta": "Ngô Kim Hữu Thế Gia.",
+   "dau_hieu": [
+    "House of Legacy_Data",
+    "House of Legacy.exe"
+   ],
+   "thu_muc_steam": [
+    "House of Legacy"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "House of Legacy_Data/",
+     "den": "game:House of Legacy_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào Settings > Languages, chọn Tiếng Việt.",
+   "phien_ban_game": "0.9.03",
+   "build_steam": "",
+   "tai": {
+    "file": "HouseOfLegacy_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/HouseOfLegacy_VietHoa.zip",
+    "sha256": "483742d784d614f25b8d968a53642a03438197900254ca32215bc856299449a0",
+    "size": 3575256
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/8d52d5bc6449e64c859b00b1669f4a686bb345ce/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/2f847a5213d5d8a05e231f5cbcaad44477841613/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:House of Legacy_Data/globalgamemanagers",
+     "sha256": [
+      "0c4e991e7600c5b03c828491b530d454394d64209c3e7b847c99df04e382d9e3",
+      "361cad253c1b615c0e38609ee650a1590642bd6a1e249e4c5cc72b6740a17b26"
+     ]
+    }
+   ],
+   "gioi_thieu": "Vào vai người đứng đầu một gia tộc sa sút, chỉ còn căn nhà xập xệ và chút hy vọng. Từng bước gây dựng lại bằng tính toán, buôn bán và ngoại giao để trở thành một trong những gia tộc quyền thế nhất, rồi để lại dấu ấn trong lịch sử.",
+   "nha_phat_trien": "S3 Studio",
+   "nha_phat_hanh": "Thermite Games",
+   "ngay_ra_mat": "14/05/2025",
+   "the_loai_steam": "Phiêu lưu, Nhập vai (RPG), Mô phỏng, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/607ec636496e7ba3519d1432680b4d132e455a55/ss_607ec636496e7ba3519d1432680b4d132e455a55.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/31eee195e230b4eccb07c8817b6983a9cf899863/ss_31eee195e230b4eccb07c8817b6983a9cf899863.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/228ef49e0577b3025e671e8371c378cdf5451521/ss_228ef49e0577b3025e671e8371c378cdf5451521.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/ea2f02207edf03e755cb5c2b4960b437282b78ab/ss_ea2f02207edf03e755cb5c2b4960b437282b78ab.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/727a3015cebe3041c7fb43354961883e03abea08/ss_727a3015cebe3041c7fb43354961883e03abea08.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/154ed6adaa1ecbf0f264561d4d47abba4d02961d/ss_154ed6adaa1ecbf0f264561d4d47abba4d02961d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/cdd9fefb918ef00f4f3f1bac0c6987d4e3460a82/ss_cdd9fefb918ef00f4f3f1bac0c6987d4e3460a82.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/6678fce9f2cacd410bc3555baf1fef75268cff92/ss_6678fce9f2cacd410bc3555baf1fef75268cff92.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/855038e73bcc4264537a52851eed147e9a562706/ss_855038e73bcc4264537a52851eed147e9a562706.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/1415916a48b7c2d9fe98637fed59d06555cd7e11/ss_1415916a48b7c2d9fe98637fed59d06555cd7e11.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/607ec636496e7ba3519d1432680b4d132e455a55/ss_607ec636496e7ba3519d1432680b4d132e455a55.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/31eee195e230b4eccb07c8817b6983a9cf899863/ss_31eee195e230b4eccb07c8817b6983a9cf899863.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/228ef49e0577b3025e671e8371c378cdf5451521/ss_228ef49e0577b3025e671e8371c378cdf5451521.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/ea2f02207edf03e755cb5c2b4960b437282b78ab/ss_ea2f02207edf03e755cb5c2b4960b437282b78ab.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/727a3015cebe3041c7fb43354961883e03abea08/ss_727a3015cebe3041c7fb43354961883e03abea08.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/154ed6adaa1ecbf0f264561d4d47abba4d02961d/ss_154ed6adaa1ecbf0f264561d4d47abba4d02961d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/cdd9fefb918ef00f4f3f1bac0c6987d4e3460a82/ss_cdd9fefb918ef00f4f3f1bac0c6987d4e3460a82.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/6678fce9f2cacd410bc3555baf1fef75268cff92/ss_6678fce9f2cacd410bc3555baf1fef75268cff92.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/855038e73bcc4264537a52851eed147e9a562706/ss_855038e73bcc4264537a52851eed147e9a562706.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/1415916a48b7c2d9fe98637fed59d06555cd7e11/ss_1415916a48b7c2d9fe98637fed59d06555cd7e11.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2503770/",
+   "web": "https://www.thermitegames.com/",
+   "nguoi_choi": 158
+  },
+  {
+   "id": "kynseed",
+   "ten": "Kynseed",
+   "appid": 758870,
+   "ban": "1.0",
+   "ngay": "10/12/2026",
+   "the_loai": "Nông trại, phiêu lưu",
+   "mo_ta": "Có xưng hô theo người nói. Dùng trình cài riêng (vá nhẹ Kynseed.exe).",
+   "dau_hieu": [
+    "Kynseed.exe"
+   ],
+   "thu_muc_steam": [
+    "Kynseed"
+   ],
+   "cai": [
+    {
+     "kieu": "chay",
+     "exe": "XomTroVietHoa_Kynseed.exe"
+    }
+   ],
+   "sau_khi_cai": "Vào Options > Language, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\".",
+   "phien_ban_game": "1.3.2.14761",
+   "build_steam": "26295747",
+   "tai": {
+    "file": "Kynseed_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Kynseed_VietHoa.zip",
+    "sha256": "2c54189e4bdf2b87fe6aecb8947ee821c83177c6cbf85cac47d2f9e26027c466",
+    "size": 3327266
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Bắt đầu một đời phiêu lưu trong thế giới đẹp đẽ, đầy sáng tạo và bí ẩn. Lập gia đình, sửa sang nông trại, mở cửa hàng, chế tạo đồ và đánh nhau với những con quái vật tinh quái.",
+   "nha_phat_trien": "PixelCount Studios",
+   "nha_phat_hanh": "PixelCount Studios",
+   "ngay_ra_mat": "06/12/2022",
+   "the_loai_steam": "Phiêu lưu, Indie, Nhập vai (RPG), Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/babaaa664bdff2b899c3b05e302aaf96e4b2815c/ss_babaaa664bdff2b899c3b05e302aaf96e4b2815c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_afb06497e0ab114166d78ec8dc6561e30dbf975f.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_16ebcd77302b5c5310678a3068ebc7ed66f5a161.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_fbc14b18ad587cfecc9edf725aa3b73913a91ab6.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_fc3ae22e7c4edcde22468b52f4e12388973656bf.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_f9b6e34332c5f06030934346c6a3b8ce8eafcdee.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_a4ba07984ae6d90e9ff1473cfe4a5c12848b7c1b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_97550317243922625c8722a7abe38722d20196d4.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_e689b4b41584087019de5a2a41e6cbed5498e2a1.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_212a3321fc03b7ac4d17089687e97b8fe7a50b38.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/babaaa664bdff2b899c3b05e302aaf96e4b2815c/ss_babaaa664bdff2b899c3b05e302aaf96e4b2815c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_afb06497e0ab114166d78ec8dc6561e30dbf975f.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_16ebcd77302b5c5310678a3068ebc7ed66f5a161.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_fbc14b18ad587cfecc9edf725aa3b73913a91ab6.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_fc3ae22e7c4edcde22468b52f4e12388973656bf.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_f9b6e34332c5f06030934346c6a3b8ce8eafcdee.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_a4ba07984ae6d90e9ff1473cfe4a5c12848b7c1b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_97550317243922625c8722a7abe38722d20196d4.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_e689b4b41584087019de5a2a41e6cbed5498e2a1.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_212a3321fc03b7ac4d17089687e97b8fe7a50b38.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/758870/",
+   "web": "https://kynseed.com",
+   "nguoi_choi": 95
+  },
+  {
+   "id": "lightyear-frontier",
+   "ten": "Lightyear Frontier",
+   "appid": 1677110,
+   "ban": "3",
+   "ngay": "24/12/2026",
+   "the_loai": "Nông trại, khám phá",
+   "mo_ta": "Dành cho game bản v1.0.2642 (cập nhật 14/12/2026). Viết lại mô tả và lời thoại cho mượt hơn, thống nhất tên gọi, sửa nhiều chỗ dịch sai, dịch thêm hiệu ứng cây trồng.",
+   "dau_hieu": [
+    "FarMech/Content/Paks",
+    "FarMech/Binaries"
+   ],
+   "thu_muc_steam": [
+    "Lightyear Frontier"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "FarMech/Content/Paks/",
+     "den": "game:FarMech/Content/Paks/"
+    }
+   ],
+   "sau_khi_cai": "Mở game, để ngôn ngữ English là có tiếng Việt.",
+   "phien_ban_game": "1.0.2642",
+   "build_steam": "27294923",
+   "thay_doi": [
+    {
+     "ban": "3",
+     "ngay": "24/12/2026",
+     "muc": [
+      "Theo kịp bản game 1.0.2642.",
+      "Viết lại mô tả và lời thoại cho mượt hơn.",
+      "Thống nhất tên gọi và sửa nhiều chỗ dịch sai.",
+      "Dịch thêm hiệu ứng cây trồng."
+     ]
+    }
+   ],
+   "tai": {
+    "file": "LightyearFrontier_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/LightyearFrontier_VietHoa.zip",
+    "sha256": "3bf1d9132554fa2f6dbcf1622e4b9013c04b6be2d64d0bd71541f5205690bb3e",
+    "size": 765201
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/f4aec944f634f189990fe69e6d353b5609787955/header_alt_assets_7.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/2d800bfcb05d3902fc42cfe42b4fbd89be9b4dbe/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/d275fa34456382233ac9a49701504bd37f9a2df4/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game nông trại thế giới mở thư giãn, nơi cỗ máy mech của bạn lo hết việc nặng. Xây nông trại theo ý mình và tự động hóa việc chăm sóc. Nâng cấp mech để dọn cả khu rừng, cày cả cánh đồng, hoặc cùng tối đa ba người bạn ngồi ngắm hoàng hôn.",
+   "nha_phat_trien": "FRAME BREAK",
+   "nha_phat_hanh": "FRAME BREAK, Coffee Stain Publishing",
+   "ngay_ra_mat": "04/11/2026",
+   "the_loai_steam": "",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/2c3ca4c0415ebc5ef4ad1e3bd4b09fbf168c75ab/ss_2c3ca4c0415ebc5ef4ad1e3bd4b09fbf168c75ab.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/5e11f0d738107beaa6a0a57b716141afdb00972a/ss_5e11f0d738107beaa6a0a57b716141afdb00972a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/7e6bbccfc2cba96aa3bcebb68f9ff733b5bee1c1/ss_7e6bbccfc2cba96aa3bcebb68f9ff733b5bee1c1.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/8773e5229ca4d115d40bbec7de35ba1b8d9e3462/ss_8773e5229ca4d115d40bbec7de35ba1b8d9e3462.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/a723c0075d10277e60e344a17c015cb1c3808381/ss_a723c0075d10277e60e344a17c015cb1c3808381.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/bab80e3f0f895f613656d88f3e7fe077e614adb0/ss_bab80e3f0f895f613656d88f3e7fe077e614adb0.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/8fa9287aebf6ce597b92472404dd32277f74a8c1/ss_8fa9287aebf6ce597b92472404dd32277f74a8c1.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/2120fe05ca9f0687db6eb9372922459e6f433eed/ss_2120fe05ca9f0687db6eb9372922459e6f433eed.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/8632ffc3fa39711db3e15fcbe2ec7aebf4053c63/ss_8632ffc3fa39711db3e15fcbe2ec7aebf4053c63.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/904c4604704e6e5ebf36eb4ab5cd20c53fb8789d/ss_904c4604704e6e5ebf36eb4ab5cd20c53fb8789d.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/2c3ca4c0415ebc5ef4ad1e3bd4b09fbf168c75ab/ss_2c3ca4c0415ebc5ef4ad1e3bd4b09fbf168c75ab.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/5e11f0d738107beaa6a0a57b716141afdb00972a/ss_5e11f0d738107beaa6a0a57b716141afdb00972a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/7e6bbccfc2cba96aa3bcebb68f9ff733b5bee1c1/ss_7e6bbccfc2cba96aa3bcebb68f9ff733b5bee1c1.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/8773e5229ca4d115d40bbec7de35ba1b8d9e3462/ss_8773e5229ca4d115d40bbec7de35ba1b8d9e3462.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/a723c0075d10277e60e344a17c015cb1c3808381/ss_a723c0075d10277e60e344a17c015cb1c3808381.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/bab80e3f0f895f613656d88f3e7fe077e614adb0/ss_bab80e3f0f895f613656d88f3e7fe077e614adb0.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/8fa9287aebf6ce597b92472404dd32277f74a8c1/ss_8fa9287aebf6ce597b92472404dd32277f74a8c1.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/2120fe05ca9f0687db6eb9372922459e6f433eed/ss_2120fe05ca9f0687db6eb9372922459e6f433eed.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/8632ffc3fa39711db3e15fcbe2ec7aebf4053c63/ss_8632ffc3fa39711db3e15fcbe2ec7aebf4053c63.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/904c4604704e6e5ebf36eb4ab5cd20c53fb8789d/ss_904c4604704e6e5ebf36eb4ab5cd20c53fb8789d.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/1677110/",
+   "web": "https://lightyearfrontier.com/",
+   "nguoi_choi": 460
+  },
+  {
+   "id": "moon-sweepers",
+   "ten": "Moon Sweepers",
+   "appid": 5335510,
+   "ban": "2.0",
+   "ngay": "23/12/2026",
+   "the_loai": "Hợp tác",
+   "mo_ta": "Cập nhật cho game bản 1.1.2 (thêm phần phòng nghiên cứu, Moon Pinball và Sao Hỏa), đồng nhất thuật ngữ toàn bộ bản dịch. Tiếng Việt nằm ở vị trí tiếng Pháp.",
+   "dau_hieu": [
+    "MoonSweepers_Data",
+    "MoonSweepers.exe"
+   ],
+   "thu_muc_steam": [
+    "Moon Sweepers"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "MoonSweepers_Data/",
+     "den": "game:MoonSweepers_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào Settings > Language, chọn Français để bật tiếng Việt.",
+   "phien_ban_game": "1.1.2",
+   "build_steam": "27596448",
+   "thay_doi": [
+    {
+     "ban": "2.0",
+     "ngay": "23/12/2026",
+     "muc": [
+      "Theo kịp bản game 1.1.2: thêm phần phòng nghiên cứu, Moon Pinball và Sao Hỏa.",
+      "Đồng nhất thuật ngữ trong toàn bộ bản dịch."
+     ]
+    }
+   ],
+   "tai": {
+    "file": "MoonSweepers_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/MoonSweepers_VietHoa.zip",
+    "sha256": "3c7163b40bdecf3e2923a01d6737a00b07ee111a0462b8286e039d2c8854a0e1",
+    "size": 302504652
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/b11598a928ea1ac19bfa83eec2ab071a93ec7313/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/96be25d2fcd970087569af58184ede859f213256/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:MoonSweepers_Data/resources.assets",
+     "sha256": [
+      "020c865f23ef1f650f234cbc1bc9e9b3585d42bc4b72cd32eaa740253b16bb57",
+      "56c74faacda04e3aed6b35d264abd8700a1c3b47bb4a3a78ee263565e50a329a",
+      "e16a04f2c30d66754f98b1296b3a29c3c2c9efc0434da54a79a7dbd54df4814e",
+      "51254c35461c891f81400b3f9c8e13a88c4c2e3abcf9b0ce18013fbeda371fcb"
+     ]
+    }
+   ],
+   "gioi_thieu": "Cả Mặt Trăng cần lau dọn, mà khởi đầu chỉ có một cái bàn chải. Cùng tối đa 16 người chơi gom bụi mặt trăng đem bán, nâng cấp dụng cụ và mở khóa xe dọn dẹp. Biến công việc vớ vẩn thành cơ ngơi phát đạt, nếu bạn bè chịu giúp thật.",
+   "nha_phat_trien": "DragDrop Games",
+   "nha_phat_hanh": "DragDrop Games",
+   "ngay_ra_mat": "23/10/2026",
+   "the_loai_steam": "Hành động, Đơn giản, Indie, Mô phỏng, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/706314331b3f2848baafc87905428b32e380b187/ss_706314331b3f2848baafc87905428b32e380b187.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/6985c316ef6f0988ea33b17954c097268134e3d1/ss_6985c316ef6f0988ea33b17954c097268134e3d1.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/76c76f72cc035c7e0fc49ea971e0bf1c6e1ba6fa/ss_76c76f72cc035c7e0fc49ea971e0bf1c6e1ba6fa.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/20a903f07aa2753cc99f11e26f08784f52ce5560/ss_20a903f07aa2753cc99f11e26f08784f52ce5560.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/63b9ea049e9f963379a0c671043965a8241818f9/ss_63b9ea049e9f963379a0c671043965a8241818f9.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/86c13ff24fc6eea6b8199b88a0fe3a6a6009febb/ss_86c13ff24fc6eea6b8199b88a0fe3a6a6009febb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/e9fe23641e5bf08387202dcfabf5450a6a0c5de2/ss_e9fe23641e5bf08387202dcfabf5450a6a0c5de2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/dfa019b7d256412ddd4db7349da5c41d6e4407c6/ss_dfa019b7d256412ddd4db7349da5c41d6e4407c6.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076/ss_e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b/ss_cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/706314331b3f2848baafc87905428b32e380b187/ss_706314331b3f2848baafc87905428b32e380b187.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/6985c316ef6f0988ea33b17954c097268134e3d1/ss_6985c316ef6f0988ea33b17954c097268134e3d1.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/76c76f72cc035c7e0fc49ea971e0bf1c6e1ba6fa/ss_76c76f72cc035c7e0fc49ea971e0bf1c6e1ba6fa.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/20a903f07aa2753cc99f11e26f08784f52ce5560/ss_20a903f07aa2753cc99f11e26f08784f52ce5560.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/63b9ea049e9f963379a0c671043965a8241818f9/ss_63b9ea049e9f963379a0c671043965a8241818f9.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/86c13ff24fc6eea6b8199b88a0fe3a6a6009febb/ss_86c13ff24fc6eea6b8199b88a0fe3a6a6009febb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/e9fe23641e5bf08387202dcfabf5450a6a0c5de2/ss_e9fe23641e5bf08387202dcfabf5450a6a0c5de2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/dfa019b7d256412ddd4db7349da5c41d6e4407c6/ss_dfa019b7d256412ddd4db7349da5c41d6e4407c6.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076/ss_e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b/ss_cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/5335510/",
+   "web": "https://www.dragdrop.games/",
+   "nguoi_choi": 16708
+  },
+  {
+   "id": "morbid-metal",
+   "ten": "Morbid Metal",
+   "appid": 1866130,
+   "ban": "1.0",
+   "ngay": "",
+   "the_loai": "Hành động",
+   "mo_ta": "Việt hóa 100%.",
+   "dau_hieu": [
+    "Morbid Metal_Data",
+    "Morbid Metal.exe"
+   ],
+   "thu_muc_steam": [
+    "Morbid Metal"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Morbid Metal_Data/",
+     "den": "game:Morbid Metal_Data/"
+    }
+   ],
+   "sau_khi_cai": "Mở game là chơi tiếng Việt.",
+   "phien_ban_game": "",
+   "build_steam": "25881919",
+   "tai": {
+    "file": "MorbidMetal_Viethoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/MorbidMetal_Viethoa.zip",
+    "sha256": "56ca98163c348d497d303d1d555aa01fd069a11afba4a9e700de556d3784cb18",
+    "size": 489445367
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/b92703e64b423aeb709605a4d67ae005791b8485/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/bf0282b510d66439d9bb30db430949dfc7a3f8c8/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/02cc4c2ea59283134cdd1f442e21db662cd6d758/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Morbid Metal_Data/StreamingAssets/aa/catalog.bin",
+     "sha256": [
+      "56d2a0aad452f55b19d95da8cc0960531454eb8827e37dc7b7ed191f4a8a4036",
+      "b1c159c82a0d0b11b610f81710ebc7a5d67d647992a230f32bff09d9b32a75a6"
+     ]
+    },
+    {
+     "tep": "game:Morbid Metal_Data/sharedassets3.assets",
+     "sha256": [
+      "902b0318932ea2b1a747349fe1bf66c39dbb54bdfb77ff283914154258cffa1a",
+      "fb06efcff038c94449b08467a45ff9e32fbc035a9f58f121ed3a3a013c1f14e5"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game hành động chặt chém roguelite, bạn biến hình qua lại giữa nhiều nhân vật mạnh mẽ ngay trong trận để tung combo riêng của từng người, quét sạch bầy máy móc và đánh bại những con trùm hung hãn.",
+   "nha_phat_trien": "SCREEN JUICE",
+   "nha_phat_hanh": "Ubisoft",
+   "ngay_ra_mat": "08/04/2026",
+   "the_loai_steam": "Hành động",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/e731cfe3f825756e0be451abad5a98371a1f6df5/ss_e731cfe3f825756e0be451abad5a98371a1f6df5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/af6bac63c6cc3eef630332c244ea829f48cc02aa/ss_af6bac63c6cc3eef630332c244ea829f48cc02aa.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/9219a5343a25e9202af1f1aa43ffac69c064a2a7/ss_9219a5343a25e9202af1f1aa43ffac69c064a2a7.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/7b19fb6f66dc2a7a084b6bfcc8afffea6a5911e1/ss_7b19fb6f66dc2a7a084b6bfcc8afffea6a5911e1.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/1a84d5f18d37d19827b05af964147aadc208b3a8/ss_1a84d5f18d37d19827b05af964147aadc208b3a8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/a25a890012d74bff90bb104a3bf3a3318d6c6a8c/ss_a25a890012d74bff90bb104a3bf3a3318d6c6a8c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/8dfe8fb1b153848eaf10e084c8e05720086614d3/ss_8dfe8fb1b153848eaf10e084c8e05720086614d3.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/c189e3374f01749f5c080cbac1181fe813a1262b/ss_c189e3374f01749f5c080cbac1181fe813a1262b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/ee60b72b15d918a767ca0198831d6bfa22dde4a7/ss_ee60b72b15d918a767ca0198831d6bfa22dde4a7.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/86ad18020b636ba257f398fcafac71be25fcf45c/ss_86ad18020b636ba257f398fcafac71be25fcf45c.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/e731cfe3f825756e0be451abad5a98371a1f6df5/ss_e731cfe3f825756e0be451abad5a98371a1f6df5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/af6bac63c6cc3eef630332c244ea829f48cc02aa/ss_af6bac63c6cc3eef630332c244ea829f48cc02aa.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/9219a5343a25e9202af1f1aa43ffac69c064a2a7/ss_9219a5343a25e9202af1f1aa43ffac69c064a2a7.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/7b19fb6f66dc2a7a084b6bfcc8afffea6a5911e1/ss_7b19fb6f66dc2a7a084b6bfcc8afffea6a5911e1.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/1a84d5f18d37d19827b05af964147aadc208b3a8/ss_1a84d5f18d37d19827b05af964147aadc208b3a8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/a25a890012d74bff90bb104a3bf3a3318d6c6a8c/ss_a25a890012d74bff90bb104a3bf3a3318d6c6a8c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/8dfe8fb1b153848eaf10e084c8e05720086614d3/ss_8dfe8fb1b153848eaf10e084c8e05720086614d3.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/c189e3374f01749f5c080cbac1181fe813a1262b/ss_c189e3374f01749f5c080cbac1181fe813a1262b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/ee60b72b15d918a767ca0198831d6bfa22dde4a7/ss_ee60b72b15d918a767ca0198831d6bfa22dde4a7.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/86ad18020b636ba257f398fcafac71be25fcf45c/ss_86ad18020b636ba257f398fcafac71be25fcf45c.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/1866130/",
+   "web": "https://screen-juice.com/",
+   "nguoi_choi": 24
+  },
+  {
+   "id": "pukey-goddess-shot-trick",
+   "ten": "PUKEY GODDESS SHOT TRICK (Drunken Goddess Reflux)",
+   "appid": 4150720,
+   "ban": "1.0",
+   "ngay": "18/12/2026",
+   "the_loai": "Thẻ bài, sinh tồn",
+   "mo_ta": "Việt hóa 100% (1.447 dòng) sát gốc Nhật, giữ nguyên tên thẻ bài và rượu Địa Ngục. Dạng mod ~mods không sửa file gốc.",
+   "dau_hieu": [
+    "PUKEY_GODDESS_SHOT_TRICK/Content/Paks",
+    "PUKEY_GODDESS_SHOT_TRICK.exe"
+   ],
+   "thu_muc_steam": [
+    "PUKEY_GODDESS_SHOT_TRICK",
+    "PUKEY GODDESS SHOT TRICK",
+    "Drunken Goddess Reflux"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "PUKEY_GODDESS_SHOT_TRICK/Content/Paks/~mods/",
+     "den": "game:PUKEY_GODDESS_SHOT_TRICK/Content/Paks/~mods/"
+    }
+   ],
+   "sau_khi_cai": "Vào Settings > Language, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (ở vị trí tiếng Anh English).",
+   "phien_ban_game": "1.0.2",
+   "build_steam": "",
+   "tai": {
+    "file": "PukeyGoddessShotTrick_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/PukeyGoddessShotTrick_VietHoa.zip",
+    "sha256": "3d81198540bbecc791a82b2b5ef7a87662e6aa86858b94313fa18c3205e7c54a",
+    "size": 547563
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/2115f81764d926edd8bf36ad837495c2adce1f10/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/0b2e119f292fa34eb765f05684715f3a8cb5812e/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Lạc vào Pandemonium — quán bar tăm tối dưới Địa Ngục, bạn phải đấu rượu sinh tử kiểu Russian roulette với nữ ác quỷ rượu chè Femme Soule. Ai uống tới mức nôn trước thì thua! Kết hợp các thẻ bài mánh khóe, đổi luật bàn nhậu và đọc vị đối thủ để giữ lấy linh hồn của mình.",
+   "nha_phat_trien": "Alliance Arts, WHO YOU",
+   "nha_phat_hanh": " Alliance Arts",
+   "ngay_ra_mat": "08/12/2026",
+   "the_loai_steam": "Phiêu lưu, Đơn giản, Indie",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/4a7e5afcd338d786241a08a8bfb7ebeabec2ffd4/ss_4a7e5afcd338d786241a08a8bfb7ebeabec2ffd4.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/48edaab1d821ef2e8ffc3e233363ceb6b3c04a5d/ss_48edaab1d821ef2e8ffc3e233363ceb6b3c04a5d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/f354b24b2641c24ef45b396f5da6b117ed872d6a/ss_f354b24b2641c24ef45b396f5da6b117ed872d6a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/e9051c7be3d5b8b7ccdc05518d3e278fc575485f/ss_e9051c7be3d5b8b7ccdc05518d3e278fc575485f.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/c5f4cd66f44b37b84925581a9d3d5679902416d3/ss_c5f4cd66f44b37b84925581a9d3d5679902416d3.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/41a075ad28ad98358922f03c251ce336aeb5a7dc/ss_41a075ad28ad98358922f03c251ce336aeb5a7dc.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/71646f42503d6d8ca24bcf3f4277533c6dfae8ff/ss_71646f42503d6d8ca24bcf3f4277533c6dfae8ff.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/4a7e5afcd338d786241a08a8bfb7ebeabec2ffd4/ss_4a7e5afcd338d786241a08a8bfb7ebeabec2ffd4.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/48edaab1d821ef2e8ffc3e233363ceb6b3c04a5d/ss_48edaab1d821ef2e8ffc3e233363ceb6b3c04a5d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/f354b24b2641c24ef45b396f5da6b117ed872d6a/ss_f354b24b2641c24ef45b396f5da6b117ed872d6a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/e9051c7be3d5b8b7ccdc05518d3e278fc575485f/ss_e9051c7be3d5b8b7ccdc05518d3e278fc575485f.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/c5f4cd66f44b37b84925581a9d3d5679902416d3/ss_c5f4cd66f44b37b84925581a9d3d5679902416d3.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/41a075ad28ad98358922f03c251ce336aeb5a7dc/ss_41a075ad28ad98358922f03c251ce336aeb5a7dc.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/71646f42503d6d8ca24bcf3f4277533c6dfae8ff/ss_71646f42503d6d8ca24bcf3f4277533c6dfae8ff.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/4150720/",
+   "web": "",
+   "nguoi_choi": 11326
+  },
+  {
+   "id": "realm-of-ink",
+   "ten": "Realm of Ink",
+   "appid": 2597080,
+   "ban": "1.1",
+   "ngay": "23/12/2026",
+   "the_loai": "Hành động roguelite",
+   "mo_ta": "Bản dịch 1.1 (23/12/2026) — Bản Việt hóa Realm of Ink (Mặc Cảnh) miễn phí, dịch 100% giao diện, kỹ năng, vật phẩm và cốt truyện từ tiếng Trung gốc (cập nhật cho bản game mới nhất). Font tiếng Việt rõ nét, cài và gỡ chỉ với một nút.",
+   "dau_hieu": [
+    "Realm of Ink_Data",
+    "Realm of Ink.exe"
+   ],
+   "thu_muc_steam": [
+    "Realm of Ink"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Realm of Ink_Data/",
+     "den": "game:Realm of Ink_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào Settings > Languages, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (đè lên English).",
+   "phien_ban_game": "1.13",
+   "build_steam": "",
+   "thay_doi": [
+    {
+     "ban": "1.1",
+     "ngay": "23/12/2026",
+     "muc": [
+      "Theo kịp bản game 1.13.",
+      "Dịch đủ 100% giao diện, kỹ năng, vật phẩm và cốt truyện."
+     ]
+    }
+   ],
+   "tai": {
+    "file": "RealmOfInk_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/RealmOfInk_VietHoa.zip",
+    "sha256": "ac6654b3ca81c77dc5d6b2cb9be6c360f4330eab72bf803ac0bf17fad5c8965a",
+    "size": 7530163
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/e8946a403605c4981d38cdbbb8da27343f972cd7/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Realm of Ink_Data/StreamingAssets/bansheegz_database.bytes",
+     "sha256": [
+      "5c9c4cf0c5e92e9f7f8a0aacc0b20fe9e8e42651c7be320e2f37d05461a2bea4",
+      "8dd7844b84a0139447904e44e898f3a9c7207dc047acff8a60276bd52b74de25"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game hành động roguelite phong cách thủy mặc lấy cảm hứng từ Liêu Trai Chí Dị. Vào vai nữ hiệp Đan Chu truy đuổi hồ yêu trong thế giới tranh mực, dần khám phá sự thật rằng mình chỉ là một nhân vật bị định sẵn trong cuốn sách. Kết hợp hàng chục Mặc Bảo, Kỳ Trân và hình thái chiến đấu khác nhau để tự viết lại số phận.",
+   "nha_phat_trien": "Leap Studio",
+   "nha_phat_hanh": "4Divinity",
+   "ngay_ra_mat": "26/05/2026",
+   "the_loai_steam": "Hành động, Phiêu lưu, Indie, Nhập vai (RPG)",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/16c6530443c22c23ff16d79bcf1cca2b97ede5fa/ss_16c6530443c22c23ff16d79bcf1cca2b97ede5fa.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/391361ef47d2d8b8d50c1cdd24d89019d24822da/ss_391361ef47d2d8b8d50c1cdd24d89019d24822da.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/1f127d730f3a5603ba7e26f2cc8b5beb1553b2f5/ss_1f127d730f3a5603ba7e26f2cc8b5beb1553b2f5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/239abdf50fa965b77d4dad6bff6fb1739bd4c28a/ss_239abdf50fa965b77d4dad6bff6fb1739bd4c28a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/994fb1fd646505f650980aacdd3492aa3bab239c/ss_994fb1fd646505f650980aacdd3492aa3bab239c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/f5cd072bae14b46965534a3eef1c86f6c692de57/ss_f5cd072bae14b46965534a3eef1c86f6c692de57.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/ss_3db333e70e9dfbf3d7c65b14ab727f910f1119b9.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/5bd4eb269fca701ab8672b437df901b1bb0567fb/ss_5bd4eb269fca701ab8672b437df901b1bb0567fb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/ss_f669d7a9886544f6cd64e9f86e3660253cbb0c4d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/8d09bfbed03fc5f5509bf324e4eb04cdeb447ca7/ss_8d09bfbed03fc5f5509bf324e4eb04cdeb447ca7.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/16c6530443c22c23ff16d79bcf1cca2b97ede5fa/ss_16c6530443c22c23ff16d79bcf1cca2b97ede5fa.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/391361ef47d2d8b8d50c1cdd24d89019d24822da/ss_391361ef47d2d8b8d50c1cdd24d89019d24822da.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/1f127d730f3a5603ba7e26f2cc8b5beb1553b2f5/ss_1f127d730f3a5603ba7e26f2cc8b5beb1553b2f5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/239abdf50fa965b77d4dad6bff6fb1739bd4c28a/ss_239abdf50fa965b77d4dad6bff6fb1739bd4c28a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/994fb1fd646505f650980aacdd3492aa3bab239c/ss_994fb1fd646505f650980aacdd3492aa3bab239c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/f5cd072bae14b46965534a3eef1c86f6c692de57/ss_f5cd072bae14b46965534a3eef1c86f6c692de57.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/ss_3db333e70e9dfbf3d7c65b14ab727f910f1119b9.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/5bd4eb269fca701ab8672b437df901b1bb0567fb/ss_5bd4eb269fca701ab8672b437df901b1bb0567fb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/ss_f669d7a9886544f6cd64e9f86e3660253cbb0c4d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/8d09bfbed03fc5f5509bf324e4eb04cdeb447ca7/ss_8d09bfbed03fc5f5509bf324e4eb04cdeb447ca7.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2597080/",
+   "web": "",
+   "nguoi_choi": 425
+  },
+  {
+   "id": "sandcastle",
+   "ten": "Sandcastle",
+   "appid": 3216520,
+   "ban": "1.0",
+   "ngay": "21/12/2026",
+   "the_loai": "Mô phỏng, thư giãn",
+   "mo_ta": "Bản Việt hóa Sandcastle miễn phí, dịch đầy đủ giao diện, vật phẩm, mục tiêu, hướng dẫn và 16 mẩu nhật ký trong chai. Dùng font gốc đủ dấu Việt rõ nét, cài và gỡ chỉ với một nút.",
+   "dau_hieu": [
+    "Sandcastle_Data",
+    "Sandcastle.exe"
+   ],
+   "thu_muc_steam": [
+    "Sandcastle"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Sandcastle_Data/",
+     "den": "game:Sandcastle_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào game là có tiếng Việt luôn (đã đè lên English). Trong Cài đặt > Ngôn ngữ hiển thị \"Tiếng Việt (Xóm Trọ Việt Hóa)\".",
+   "phien_ban_game": "",
+   "build_steam": "27471280",
+   "tai": {
+    "file": "Sandcastle_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Sandcastle_VietHoa.zip",
+    "sha256": "5c87b1fcbdb723a72a3e773897b54c7d5a7e70811c2a56efd1e1a3bd58362f95",
+    "size": 47491776
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/32a096d34be1472a135bf1cf2dfd60d1660f8f4a/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/5e1426c06e5e9f399abfcd73cee0fb5bc3c7fd02/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/75e98837900dd4f2596f3baf3e8519b91a7f6c69/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Sandcastle_Data/sharedassets0.assets",
+     "sha256": [
+      "69dcfc025985d0340de9ea149daf0366d6df1652b99349421f5d2a4e4d067dab",
+      "bd3079120173ba0b4aa10015d000dd41cb190005e78234182ad366b5df4461fa"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game mô phỏng xây lâu đài cát thư giãn trên bờ biển nhiệt đới đầy nắng. Tự tay đào hào, dựng tháp và tường thành, rồi trang trí bằng gỗ trôi, sỏi đá, vỏ sò và rong biển. Sóng vỗ nhẹ nhàng, thủy triều êm dịu và bảng màu ấm áp biến mỗi lần xây dựng thành một phút giây yên bình.",
+   "nha_phat_trien": "Bubblebird Studio",
+   "nha_phat_hanh": "Future Friends Games",
+   "ngay_ra_mat": "15/12/2026",
+   "the_loai_steam": "Đơn giản, Indie, Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/405c05941c64dc93e574064e2dae1c061f9c51ef/ss_405c05941c64dc93e574064e2dae1c061f9c51ef.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/09e2e028b7a1d9a4b5540cf121534dfeead1885b/ss_09e2e028b7a1d9a4b5540cf121534dfeead1885b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/c3e7475233b1980adef0fa4d95c8eb7b98623670/ss_c3e7475233b1980adef0fa4d95c8eb7b98623670.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/8b551a2509013d896d218a8fb728c94fe23bc99c/ss_8b551a2509013d896d218a8fb728c94fe23bc99c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/ebb58738f532601419962284488620eb1cce5b8b/ss_ebb58738f532601419962284488620eb1cce5b8b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/9749688d626884660fff7ed3f5f76624699f9206/ss_9749688d626884660fff7ed3f5f76624699f9206.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/3ecb52d5aba7c31964a1d8f760e9b6f21afd7f50/ss_3ecb52d5aba7c31964a1d8f760e9b6f21afd7f50.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7b0555eaa1e9847555e063694ed9addc9afd0a12/ss_7b0555eaa1e9847555e063694ed9addc9afd0a12.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7a5746de462373bf2565d25e27f0c1204eb462eb/ss_7a5746de462373bf2565d25e27f0c1204eb462eb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/4c754b1544209e5b719780712dc8b603b45a9343/ss_4c754b1544209e5b719780712dc8b603b45a9343.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/405c05941c64dc93e574064e2dae1c061f9c51ef/ss_405c05941c64dc93e574064e2dae1c061f9c51ef.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/09e2e028b7a1d9a4b5540cf121534dfeead1885b/ss_09e2e028b7a1d9a4b5540cf121534dfeead1885b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/c3e7475233b1980adef0fa4d95c8eb7b98623670/ss_c3e7475233b1980adef0fa4d95c8eb7b98623670.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/8b551a2509013d896d218a8fb728c94fe23bc99c/ss_8b551a2509013d896d218a8fb728c94fe23bc99c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/ebb58738f532601419962284488620eb1cce5b8b/ss_ebb58738f532601419962284488620eb1cce5b8b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/9749688d626884660fff7ed3f5f76624699f9206/ss_9749688d626884660fff7ed3f5f76624699f9206.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/3ecb52d5aba7c31964a1d8f760e9b6f21afd7f50/ss_3ecb52d5aba7c31964a1d8f760e9b6f21afd7f50.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7b0555eaa1e9847555e063694ed9addc9afd0a12/ss_7b0555eaa1e9847555e063694ed9addc9afd0a12.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7a5746de462373bf2565d25e27f0c1204eb462eb/ss_7a5746de462373bf2565d25e27f0c1204eb462eb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/4c754b1544209e5b719780712dc8b603b45a9343/ss_4c754b1544209e5b719780712dc8b603b45a9343.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/3216520/",
+   "web": "https://sandcastlegame.com/",
+   "nguoi_choi": 352
+  },
+  {
+   "id": "slay-the-spire-2",
+   "ten": "Slay the Spire 2",
+   "appid": 2868840,
+   "ban": "1.0",
+   "ngay": "11/12/2026",
+   "the_loai": "Thẻ bài roguelike",
+   "mo_ta": "Dịch cả tên thẻ bài và di vật. Bản Việt hóa đè lên tiếng Nga (font tiếng Nga đủ dấu tiếng Việt).",
+   "dau_hieu": [
+    "SlayTheSpire2.exe"
+   ],
+   "thu_muc_steam": [
+    "Slay the Spire 2"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "mods/",
+     "den": "game:mods/"
+    }
+   ],
+   "sau_khi_cai": "Mở game, nếu game hỏi nạp mod (Load mods) thì chọn Đồng ý. Ở menu chính vào Settings > Language, chọn \"Русский\" (tiếng Nga).",
+   "phien_ban_game": "0.114.0",
+   "build_steam": "",
+   "tai": {
+    "file": "SlayTheSpire2_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/SlayTheSpire2_VietHoa.zip",
+    "sha256": "daf4f9e45cf34218998c3a220a7618637be28977e85f02539ed91def0d181903",
+    "size": 178986
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/142685c713492a21940cf2c01e50f85aca5780c8/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Phần tiếp theo của game thẻ bài roguelike nổi tiếng. Xây một bộ bài của riêng bạn, đối đầu với những sinh vật kỳ quái và tìm những di vật mang sức mạnh khủng khiếp trên đường leo tháp. Mỗi lần chơi là một con đường, một bộ bài và một cách thắng khác nhau.",
+   "nha_phat_trien": "Mega Crit",
+   "nha_phat_hanh": "Mega Crit",
+   "ngay_ra_mat": "05/03/2026",
+   "the_loai_steam": "Indie, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/c3db69efd984ef012ae85c5b426663720152f0a4/ss_c3db69efd984ef012ae85c5b426663720152f0a4.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0fdb2940c0d367a40b2be6433daf12e3634089cf/ss_0fdb2940c0d367a40b2be6433daf12e3634089cf.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/18e8bda7bc4cdb37b90e0e2ce546967cbec87076/ss_18e8bda7bc4cdb37b90e0e2ce546967cbec87076.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b/ss_0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/c3db69efd984ef012ae85c5b426663720152f0a4/ss_c3db69efd984ef012ae85c5b426663720152f0a4.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0fdb2940c0d367a40b2be6433daf12e3634089cf/ss_0fdb2940c0d367a40b2be6433daf12e3634089cf.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/18e8bda7bc4cdb37b90e0e2ce546967cbec87076/ss_18e8bda7bc4cdb37b90e0e2ce546967cbec87076.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b/ss_0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2868840/",
+   "web": "https://megacrit.com",
+   "nguoi_choi": 73351
+  },
+  {
+   "id": "slime-rancher",
+   "ten": "Slime Rancher",
+   "appid": 433340,
+   "ban": "1.0",
+   "ngay": "22/12/2026",
+   "the_loai": "Mô phỏng, phiêu lưu",
+   "mo_ta": "Bản Việt hóa Slime Rancher v1.4.4 miễn phí (2.640 dòng): giao diện, Slimepedia, StarMail, Range Exchange, nhật ký Hobson và thành tựu. Dùng font OpenSans-Semibold đủ dấu Việt sắc nét, giữ nguyên tên riêng tiếng Anh, cài và gỡ chỉ với một nút.",
+   "dau_hieu": [
+    "SlimeRancher_Data",
+    "SlimeRancher.exe"
+   ],
+   "thu_muc_steam": [
+    "Slime Rancher"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "SlimeRancher_Data/",
+     "den": "game:SlimeRancher_Data/"
+    }
+   ],
+   "sau_khi_cai": "Mở game là có tiếng Việt luôn (đã đè lên English). Trong Tùy chọn > Ngôn ngữ hiển thị \"Tiếng Việt (Xóm Trọ Việt Hóa)\".",
+   "phien_ban_game": "1.4.4",
+   "build_steam": "",
+   "tai": {
+    "file": "SlimeRancher_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/SlimeRancher_VietHoa.zip",
+    "sha256": "b5f7b39656f2edbe689a6fe771ea942bfc1a4d1c98920c05904fd997a070d440",
+    "size": 28703499
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:SlimeRancher_Data/sharedassets0.assets",
+     "sha256": [
+      "b968072823b93534119b820e097d429250984cfd5b902a9e6e590ea4509cc7d1",
+      "39becff4e4be65cfbd3efe71c7a1560512c92f041b1b77107f57fca85975dc42"
+     ]
+    },
+    {
+     "tep": "game:SlimeRancher_Data/resources.assets",
+     "sha256": [
+      "1a1a952d2c0475cd7668f64bd1ccdeb68588d0f783024682060c5c08464df58f",
+      "54773b4d11d40735b8ac4aff7714cf5e7119da8eefbb563b30d4f50134daa726"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game phiêu lưu nông trại góc nhìn thứ nhất đầy màu sắc và thư giãn. Bạn vào vai Beatrix LeBeau, một cô chủ trại trẻ chuyển tới hành tinh xa xôi Far, Far Range để bắt, nuôi và chăm sóc hàng chục loài slime đáng yêu bằng chiếc Vacpack đa năng. Trồng trọt, chăn gà, thu hoạch Plort đem bán kiếm tiền mở rộng trang trại, khám phá các vùng đất bí ẩn và đọc những bức thư ấm áp gửi từ bạn bè lẫn người yêu cũ trên Trái Đất.",
+   "nha_phat_trien": "Monomi Park",
+   "nha_phat_hanh": "Monomi Park",
+   "ngay_ra_mat": "01/08/2017",
+   "the_loai_steam": "Hành động, Phiêu lưu, Indie, Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_5339a74c4563d40a1d8a5638db2a9ed59c5b883b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d0e6a30325a9f7ff4fb3d6ba344c4131bb5f98cb.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_58bea16c1d3147c47b0b36cef82008b949c18d97.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e03a3526536a7da15dc1b89dc4e6285a87e8e2db.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d923566424cee1c6d82ccde7336b02057d3409fc.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_633faaacb74e2da5baa356e0f18f9f73e777c4d2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e43a384a5d5ab9bcb943423c1e264a54ce840c43.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d8956627f92cd7b2b17ea024ac0fcbbaad6bdeb7.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e1d6bd4263c77432a77a4e2daed6d46f7dd269ee.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_45ecc7441cfd2a3dcbbfb68fd25b57bc959717a9.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_5339a74c4563d40a1d8a5638db2a9ed59c5b883b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d0e6a30325a9f7ff4fb3d6ba344c4131bb5f98cb.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_58bea16c1d3147c47b0b36cef82008b949c18d97.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e03a3526536a7da15dc1b89dc4e6285a87e8e2db.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d923566424cee1c6d82ccde7336b02057d3409fc.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_633faaacb74e2da5baa356e0f18f9f73e777c4d2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e43a384a5d5ab9bcb943423c1e264a54ce840c43.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d8956627f92cd7b2b17ea024ac0fcbbaad6bdeb7.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e1d6bd4263c77432a77a4e2daed6d46f7dd269ee.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_45ecc7441cfd2a3dcbbfb68fd25b57bc959717a9.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/433340/",
+   "web": "http://slimerancher.com",
+   "nguoi_choi": 4772
+  },
+  {
+   "id": "slime-rancher-2",
+   "ten": "Slime Rancher 2",
+   "appid": 1657630,
+   "ban": "1.0",
+   "ngay": "22/12/2026",
+   "the_loai": "Mô phỏng, phiêu lưu",
+   "mo_ta": "Bản Việt hóa Slime Rancher 2 v1.3.0 miễn phí (4.650 dòng): giao diện, Slimepedia, hội thoại Gigi/Caretaker/Mochi/Viktor/Ogden/Thora/BOb, nhật ký GG.Log và thành tựu. Dùng font Dynamic tĩnh đủ dấu Việt sắc nét (Lexend, Be Vietnam Pro, Chakra Petch, EB Garamond), giữ nguyên tên riêng tiếng Anh, cài và gỡ chỉ với một nút.",
+   "dau_hieu": [
+    "SlimeRancher2_Data",
+    "SlimeRancher2.exe"
+   ],
+   "thu_muc_steam": [
+    "Slime Rancher 2"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "SlimeRancher2_Data/",
+     "den": "game:SlimeRancher2_Data/"
+    }
+   ],
+   "sau_khi_cai": "Mở game là có tiếng Việt luôn (đã đè lên English). Trong Tùy chọn > Ngôn ngữ hiển thị \"Tiếng Việt (Xóm Trọ Việt Hóa)\".",
+   "phien_ban_game": "1.3.0",
+   "build_steam": "",
+   "tai": {
+    "file": "SlimeRancher2_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/SlimeRancher2_VietHoa.zip",
+    "sha256": "33d8de123ebbfb6de4aad261cdc1dbf71a0dea2898f925dd84c5f47a3fab6939",
+    "size": 5260344
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/e0ebd5982e69895132d4ffdf80a1a6048ab53d25/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:SlimeRancher2_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all_a2e9521259cd96fe8769aa07f0e37e32.bundle",
+     "sha256": [
+      "c99b54d1fb67988538d2fde7feae2d50f8850e326c4d6890fbe3fbb7d483fe8c",
+      "ce2e473d23bff6019f16d4927470e23695b37149873ebc769a31d3eba059fe68"
+     ]
+    },
+    {
+     "tep": "game:SlimeRancher2_Data/StreamingAssets/aa/StandaloneWindows64/localization-assets-shared_assets_all_346c352d0625728df336a4296fffb4a2.bundle",
+     "sha256": [
+      "0e11d684ef2e250307b92d5b0d378900c4f36b6875ef4930539ad41169de1e01",
+      "6b262c679ff9df838f72577e13f1f68d7ba3cdd564c0b3ad48a992db5e2d2d58"
+     ]
+    },
+    {
+     "tep": "game:SlimeRancher2_Data/StreamingAssets/aa/StandaloneWindows64/uiscenes_scenes_assets_lookupdata_ui_displays_layers_scenes_menulayer_pedia.unity_f2d7cb92a6cb609d0d7192477ad72739.bundle",
+     "sha256": [
+      "4a9db7b040d2cdc33e79a718d48f3a242e6704c9a147a32ad56f0f657526174f",
+      "b0e75f484886bbc539f3af75e1a4ad440ebc56231038e00fd0e9a04e504993d4"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game phiêu lưu nông trại góc nhìn thứ nhất đầy màu sắc và thư giãn. Tiếp nối phần một, bạn theo chân Beatrix LeBeau vượt qua Slime Sea đến với hòn đảo bí ẩn Rainbow Island, nơi ẩn chứa nhiều loài slime mới, công nghệ cổ đại và bí mật về Grey Labyrinth. Hãy nuôi slime trong nhà kính The Conservatory, thu hoạch Plort, chế tạo thiết bị và đồng hành cùng Gigi lẫn robot Caretaker để ổn định Prismacore.",
+   "nha_phat_trien": "Monomi Park",
+   "nha_phat_hanh": "Monomi Park",
+   "ngay_ra_mat": "23/09/2025",
+   "the_loai_steam": "Hành động, Phiêu lưu, Đơn giản, Indie, Mô phỏng",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/6300ad3b599cd5d0cffb8788be8d95d7a019f666/ss_6300ad3b599cd5d0cffb8788be8d95d7a019f666.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/a97a654e14151e919ef4a661d7628176c20540fc/ss_a97a654e14151e919ef4a661d7628176c20540fc.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/9e8e0878e64a6a21db69959d8517f6801804000a/ss_9e8e0878e64a6a21db69959d8517f6801804000a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/beb36d499289b49afe0f5f310b94d00eb17ee154/ss_beb36d499289b49afe0f5f310b94d00eb17ee154.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/e0924a9add342de5066e9d0a01bb990add06e278/ss_e0924a9add342de5066e9d0a01bb990add06e278.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/ss_4009448a95aef4e1b0afb03aec0f37abf83f2d22.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/4924e16d9345a5cc053a73e789c46e65a3098ac8/ss_4924e16d9345a5cc053a73e789c46e65a3098ac8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/ss_5c6e44f866433dc15d94d42cca50f1bda0b9a515.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/ss_822fac38a830a3b585fa8bdd0f2450507cb13b06.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/ss_574ea9c6460c58e665bff993e8394362c1fb10e7.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/6300ad3b599cd5d0cffb8788be8d95d7a019f666/ss_6300ad3b599cd5d0cffb8788be8d95d7a019f666.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/a97a654e14151e919ef4a661d7628176c20540fc/ss_a97a654e14151e919ef4a661d7628176c20540fc.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/9e8e0878e64a6a21db69959d8517f6801804000a/ss_9e8e0878e64a6a21db69959d8517f6801804000a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/beb36d499289b49afe0f5f310b94d00eb17ee154/ss_beb36d499289b49afe0f5f310b94d00eb17ee154.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/e0924a9add342de5066e9d0a01bb990add06e278/ss_e0924a9add342de5066e9d0a01bb990add06e278.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/ss_4009448a95aef4e1b0afb03aec0f37abf83f2d22.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/4924e16d9345a5cc053a73e789c46e65a3098ac8/ss_4924e16d9345a5cc053a73e789c46e65a3098ac8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/ss_5c6e44f866433dc15d94d42cca50f1bda0b9a515.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/ss_822fac38a830a3b585fa8bdd0f2450507cb13b06.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/ss_574ea9c6460c58e665bff993e8394362c1fb10e7.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/1657630/",
+   "web": "http://slimerancher.com/",
+   "nguoi_choi": 1184
+  },
+  {
+   "id": "spiritfall",
+   "ten": "Spiritfall",
+   "appid": 1835240,
+   "ban": "1.0",
+   "ngay": "10/12/2026",
+   "the_loai": "Hành động roguelite",
+   "mo_ta": "Bản Việt hóa đè lên tiếng Anh.",
+   "dau_hieu": [
+    "Spiritfall_Data",
+    "Spiritfall.exe"
+   ],
+   "thu_muc_steam": [
+    "Spiritfall"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Spiritfall_Data/",
+     "den": "game:Spiritfall_Data/"
+    }
+   ],
+   "sau_khi_cai": "Để ngôn ngữ English.",
+   "phien_ban_game": "1.6.27",
+   "build_steam": "19118040",
+   "tai": {
+    "file": "Spiritfall_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Spiritfall_VietHoa.zip",
+    "sha256": "0b3aaf3c64ef69af8ee23dce7de7cfde070a24d0a4c0de6b7198206269519b79",
+    "size": 6367113
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game hành động roguelite nhịp nhanh với lối đánh lấy cảm hứng từ game đối kháng. Chém, đập, hất tung và đập kẻ địch vào tường bằng bộ sức mạnh thần thánh thay đổi liên tục.",
+   "nha_phat_trien": "Gentle Giant",
+   "nha_phat_hanh": "Team17",
+   "ngay_ra_mat": "28/02/2024",
+   "the_loai_steam": "Hành động, Indie",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_4b67953033008889dfac74c2e4aba9b9d5bcbf77.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_2a6532d6f5d84cbb423a3535e9681ef5e96c7669.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_8ec223fe083764bb25d5939bd5d37f354a99df35.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_d71d6349320628b7df0a5da984a1d4e85ba15014.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_d4df71b2e9747650858ccde8766b27f79fc04a1e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_23ad86deb54e5e8035eeacc3a7003551463542d2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_26ac0e6f69f2c7616a1c9e0591ef9507c45b2d81.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_79977f54ce3834930911335aa7c3b0268b7fdf4d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_7dddb5694ed539ebd1fdd6ade19200f0948b913c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_4773525fa47974f51e02da03eac2c8bb4bccba76.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_4b67953033008889dfac74c2e4aba9b9d5bcbf77.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_2a6532d6f5d84cbb423a3535e9681ef5e96c7669.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_8ec223fe083764bb25d5939bd5d37f354a99df35.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_d71d6349320628b7df0a5da984a1d4e85ba15014.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_d4df71b2e9747650858ccde8766b27f79fc04a1e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_23ad86deb54e5e8035eeacc3a7003551463542d2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_26ac0e6f69f2c7616a1c9e0591ef9507c45b2d81.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_79977f54ce3834930911335aa7c3b0268b7fdf4d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_7dddb5694ed539ebd1fdd6ade19200f0948b913c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_4773525fa47974f51e02da03eac2c8bb4bccba76.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/1835240/",
+   "web": "https://www.gentlegiantgames.com/",
+   "nguoi_choi": 23
+  },
+  {
+   "id": "zelda-oot",
+   "ten": "The Legend of Zelda: Ocarina of Time (Bản Switch 2 chạy qua Longshot)",
+   "ban": "1.0",
+   "ngay": "17/12/2026",
+   "the_loai": "Phiêu lưu hành động",
+   "mo_ta": "Cho bản làm lại Switch 2 chạy trên PC qua Longshot 4.1.0 (dạng mod ngôn ngữ). Việt hóa menu, vật phẩm, thoại NPC và cảnh phim, xưng hô theo lúc Link nhỏ/lớn, font tiêu đề Alegreya SC đủ dấu. Tên nhân vật, địa danh giữ tiếng Anh; Credits giữ nguyên.",
+   "dau_hieu": [
+    "data/profiles/default",
+    "data/versions"
+   ],
+   "thu_muc_steam": [],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "xomtro-viethoa/",
+     "den": "game:data/profiles/default/mods/xomtro-viethoa/"
+    }
+   ],
+   "sau_khi_cai": "Khi chọn thư mục game, chọn thư mục Longshot có chứa thư mục data. Cài xong mở Longshot: Gameplay → Interface → Game language → Tiếng Việt (Xóm Trọ Việt Hóa), rồi khởi động lại game.",
+   "phien_ban_game": "4.1.0 (Longshot)",
+   "build_steam": "",
+   "anh": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot.jpg",
+   "anh_doc": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_doc.jpg",
+   "anh_nen": "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_nen.jpg",
+   "anh_chup": [
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup1_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup2_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup3_nho.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup4_nho.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup1.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup2.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup3.jpg",
+    "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/anh/zelda-oot_chup4.jpg"
+   ],
+   "tai": {
+    "file": "ZeldaOcarinaOfTime_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/ZeldaOcarinaOfTime_VietHoa.zip",
+    "sha256": "0052e3671378e56e403031d9a00665e228413f9a94b14b8a3a083dd530b28a31",
+    "size": 1729058
+   },
+   "kiem": [],
+   "gioi_thieu": "Bản làm lại của Ocarina of Time trên Switch 2, đồ họa mới hoàn toàn. Bạn vào vai Link, lớn lên trong rừng Kokiri, du hành qua thời gian giữa lúc còn nhỏ và lúc trưởng thành để cứu Hyrule khỏi tay Ganondorf. Khám phá hầm ngục, giải đố, cưỡi ngựa Epona và thổi sáo Ocarina để mở ra những bí mật của vùng đất này.",
+   "nguoi_choi": 0
+  },
+  {
+   "id": "timberborn",
+   "ten": "Timberborn",
+   "appid": 1062090,
+   "ban": "1.1.2.4",
+   "ngay": "",
+   "the_loai": "Xây thành phố",
+   "mo_ta": "Mod thêm ngôn ngữ Tiếng Việt, không sửa file game.",
+   "dau_hieu": [
+    "Timberborn_Data",
+    "Timberborn.exe"
+   ],
+   "thu_muc_steam": [
+    "Timberborn"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "VietHoa/",
+     "den": "documents:Timberborn/Mods/VietHoa/"
+    }
+   ],
+   "sau_khi_cai": "Lúc khởi động bật mod \"Viet hoa (Tieng Viet)\", rồi vào Settings > Language chọn Tiếng Việt.",
+   "phien_ban_game": "1.1.2.4",
+   "build_steam": "",
+   "tai": {
+    "file": "Timberborn_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Timberborn_VietHoa.zip",
+    "sha256": "0aa25eacb8a0e94fcd0d0046ffaa3c4e60904ce4fdaa03f820a6df59c7372831",
+    "size": 49256
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/eeb2babf15cbf4ebc175316a5d3e42a060f3d97c/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/e1e203d598f5a7d5fb77c9d3994e7d6cd5998d00/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/37cf8d9c5e04102133140edf4dd2aaa46cbf15c7/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Loài người đã biến mất từ lâu. Trong thế giới khô hạn và đầy chất thải độc, liệu bầy hải ly của bạn có làm tốt hơn? Game xây thành phố tự do với những chú hải ly khéo tay, công trình xây chồng nhiều tầng, nước chảy như thật và đào đắp địa hình.",
+   "nha_phat_trien": "Mechanistry",
+   "nha_phat_hanh": "Mechanistry",
+   "ngay_ra_mat": "12/03/2026",
+   "the_loai_steam": "Indie, Mô phỏng, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/154bdaa6fc267e89d57592015268f8c0b59924e1/ss_154bdaa6fc267e89d57592015268f8c0b59924e1.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/562340b1f7bac6ba47527cad5a864c11a44811f7/ss_562340b1f7bac6ba47527cad5a864c11a44811f7.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/6d19ce417b52a9dc9bd75c8c9ff821a139de27f8/ss_6d19ce417b52a9dc9bd75c8c9ff821a139de27f8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/bbf958ad2ec8df142d77eca318461719d47bc2cf/ss_bbf958ad2ec8df142d77eca318461719d47bc2cf.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/bca4903d7302643347debc70389d7cec0fe80a25/ss_bca4903d7302643347debc70389d7cec0fe80a25.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/3de627eb8d4292674641c403dd29e29c2a66ce15/ss_3de627eb8d4292674641c403dd29e29c2a66ce15.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/4e236f3464dd225df3e36ecea6f0ea2f8f319f5e/ss_4e236f3464dd225df3e36ecea6f0ea2f8f319f5e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/b81a53f73d9c1272c4e011c9704e86a6a51df723/ss_b81a53f73d9c1272c4e011c9704e86a6a51df723.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/cceb4bccfe0abed91fbb86cadf8a87e60baeaa61/ss_cceb4bccfe0abed91fbb86cadf8a87e60baeaa61.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/043858035c241e8d626902e7758c2aecfa672a18/ss_043858035c241e8d626902e7758c2aecfa672a18.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/154bdaa6fc267e89d57592015268f8c0b59924e1/ss_154bdaa6fc267e89d57592015268f8c0b59924e1.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/562340b1f7bac6ba47527cad5a864c11a44811f7/ss_562340b1f7bac6ba47527cad5a864c11a44811f7.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/6d19ce417b52a9dc9bd75c8c9ff821a139de27f8/ss_6d19ce417b52a9dc9bd75c8c9ff821a139de27f8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/bbf958ad2ec8df142d77eca318461719d47bc2cf/ss_bbf958ad2ec8df142d77eca318461719d47bc2cf.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/bca4903d7302643347debc70389d7cec0fe80a25/ss_bca4903d7302643347debc70389d7cec0fe80a25.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/3de627eb8d4292674641c403dd29e29c2a66ce15/ss_3de627eb8d4292674641c403dd29e29c2a66ce15.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/4e236f3464dd225df3e36ecea6f0ea2f8f319f5e/ss_4e236f3464dd225df3e36ecea6f0ea2f8f319f5e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/b81a53f73d9c1272c4e011c9704e86a6a51df723/ss_b81a53f73d9c1272c4e011c9704e86a6a51df723.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/cceb4bccfe0abed91fbb86cadf8a87e60baeaa61/ss_cceb4bccfe0abed91fbb86cadf8a87e60baeaa61.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/043858035c241e8d626902e7758c2aecfa672a18/ss_043858035c241e8d626902e7758c2aecfa672a18.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/1062090/",
+   "web": "https://mechanistry.com/",
+   "nguoi_choi": 2162
+  },
+  {
+   "id": "transport-fever-3",
+   "ten": "Transport Fever 3",
+   "appid": 3493540,
+   "ban": "1.0",
+   "ngay": "26/11/2026",
+   "the_loai": "Mô phỏng giao thông",
+   "mo_ta": "Mod ngôn ngữ, 7.483 câu.",
+   "dau_hieu": [
+    "base/strings",
+    "mods/release",
+    "TransportFever3.exe"
+   ],
+   "thu_muc_steam": [
+    "Transport Fever 3"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "viethoa_tf3/",
+     "den": "game:mods/release/viethoa_tf3/"
+    }
+   ],
+   "sau_khi_cai": "Vào Cài đặt > Ngôn ngữ, chọn \"Tiếng Việt\".",
+   "phien_ban_game": "build 40444",
+   "build_steam": "",
+   "tai": {
+    "file": "TransportFever3_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/TransportFever3_VietHoa.zip",
+    "sha256": "59548ccda4ac57b65899e1bf2f3d4603a77858936f08d0b254cb899632fdb494",
+    "size": 250476
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/4c179a79a6286b15575ca3f1a6ca620e5d159b19/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/b3b1e8be4d304f9c8405fd942edb6f91c049db16/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/1b35c7e31d4867e0055e572e8aa06d921f9645a7/library_hero.jpg",
+   "kiem": [],
+   "gioi_thieu": "Game làm trùm vận tải trở lại, lớn hơn, sâu hơn và sống động hơn bao giờ hết. Xây tuyến đường bộ, đường biển, đường hàng không để thay đổi cả thế giới với hơn một thế kỷ phương tiện giao thông. Thiết kế mạng lưới vận tải theo đúng ý bạn.",
+   "nha_phat_trien": "Urban Games",
+   "nha_phat_hanh": "Paradox Interactive",
+   "ngay_ra_mat": "29/09/2026",
+   "the_loai_steam": "Đơn giản, Mô phỏng, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/310d3f73f3df4e20382dab16946a6c93c4f16ed2/ss_310d3f73f3df4e20382dab16946a6c93c4f16ed2.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/b47f30bf00d45e967e26bc05757bee61e08b806a/ss_b47f30bf00d45e967e26bc05757bee61e08b806a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/f1a30ad9486c7be272ae323bc2e898822bb89a90/ss_f1a30ad9486c7be272ae323bc2e898822bb89a90.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/d813c6a79540c03ceac5cff4a639259553636d69/ss_d813c6a79540c03ceac5cff4a639259553636d69.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/4afb208b692cf8900e098d041be5c7158ff0f3ec/ss_4afb208b692cf8900e098d041be5c7158ff0f3ec.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/ff49651b617aaca6a46079ad7ccfd634a672431b/ss_ff49651b617aaca6a46079ad7ccfd634a672431b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/1354956a2b50c379c13e8e486cfebc33fcdeddfa/ss_1354956a2b50c379c13e8e486cfebc33fcdeddfa.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/16173f6dfb9aeb2867e959445a5c06a065548415/ss_16173f6dfb9aeb2867e959445a5c06a065548415.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/9759382d141b9b4135e2935f821fffe544f5f4f7/ss_9759382d141b9b4135e2935f821fffe544f5f4f7.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/4e05f1767b658a65c2c2f5147ab3987779a6f516/ss_4e05f1767b658a65c2c2f5147ab3987779a6f516.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/310d3f73f3df4e20382dab16946a6c93c4f16ed2/ss_310d3f73f3df4e20382dab16946a6c93c4f16ed2.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/b47f30bf00d45e967e26bc05757bee61e08b806a/ss_b47f30bf00d45e967e26bc05757bee61e08b806a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/f1a30ad9486c7be272ae323bc2e898822bb89a90/ss_f1a30ad9486c7be272ae323bc2e898822bb89a90.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/d813c6a79540c03ceac5cff4a639259553636d69/ss_d813c6a79540c03ceac5cff4a639259553636d69.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/4afb208b692cf8900e098d041be5c7158ff0f3ec/ss_4afb208b692cf8900e098d041be5c7158ff0f3ec.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/ff49651b617aaca6a46079ad7ccfd634a672431b/ss_ff49651b617aaca6a46079ad7ccfd634a672431b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/1354956a2b50c379c13e8e486cfebc33fcdeddfa/ss_1354956a2b50c379c13e8e486cfebc33fcdeddfa.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/16173f6dfb9aeb2867e959445a5c06a065548415/ss_16173f6dfb9aeb2867e959445a5c06a065548415.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/9759382d141b9b4135e2935f821fffe544f5f4f7/ss_9759382d141b9b4135e2935f821fffe544f5f4f7.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/4e05f1767b658a65c2c2f5147ab3987779a6f516/ss_4e05f1767b658a65c2c2f5147ab3987779a6f516.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/3493540/",
+   "web": "http://www.transportfever3.com/",
+   "nguoi_choi": 2236
+  },
+  {
+   "id": "warriors-orochi-4-ultimate",
+   "ten": "Warriors Orochi 4 Ultimate",
+   "appid": 831560,
+   "ban": "1.0.0.9",
+   "ngay": "",
+   "the_loai": "Hành động",
+   "mo_ta": "Dành cho bản Ultimate v1.0.0.9.",
+   "dau_hieu": [
+    "WO4.exe"
+   ],
+   "thu_muc_steam": [
+    "WARRIORS OROCHI 4",
+    "Warriors Orochi 4"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "module/",
+     "den": "game:module/"
+    },
+    {
+     "kieu": "chep",
+     "tu": "tmp/",
+     "den": "game:tmp/"
+    }
+   ],
+   "sau_khi_cai": "Để ngôn ngữ English.",
+   "phien_ban_game": "1.0.0.9",
+   "build_steam": "",
+   "tai": {
+    "file": "WarriorsOrochi4U_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/WarriorsOrochi4U_VietHoa.zip",
+    "sha256": "ebe6f2632e6f012273ffa5e50e378d02e97337f47475c3706054349450e81d45",
+    "size": 8450537
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/library_600x900.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:tmp/dlc/DLINKDATA_U.IDX",
+     "sha256": [
+      "4d22040448f061499c320ce447c1abdbc37cc34a17b939d60248da9c29947ee8",
+      "7558e2652faa126346977d1cec81616f465000abad922131310e753efe086d7b"
+     ]
+    },
+    {
+     "tep": "game:module/WO4U.dll",
+     "sha256": [
+      "8e6508421157de5b15aa32dad0f0f2770ae6c240274b1a94a13f68866ae2aca9",
+      "6f4753b3371ee0ce14e98446e5ada6af81230f0cdf6c7c1179a0744fd5593d3f"
+     ]
+    }
+   ],
+   "gioi_thieu": "Bản đầy đủ nhất của Warriors Orochi 4, gồm toàn bộ nội dung của gói nâng cấp Ultimate. Chém hàng nghìn quân địch cùng dàn tướng của Tam Quốc và Chiến Quốc Nhật Bản, cùng các vị thần trong thần thoại.",
+   "nha_phat_trien": "KOEI TECMO GAMES CO., LTD.",
+   "nha_phat_hanh": "KOEI TECMO GAMES CO., LTD.",
+   "ngay_ra_mat": "15/10/2018",
+   "the_loai_steam": "Hành động",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_a8734519aa8d253f54d4336ce6ce592c76d5f416.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_d6e99679d2deac213724ce208fd50941b40169df.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_dbf11d7b87966a499576dc79bdd91d1f0b704e6c.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_ad2284ac3be32b78bcf0435403c7f38d77bbc467.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_6d9ffe8f1ba528175dd0e644f312b7f387881651.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_b1b5e6b3f6c37e8bf391af90fcd307d29912a84b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_eb52fbae1274435540d5f05e0910155a629ba960.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_a5c71b30fa0ad5ace2df86e61ae1c88c7ca5ab67.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_1d7112c35e9d6a83d18e8a00c66acec5be360bdf.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_7cc70e5a68365086b92ce2cc9eb2ecabf1c1e43e.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_a8734519aa8d253f54d4336ce6ce592c76d5f416.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_d6e99679d2deac213724ce208fd50941b40169df.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_dbf11d7b87966a499576dc79bdd91d1f0b704e6c.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_ad2284ac3be32b78bcf0435403c7f38d77bbc467.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_6d9ffe8f1ba528175dd0e644f312b7f387881651.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_b1b5e6b3f6c37e8bf391af90fcd307d29912a84b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_eb52fbae1274435540d5f05e0910155a629ba960.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_a5c71b30fa0ad5ace2df86e61ae1c88c7ca5ab67.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_1d7112c35e9d6a83d18e8a00c66acec5be360bdf.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_7cc70e5a68365086b92ce2cc9eb2ecabf1c1e43e.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/831560/",
+   "web": "http://www.koeitecmoamerica.com/wo4/",
+   "nguoi_choi": 53
+  }
+ ]
+}
