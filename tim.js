@@ -95,8 +95,8 @@ const to = document.getElementById('tim-to');
 if (to) new IntersectionObserver(v => document.body.classList.toggle('qua-o', !v[0].isIntersecting)).observe(to);
 
 if (luoi) {
-  // sap xep: khong co ngay / so nguoi choi thi nam cuoi, giu thu tu ten
-  const goc_ten = [...luoi.children], xep = document.getElementById('xep');
+  // mac dinh Moi cap nhat; XT_GAME da xep theo ten nen dung lam goc. Sap xep: khong co ngay / so nguoi choi thi nam cuoi, giu thu tu ten
+  const goc_ten = kho.map(g => [...luoi.children].find(x => x.dataset.id === g.id)), xep = document.getElementById('xep');
   const sap = () => {
     const k = xep.value;
     luoi.append(...(k === 'ten' ? goc_ten : [...goc_ten].sort((a, b) => b.dataset[k] - a.dataset[k])));
