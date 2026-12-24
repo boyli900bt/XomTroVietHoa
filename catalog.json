@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612241825",
+ "phien_ban_catalog": "202612241830",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -76,7 +76,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3797790/",
    "web": "",
-   "nguoi_choi": 4648
+   "nguoi_choi": 5211
   },
   {
    "id": "alchemy-factory",
@@ -144,7 +144,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3669570/",
    "web": "",
-   "nguoi_choi": 610
+   "nguoi_choi": 836
   },
   {
    "id": "blazblue-entropy-effect",
@@ -212,7 +212,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2273430/",
    "web": "",
-   "nguoi_choi": 707
+   "nguoi_choi": 901
   },
   {
    "id": "bloody-spell",
@@ -289,7 +289,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/992300/",
    "web": "https://weibo.com/2042172087/profile",
-   "nguoi_choi": 130
+   "nguoi_choi": 168
   },
   {
    "id": "captain-of-industry",
@@ -365,7 +365,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1594320/",
    "web": "https://www.captain-of-industry.com/",
-   "nguoi_choi": 1663
+   "nguoi_choi": 2266
   },
   {
    "id": "cities-skylines-2",
@@ -427,7 +427,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/949230/",
    "web": "",
-   "nguoi_choi": 7521
+   "nguoi_choi": 10047
   },
   {
    "id": "citystate-metropolis",
@@ -495,7 +495,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2828020/",
    "web": "https://www.citystategame.com",
-   "nguoi_choi": 753
+   "nguoi_choi": 1052
   },
   {
    "id": "crimson-desert",
@@ -602,7 +602,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3321460/",
    "web": "https://crimsondesert.pearlabyss.com",
-   "nguoi_choi": 9658
+   "nguoi_choi": 12471
   },
   {
    "id": "diablo-3",
@@ -713,7 +713,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4542740/",
    "web": "",
-   "nguoi_choi": 40
+   "nguoi_choi": 37
   },
   {
    "id": "dragon-ball-xenoverse-2",
@@ -752,7 +752,7 @@
     "sha256": "3d72b37db67e75ba5c1f209407e08ce4774ed63d490110174e6674f762774b2e",
     "size": 10667037
    },
-   "anh": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_hero.jpg",
    "kiem": [
@@ -787,7 +787,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/454650/",
    "web": "http://www.dragonballxenoverse2.com/",
-   "nguoi_choi": 479
+   "nguoi_choi": 547
   },
   {
    "id": "dressmaker",
@@ -868,7 +868,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4019220/",
    "web": "https://www.freelives.net",
-   "nguoi_choi": 6823
+   "nguoi_choi": 6850
   },
   {
    "id": "dumpster-gang",
@@ -934,7 +934,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2870790/",
    "web": "https://playdumpstergang.com/",
-   "nguoi_choi": 1162
+   "nguoi_choi": 1116
   },
   {
    "id": "dyson-sphere-program",
@@ -1026,7 +1026,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1366540/",
    "web": "",
-   "nguoi_choi": 3188
+   "nguoi_choi": 3772
   },
   {
    "id": "fields-of-mistria",
@@ -1095,7 +1095,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2142790/",
    "web": "https://fieldsofmistria.com",
-   "nguoi_choi": 1870
+   "nguoi_choi": 1740
   },
   {
    "id": "frostpunk",
@@ -1200,7 +1200,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/323190/",
    "web": "http://www.frostpunkgame.com/",
-   "nguoi_choi": 2025
+   "nguoi_choi": 2565
   },
   {
    "id": "guns-of-eschaton",
@@ -1269,7 +1269,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3734220/",
    "web": "https://www.4divinity.com/gunsofeschaton",
-   "nguoi_choi": 191
+   "nguoi_choi": 221
   },
   {
    "id": "han-chen",
@@ -1463,7 +1463,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1030300/",
    "web": "http://hollowknightsilksong.com/",
-   "nguoi_choi": 23207
+   "nguoi_choi": 30513
   },
   {
    "id": "house-of-legacy",
@@ -1539,7 +1539,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2503770/",
    "web": "https://www.thermitegames.com/",
-   "nguoi_choi": 177
+   "nguoi_choi": 201
   },
   {
    "id": "kynseed",
@@ -1605,7 +1605,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/758870/",
    "web": "https://kynseed.com",
-   "nguoi_choi": 75
+   "nguoi_choi": 85
   },
   {
    "id": "lightyear-frontier",
@@ -1685,7 +1685,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1677110/",
    "web": "https://lightyearfrontier.com/",
-   "nguoi_choi": 397
+   "nguoi_choi": 461
   },
   {
    "id": "marvels-midnight-suns",
@@ -1711,8 +1711,8 @@
     }
    ],
    "sau_khi_cai": "Mở game, để ngôn ngữ English là có tiếng Việt đầy đủ dấu.",
-   "phien_ban_game": "build 1335213",
-   "build_steam": "",
+   "phien_ban_game": "",
+   "build_steam": "26813415",
    "tai": {
     "file": "MarvelsMidnightSuns_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/MarvelsMidnightSuns_VietHoa.zip",
@@ -1754,7 +1754,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/368260/",
    "web": "https://midnightsuns.2k.com/",
-   "nguoi_choi": 0
+   "nguoi_choi": 889
   },
   {
    "id": "moon-sweepers",
@@ -1842,7 +1842,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/5335510/",
    "web": "https://www.dragdrop.games/",
-   "nguoi_choi": 13099
+   "nguoi_choi": 15503
   },
   {
    "id": "morbid-metal",
@@ -1989,7 +1989,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4150720/",
    "web": "",
-   "nguoi_choi": 11501
+   "nguoi_choi": 14784
   },
   {
    "id": "realm-of-ink",
@@ -2075,7 +2075,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2597080/",
    "web": "",
-   "nguoi_choi": 486
+   "nguoi_choi": 653
   },
   {
    "id": "sandcastle",
@@ -2151,7 +2151,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3216520/",
    "web": "https://sandcastlegame.com/",
-   "nguoi_choi": 324
+   "nguoi_choi": 385
   },
   {
    "id": "slay-the-spire-2",
@@ -2210,7 +2210,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2868840/",
    "web": "https://megacrit.com",
-   "nguoi_choi": 68623
+   "nguoi_choi": 78553
   },
   {
    "id": "slime-rancher",
@@ -2293,7 +2293,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/433340/",
    "web": "http://slimerancher.com",
-   "nguoi_choi": 4649
+   "nguoi_choi": 5601
   },
   {
    "id": "slime-rancher-2",
@@ -2383,7 +2383,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1657630/",
    "web": "http://slimerancher.com/",
-   "nguoi_choi": 1024
+   "nguoi_choi": 1296
   },
   {
    "id": "spiritfall",
@@ -2451,7 +2451,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1835240/",
    "web": "https://www.gentlegiantgames.com/",
-   "nguoi_choi": 14
+   "nguoi_choi": 17
   },
   {
    "id": "zelda-oot",
@@ -2566,7 +2566,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1062090/",
    "web": "https://mechanistry.com/",
-   "nguoi_choi": 2072
+   "nguoi_choi": 2709
   },
   {
    "id": "transport-fever-3",
@@ -2635,7 +2635,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3493540/",
    "web": "http://www.transportfever3.com/",
-   "nguoi_choi": 2978
+   "nguoi_choi": 4895
   },
   {
    "id": "warriors-orochi-4-ultimate",
@@ -2723,7 +2723,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/831560/",
    "web": "http://www.koeitecmoamerica.com/wo4/",
-   "nguoi_choi": 57
+   "nguoi_choi": 73
   }
  ]
 }
