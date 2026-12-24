@@ -1,10 +1,14 @@
 {
- "phien_ban_catalog": "202612240133",
+ "phien_ban_catalog": "202612241307",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
- "launcher_ban": "1.0.0",
+ "launcher_ban": "1.1.0",
  "launcher_url": "https://github.com/boyli900bt/XomTroVietHoa/releases/tag/launcher",
+ "launcher_exe": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/launcher/XomTroVietHoa.exe",
+ "launcher_sha256": "0ee5a3df9318b1fe8bf8afc9d273779d37f6938a14a05a21667237a74eb3e423",
+ "launcher_size": 328704,
+ "thong_bao": {},
  "games": [
   {
    "id": "abyssal-lapidary",
@@ -71,7 +75,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/04f318479b8dcd45ac4321e0be7f0706433574b2/ss_04f318479b8dcd45ac4321e0be7f0706433574b2.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/3797790/",
-   "web": ""
+   "web": "",
+   "nguoi_choi": 5337
   },
   {
    "id": "alchemy-factory",
@@ -138,7 +143,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/df4fbb2acd94acf14f6b124f38d894f54e30ebe8/ss_df4fbb2acd94acf14f6b124f38d894f54e30ebe8.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/3669570/",
-   "web": ""
+   "web": "",
+   "nguoi_choi": 610
   },
   {
    "id": "blazblue-entropy-effect",
@@ -205,7 +211,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/106b3620b64eae1a6d0641963ee24022c188a1cb/ss_106b3620b64eae1a6d0641963ee24022c188a1cb.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/2273430/",
-   "web": ""
+   "web": "",
+   "nguoi_choi": 635
   },
   {
    "id": "bloody-spell",
@@ -281,7 +288,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/ss_364a681c0abb46ee4fdfbb06c458716dac62aacd.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/992300/",
-   "web": "https://weibo.com/2042172087/profile"
+   "web": "https://weibo.com/2042172087/profile",
+   "nguoi_choi": 134
   },
   {
    "id": "captain-of-industry",
@@ -356,7 +364,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/0233a414e540a98500780850f2a95993852cb5fb/ss_0233a414e540a98500780850f2a95993852cb5fb.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/1594320/",
-   "web": "https://www.captain-of-industry.com/"
+   "web": "https://www.captain-of-industry.com/",
+   "nguoi_choi": 1409
   },
   {
    "id": "cities-skylines-2",
@@ -417,7 +426,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/b57dbc93a756030183746776588274f54e641eef/ss_b57dbc93a756030183746776588274f54e641eef.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/949230/",
-   "web": ""
+   "web": "",
+   "nguoi_choi": 7216
   },
   {
    "id": "citystate-metropolis",
@@ -484,7 +494,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/cb9c1136c595f1929213b999c7566756eeb2bd45/ss_cb9c1136c595f1929213b999c7566756eeb2bd45.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/2828020/",
-   "web": "https://www.citystategame.com"
+   "web": "https://www.citystategame.com",
+   "nguoi_choi": 708
   },
   {
    "id": "crimson-desert",
@@ -517,6 +528,16 @@
    "sau_khi_cai": "Vào game, để ngôn ngữ English.",
    "phien_ban_game": "2.07.03",
    "build_steam": "27471360",
+   "thay_doi": [
+    {
+     "ban": "1.1",
+     "ngay": "18/12/2026",
+     "muc": [
+      "Theo kịp bản game 2.07.03.",
+      "Dịch thêm sự kiện Lễ hội Mùa đông."
+     ]
+    }
+   ],
    "tai": {
     "file": "CrimsonDesert_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CrimsonDesert_VietHoa.zip",
@@ -580,7 +601,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/d889c95c5f37b3a081cc7be68daf4ad2ffb9e291/ss_d889c95c5f37b3a081cc7be68daf4ad2ffb9e291.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/3321460/",
-   "web": "https://crimsondesert.pearlabyss.com"
+   "web": "https://crimsondesert.pearlabyss.com",
+   "nguoi_choi": 9655
   },
   {
    "id": "diablo-3",
@@ -625,7 +647,8 @@
     "size": 12437915
    },
    "kiem": [],
-   "gioi_thieu": "Game nhập vai chặt chém trong thế giới tăm tối Sanctuary: chọn một trong bảy lớp nhân vật, diệt quỷ, săn đồ huyền thoại và ngăn Thần Chết Malthael. Bản Việt hóa này dành cho bản PS4 chạy trên PC bằng SanctuaryPort."
+   "gioi_thieu": "Game nhập vai chặt chém trong thế giới tăm tối Sanctuary: chọn một trong bảy lớp nhân vật, diệt quỷ, săn đồ huyền thoại và ngăn Thần Chết Malthael. Bản Việt hóa này dành cho bản PS4 chạy trên PC bằng SanctuaryPort.",
+   "nguoi_choi": 0
   },
   {
    "id": "dinghai",
@@ -689,7 +712,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/1c3701d57dfa2dfcd409e3702dfa2ee823da0aca/ss_1c3701d57dfa2dfcd409e3702dfa2ee823da0aca.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/4542740/",
-   "web": ""
+   "web": "",
+   "nguoi_choi": 38
   },
   {
    "id": "dragon-ball-xenoverse-2",
@@ -762,7 +786,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/ss_2369b7e77769e9fc8a7312cb5a3167df67b2c869.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/454650/",
-   "web": "http://www.dragonballxenoverse2.com/"
+   "web": "http://www.dragonballxenoverse2.com/",
+   "nguoi_choi": 804
   },
   {
    "id": "dressmaker",
@@ -842,7 +867,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/bdf823cda17b7da3c77fd9a3fc5e7a7048d80d86/ss_bdf823cda17b7da3c77fd9a3fc5e7a7048d80d86.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/4019220/",
-   "web": "https://www.freelives.net"
+   "web": "https://www.freelives.net",
+   "nguoi_choi": 9721
   },
   {
    "id": "dumpster-gang",
@@ -907,7 +933,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/410e90657e553aa584496d2596d760c5ef1a9a9b/ss_410e90657e553aa584496d2596d760c5ef1a9a9b.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/2870790/",
-   "web": "https://playdumpstergang.com/"
+   "web": "https://playdumpstergang.com/",
+   "nguoi_choi": 1944
   },
   {
    "id": "dyson-sphere-program",
@@ -998,7 +1025,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/ss_1b22058e7b58db0f2d9770757974af6a7fb719c0.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/1366540/",
-   "web": ""
+   "web": "",
+   "nguoi_choi": 2760
   },
   {
    "id": "fields-of-mistria",
@@ -1066,7 +1094,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/aed9a60bdd3d1cec4884ca271624626d036cafaa/ss_aed9a60bdd3d1cec4884ca271624626d036cafaa.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/2142790/",
-   "web": "https://fieldsofmistria.com"
+   "web": "https://fieldsofmistria.com",
+   "nguoi_choi": 2742
   },
   {
    "id": "frostpunk",
@@ -1170,7 +1199,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/ss_9f89445fe1e07acc39d3537037f33eb90ad5834e.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/323190/",
-   "web": "http://www.frostpunkgame.com/"
+   "web": "http://www.frostpunkgame.com/",
+   "nguoi_choi": 1842
   },
   {
    "id": "guns-of-eschaton",
@@ -1238,7 +1268,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/00277e230e9da35af31a4d8916a5d3f7feb4de81/ss_00277e230e9da35af31a4d8916a5d3f7feb4de81.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/3734220/",
-   "web": "https://www.4divinity.com/gunsofeschaton"
+   "web": "https://www.4divinity.com/gunsofeschaton",
+   "nguoi_choi": 269
   },
   {
    "id": "han-chen",
@@ -1331,7 +1362,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078910/ss_323c6abbd6d87f4e89fa8f65f6e4315738df9f01.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/2078910/",
-   "web": ""
+   "web": "",
+   "nguoi_choi": 7
   },
   {
    "id": "hollow-knight-silksong",
@@ -1420,7 +1452,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/dae3a0798c6c59a433b46de8f5ec18b21ad97fcd/ss_dae3a0798c6c59a433b46de8f5ec18b21ad97fcd.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/1030300/",
-   "web": "http://hollowknightsilksong.com/"
+   "web": "http://hollowknightsilksong.com/",
+   "nguoi_choi": 24635
   },
   {
    "id": "house-of-legacy",
@@ -1495,7 +1528,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2503770/1415916a48b7c2d9fe98637fed59d06555cd7e11/ss_1415916a48b7c2d9fe98637fed59d06555cd7e11.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/2503770/",
-   "web": "https://www.thermitegames.com/"
+   "web": "https://www.thermitegames.com/",
+   "nguoi_choi": 158
   },
   {
    "id": "kynseed",
@@ -1560,7 +1594,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/ss_212a3321fc03b7ac4d17089687e97b8fe7a50b38.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/758870/",
-   "web": "https://kynseed.com"
+   "web": "https://kynseed.com",
+   "nguoi_choi": 95
   },
   {
    "id": "lightyear-frontier",
@@ -1587,6 +1622,18 @@
    "sau_khi_cai": "Mở game, để ngôn ngữ English là có tiếng Việt.",
    "phien_ban_game": "1.0.2642",
    "build_steam": "27294923",
+   "thay_doi": [
+    {
+     "ban": "3",
+     "ngay": "24/12/2026",
+     "muc": [
+      "Theo kịp bản game 1.0.2642.",
+      "Viết lại mô tả và lời thoại cho mượt hơn.",
+      "Thống nhất tên gọi và sửa nhiều chỗ dịch sai.",
+      "Dịch thêm hiệu ứng cây trồng."
+     ]
+    }
+   ],
    "tai": {
     "file": "LightyearFrontier_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/LightyearFrontier_VietHoa.zip",
@@ -1627,7 +1674,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/904c4604704e6e5ebf36eb4ab5cd20c53fb8789d/ss_904c4604704e6e5ebf36eb4ab5cd20c53fb8789d.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/1677110/",
-   "web": "https://lightyearfrontier.com/"
+   "web": "https://lightyearfrontier.com/",
+   "nguoi_choi": 460
   },
   {
    "id": "moon-sweepers",
@@ -1654,6 +1702,16 @@
    "sau_khi_cai": "Vào Settings > Language, chọn Français để bật tiếng Việt.",
    "phien_ban_game": "1.1.2",
    "build_steam": "27596448",
+   "thay_doi": [
+    {
+     "ban": "2.0",
+     "ngay": "23/12/2026",
+     "muc": [
+      "Theo kịp bản game 1.1.2: thêm phần phòng nghiên cứu, Moon Pinball và Sao Hỏa.",
+      "Đồng nhất thuật ngữ trong toàn bộ bản dịch."
+     ]
+    }
+   ],
    "tai": {
     "file": "MoonSweepers_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/MoonSweepers_VietHoa.zip",
@@ -1704,7 +1762,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b/ss_cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/5335510/",
-   "web": "https://www.dragdrop.games/"
+   "web": "https://www.dragdrop.games/",
+   "nguoi_choi": 16708
   },
   {
    "id": "morbid-metal",
@@ -1786,7 +1845,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866130/86ad18020b636ba257f398fcafac71be25fcf45c/ss_86ad18020b636ba257f398fcafac71be25fcf45c.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/1866130/",
-   "web": "https://screen-juice.com/"
+   "web": "https://screen-juice.com/",
+   "nguoi_choi": 24
   },
   {
    "id": "pukey-goddess-shot-trick",
@@ -1849,7 +1909,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/71646f42503d6d8ca24bcf3f4277533c6dfae8ff/ss_71646f42503d6d8ca24bcf3f4277533c6dfae8ff.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/4150720/",
-   "web": ""
+   "web": "",
+   "nguoi_choi": 11326
   },
   {
    "id": "realm-of-ink",
@@ -1876,6 +1937,16 @@
    "sau_khi_cai": "Vào Settings > Languages, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (đè lên English).",
    "phien_ban_game": "1.13",
    "build_steam": "",
+   "thay_doi": [
+    {
+     "ban": "1.1",
+     "ngay": "23/12/2026",
+     "muc": [
+      "Theo kịp bản game 1.13.",
+      "Dịch đủ 100% giao diện, kỹ năng, vật phẩm và cốt truyện."
+     ]
+    }
+   ],
    "tai": {
     "file": "RealmOfInk_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/RealmOfInk_VietHoa.zip",
@@ -1924,7 +1995,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/8d09bfbed03fc5f5509bf324e4eb04cdeb447ca7/ss_8d09bfbed03fc5f5509bf324e4eb04cdeb447ca7.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/2597080/",
-   "web": ""
+   "web": "",
+   "nguoi_choi": 425
   },
   {
    "id": "sandcastle",
@@ -1999,7 +2071,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/4c754b1544209e5b719780712dc8b603b45a9343/ss_4c754b1544209e5b719780712dc8b603b45a9343.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/3216520/",
-   "web": "https://sandcastlegame.com/"
+   "web": "https://sandcastlegame.com/",
+   "nguoi_choi": 352
   },
   {
    "id": "slay-the-spire-2",
@@ -2057,7 +2130,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b/ss_0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/2868840/",
-   "web": "https://megacrit.com"
+   "web": "https://megacrit.com",
+   "nguoi_choi": 73351
   },
   {
    "id": "slime-rancher",
@@ -2139,7 +2213,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_45ecc7441cfd2a3dcbbfb68fd25b57bc959717a9.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/433340/",
-   "web": "http://slimerancher.com"
+   "web": "http://slimerancher.com",
+   "nguoi_choi": 4772
   },
   {
    "id": "slime-rancher-2",
@@ -2228,7 +2303,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/ss_574ea9c6460c58e665bff993e8394362c1fb10e7.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/1657630/",
-   "web": "http://slimerancher.com/"
+   "web": "http://slimerancher.com/",
+   "nguoi_choi": 1184
   },
   {
    "id": "spiritfall",
@@ -2295,7 +2371,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835240/ss_4773525fa47974f51e02da03eac2c8bb4bccba76.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/1835240/",
-   "web": "https://www.gentlegiantgames.com/"
+   "web": "https://www.gentlegiantgames.com/",
+   "nguoi_choi": 23
   },
   {
    "id": "zelda-oot",
@@ -2341,7 +2418,8 @@
     "size": 1729058
    },
    "kiem": [],
-   "gioi_thieu": "Bản làm lại của Ocarina of Time trên Switch 2, đồ họa mới hoàn toàn. Bạn vào vai Link, lớn lên trong rừng Kokiri, du hành qua thời gian giữa lúc còn nhỏ và lúc trưởng thành để cứu Hyrule khỏi tay Ganondorf. Khám phá hầm ngục, giải đố, cưỡi ngựa Epona và thổi sáo Ocarina để mở ra những bí mật của vùng đất này."
+   "gioi_thieu": "Bản làm lại của Ocarina of Time trên Switch 2, đồ họa mới hoàn toàn. Bạn vào vai Link, lớn lên trong rừng Kokiri, du hành qua thời gian giữa lúc còn nhỏ và lúc trưởng thành để cứu Hyrule khỏi tay Ganondorf. Khám phá hầm ngục, giải đố, cưỡi ngựa Epona và thổi sáo Ocarina để mở ra những bí mật của vùng đất này.",
+   "nguoi_choi": 0
   },
   {
    "id": "timberborn",
@@ -2408,7 +2486,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/043858035c241e8d626902e7758c2aecfa672a18/ss_043858035c241e8d626902e7758c2aecfa672a18.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/1062090/",
-   "web": "https://mechanistry.com/"
+   "web": "https://mechanistry.com/",
+   "nguoi_choi": 2162
   },
   {
    "id": "transport-fever-3",
@@ -2476,7 +2555,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3493540/4e05f1767b658a65c2c2f5147ab3987779a6f516/ss_4e05f1767b658a65c2c2f5147ab3987779a6f516.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/3493540/",
-   "web": "http://www.transportfever3.com/"
+   "web": "http://www.transportfever3.com/",
+   "nguoi_choi": 2236
   },
   {
    "id": "warriors-orochi-4-ultimate",
@@ -2563,7 +2643,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/831560/ss_7cc70e5a68365086b92ce2cc9eb2ecabf1c1e43e.1920x1080.jpg"
    ],
    "link_steam": "https://store.steampowered.com/app/831560/",
-   "web": "http://www.koeitecmoamerica.com/wo4/"
+   "web": "http://www.koeitecmoamerica.com/wo4/",
+   "nguoi_choi": 53
   }
  ]
 }

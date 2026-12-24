@@ -16,7 +16,8 @@ Changes proposed by anyone else are reviewed by the maintainer before merging. E
 
 ## Privacy
 The launcher has no telemetry and does not collect personal information. It connects to:
-- GitHub, to download the game list, images and translation packages;
+- GitHub, to download the game list, images, translation packages, and a new launcher version when you click the update button;
+- xomtroviethoa.com, to download the game list if GitHub cannot be reached;
 - Steam's image servers, to download game images.
 
 As with any download, these services can see your IP address and the launcher's version in the request. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and the [Steam privacy policy](https://store.steampowered.com/privacy_agreement/).

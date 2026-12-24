@@ -29,21 +29,26 @@ using Microsoft.Win32;
 [assembly: AssemblyDescription("Tải và cài bản Việt hóa game của Xóm Trọ Việt Hóa")]
 [assembly: AssemblyCompany("Xóm Trọ Việt Hóa")]
 [assembly: AssemblyCopyright("© 2026 Xóm Trọ Việt Hóa")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
-[assembly: AssemblyInformationalVersion("1.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyFileVersion("1.1.0.0")]
+[assembly: AssemblyInformationalVersion("1.1.0")]
 [assembly: System.Runtime.InteropServices.ComVisible(false)]
 
 public static class Program
 {
-    public const string PHIEN_BAN = "1.0.0";
+    public const string PHIEN_BAN = "1.1.0";
     // Link catalog tren mang. De trong thi chi dung catalog.json canh exe hoac ban da luu.
-    public const string CATALOG_URL = "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/catalog.json";
+    // Dia chi thu hai (trang web cua Xom Tro) de phong khi mang chan GitHub raw.
+    public static string[] CATALOG_URLS = { "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/catalog.json", "https://xomtroviethoa.com/catalog.json" };
+    // Ma QR ung ho tai tu mang, khong nhung vao exe. Ma SHA256 ghi cung o day: anh khac ma nay thi launcher khong hien.
+    public const string QR_URL = "https://raw.githubusercontent.com/boyli900bt/XomTroVietHoa/main/launcher/anh/qr.png";
+    public const string QR_SHA256 = "408c873600cfac57df435bc358f88f54cb22bf0d7a4102f5d37725197e928400";
 
     [STAThread]
     public static void Main(string[] args)
     {
         try { ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072; } catch { }
+        ServicePointManager.DefaultConnectionLimit = 8;   // mac dinh chi 2 ket noi moi may chu, anh tai rat cham
         try { SetProcessDPIAware(); } catch { }
         if (args.Length >= 1 && args[0] == "--thu") { ThuKhongGiaoDien(args); return; }
         Application.EnableVisualStyles();
@@ -54,15 +59,32 @@ public static class Program
         string chon = null, dir = null;
         if (args.Length >= 3 && args[0] == "--chon") { chon = args[1]; dir = args[2]; }
         if (args.Length >= 3 && args[0] == "--chup") { var mf = new MainForm(null, null); mf.ChupThu(args[1], args[2], args.Length > 3 && args[3] == "nho"); Application.Run(mf); return; }
-        Application.Run(new MainForm(chon, dir));
+        if (args.Length >= 1 && args[0] == "--sau-cap-nhat") MainForm.SauCapNhat = true;
+        // mo lan thu hai thi dua cua so dang mo len, khong chay song song (tranh hai ben cung cai mot game)
+        bool dau = true; Mutex khoa = null;
+        if (args.Length == 0) { khoa = new Mutex(true, "Local\\XomTroVietHoa_mot_cua_so", out dau); if (!dau && DuaLen()) return; }
+        Application.Run(new MainForm(chon, dir)); GC.KeepAlive(khoa);
     }
 
+    // Boc tham so dong lenh; duong dan ket thuc bang dau gach cheo nguoc phai nhan doi so dau do, khong thi dau nhay bi nuot mat.
+    public static string BocNhay(string s) { return "\"" + s + new string('\\', s.Length - s.TrimEnd('\\').Length) + "\""; }
+
+    [DllImport("user32.dll")] static extern bool SetForegroundWindow(IntPtr h);
+    [DllImport("user32.dll")] static extern bool ShowWindow(IntPtr h, int c);
+    [DllImport("user32.dll")] static extern bool IsIconic(IntPtr h);
+    static bool DuaLen()
+    {
+        using (var toi = Process.GetCurrentProcess())
+            foreach (var p in Process.GetProcessesByName(toi.ProcessName))
+                try { if (p.Id != toi.Id && p.SessionId == toi.SessionId && p.MainWindowHandle != IntPtr.Zero) { if (IsIconic(p.MainWindowHandle)) ShowWindow(p.MainWindowHandle, 9); SetForegroundWindow(p.MainWindowHandle); return true; } } catch { }
+        return false;   // khong thay cua so nao thi cu mo binh thuong
+    }
     [DllImport("user32.dll")] static extern bool SetProcessDPIAware();
 
     static void BaoLoi(Exception e)
     {
         try { Directory.CreateDirectory(Kho.Goc); File.WriteAllText(Path.Combine(Kho.Goc, "loi.txt"), DateTime.Now + "\r\n" + e, new UTF8Encoding(true)); } catch { }
-        MessageBox.Show("Launcher gặp lỗi:\n" + (e != null ? e.Message : "?") + "\n\nChi tiết lưu ở " + Path.Combine(Kho.Goc, "loi.txt") + ". Hãy gửi file này lên Discord để nhóm sửa.", "Xóm Trọ Việt Hóa", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        MessageBox.Show("Launcher gặp lỗi:\n" + (e != null ? e.Message : "?") + "\n\nChi tiết lưu ở " + Path.Combine(Kho.Goc, "loi.txt") + ". Hãy gửi file này lên Discord để Xóm Trọ sửa.", "Xóm Trọ Việt Hóa", MessageBoxButtons.OK, MessageBoxIcon.Error);
     }
 
     // --thu <cai|go|don|tim|trangthai> <id|-> <thu muc|-> <file nhat ky>
@@ -78,6 +100,15 @@ public static class Program
             else if (a[1] == "go") log("KQ=" + CaiDat.Go(g.id, log));
             else if (a[1] == "trangthai") log("KQ=" + CaiDat.TrangThai(g, dir));
             else if (a[1] == "kiem") { log("build steam: " + (CaiDat.BuildSteam(g, dir) ?? "-")); log("KQ=" + (CaiDat.KiemPhienBan(g, dir) ?? "KHOP")); }
+            else if (a[1] == "cap_nhat") { string m = CapNhat.Tai(cat, log, null); log("KQ=" + CapNhat.Thay(Application.ExecutablePath, m, log)); }
+            else if (a[1] == "choi") log("KQ=" + (ChoiGame.Tim(g, dir) ?? "HOI"));
+            else if (a[1] == "in") log("THAMSO=" + a[3]);
+            else if (a[1] == "quyen")
+            {
+                log("GHI=" + CaiDat.GhiDuoc(dir));
+                using (var p = Process.Start(new ProcessStartInfo(Application.ExecutablePath, "--thu in - " + BocNhay(dir) + " " + BocNhay(a[4] + ".2")) { UseShellExecute = false })) p.WaitForExit(20000);
+                log(File.ReadAllText(a[4] + ".2", Encoding.UTF8).Trim());
+            }
             else if (a[1] == "tim") { var kq = TimGame.Tim(cat.games, log); foreach (var kv in kq) log(kv.Key + " = " + kv.Value); }
             else if (a[1] == "don") { var ds = CaiDat.DanhSachMoCoi(cat); log("mo coi: " + string.Join(", ", ds.Select(r => r.id))); log("KQ=" + CaiDat.Don(ds, true, cat, log)); }
         }
@@ -87,7 +118,19 @@ public static class Program
 }
 
 // ---------------------------------------------------------------- du lieu
-public class Catalog { public string phien_ban_catalog = "", bao_loi = "", link_de_xuat = "", link_cap_nhat = ""; public string launcher_ban = "", launcher_url = ""; public List<GameInfo> games = new List<GameInfo>(); }
+// WebClient co han cho (mac dinh .NET cho toi 100 giay)
+public class WebHan : WebClient
+{
+    readonly int han; public WebHan(int ms) { han = ms; }
+    protected override WebRequest GetWebRequest(Uri u)
+    {
+        var r = base.GetWebRequest(u); r.Timeout = han; var h = r as HttpWebRequest;
+        if (h != null) { h.ReadWriteTimeout = han; h.UserAgent = "XomTroVietHoa-Launcher/" + Program.PHIEN_BAN; }
+        return r;
+    }
+}
+public class ThongBao { public string chu = "", link = "", den = ""; }   // dong nhan nguoi choi, het ngay "den" (dd/MM/yyyy) thi tu an
+public class Catalog { public ThongBao thong_bao = new ThongBao(); public string phien_ban_catalog = "", bao_loi = "", link_de_xuat = "", link_cap_nhat = ""; public string launcher_ban = "", launcher_url = "", launcher_exe = "", launcher_sha256 = ""; public long launcher_size; public List<GameInfo> games = new List<GameInfo>(); }
 public class GameInfo
 {
     public string id = "", ten = "", ban = "", ngay = "", the_loai = "", mo_ta = "", anh = "", anh_doc = "", anh_nen = "", sau_khi_cai = "";
@@ -95,18 +138,33 @@ public class GameInfo
     public List<Kiem> kiem = new List<Kiem>();
     public string gioi_thieu = "", nha_phat_trien = "", nha_phat_hanh = "", ngay_ra_mat = "", the_loai_steam = "", link_steam = "", web = "";
     public List<string> anh_chup = new List<string>(), anh_chup_lon = new List<string>();
-    public int appid;
+    public int appid, nguoi_choi;   // nguoi_choi: so nguoi dang choi tren Steam luc lam catalog
+    public DateTime NgayViet { get { DateTime d; return DateTime.TryParseExact(ngay ?? "", "dd/MM/yyyy", CultureInfo.InvariantCulture, DateTimeStyles.None, out d) ? d : DateTime.MinValue; } }
     public List<string> dau_hieu = new List<string>(), thu_muc_steam = new List<string>();
     public Goi tai = new Goi();
+    public List<ThayDoi> thay_doi = new List<ThayDoi>();   // ban dich moi co gi, ban moi nhat dung truoc
     public List<Buoc> cai = new List<Buoc>();
+    public string launcher_can = "";   // ban launcher toi thieu moi cai duoc game nay (de trong = ban nao cung duoc)
+    static readonly string[] KieuBiet = { "chep", "noi", "vao_zip", "chay" };
+    public bool CanLauncherMoi
+    {
+        get
+        {
+            Version c; if (!string.IsNullOrEmpty(launcher_can) && Version.TryParse(launcher_can, out c) && c > new Version(Program.PHIEN_BAN)) return true;
+            return cai.Any(b => !KieuBiet.Contains(b.kieu));
+        }
+    }
     public bool LaTrinhCaiRieng { get { return cai.Any(b => b.kieu == "chay"); } }
 }
+public class ThayDoi { public string ban = "", ngay = ""; public List<string> muc = new List<string>(); }
 public class Goi { public string file = "", url = "", sha256 = ""; public long size; }
 public class Kiem { public string tep = ""; public List<string> sha256 = new List<string>(); }
 public class Buoc { public string kieu = "", tu = "", den = "", goc = "", them = "", zip = "", trong_zip = "", exe = ""; }
 public class BanGhi
 {
     public string id = "", ten = "", ban = "", thu_muc = "", ngay = "";
+    public string build = "";                              // build Steam cua game luc cai (khong phai Steam thi trong)
+    public List<string> exe = new List<string>();          // "ten|co|moc" cua file chay luc cai, de biet game da cap nhat
     public List<string> dau_hieu = new List<string>(), thu_muc_tao = new List<string>();
     public List<Tep> tep = new List<Tep>();
 }
@@ -120,41 +178,62 @@ public static class Kho
     public static string Tai(string id) { return Dir(Path.Combine("tai", id)); }
     public static string SaoLuu(string id) { return Dir(Path.Combine("sao_luu", id)); }
     public static string DaCai { get { return Dir("da_cai"); } }
+    public static string CapNhat { get { return Dir("cap_nhat"); } }
+    public static bool CatalogCanhExe;   // dang dung catalog.json canh exe (che do thu)
     static string Dir(string r) { string d = Path.Combine(Goc, r); Directory.CreateDirectory(d); return d; }
 
     public static readonly JavaScriptSerializer Json = new JavaScriptSerializer { MaxJsonLength = int.MaxValue };
 
-    public static Catalog DocCatalog(Action<string> log)
+    static string TepLuu { get { return Path.Combine(Dir(""), "catalog.json"); } }
+
+    // Danh sach co san tren may (catalog canh exe khi thu, hoac ban luu lan truoc). Khong co thi null. Khong dung mang.
+    public static Catalog DocSan(Action<string> log)
     {
-        string luu = Path.Combine(Dir(""), "catalog.json");
         string canh = Path.Combine(Path.GetDirectoryName(Application.ExecutablePath), "catalog.json");
-        string text = null;
-        if (File.Exists(canh)) { text = File.ReadAllText(canh, Encoding.UTF8); log("Dùng catalog.json cạnh launcher."); }
-        else if (Program.CATALOG_URL.Length > 0)
+        if (File.Exists(canh)) { CatalogCanhExe = true; log("Dùng catalog.json cạnh launcher."); return Hieu(File.ReadAllText(canh, Encoding.UTF8)); }
+        try { if (File.Exists(TepLuu)) return Hieu(File.ReadAllText(TepLuu, Encoding.UTF8)); } catch { }
+        return null;
+    }
+    // Tai danh sach moi, thu lan luot tung dia chi. Loi het thi null.
+    public static Catalog TaiMoi(Action<string> log)
+    {
+        for (int i = 0; i < Program.CATALOG_URLS.Length; i++)
         {
             try
             {
-                using (var wc = new WebClient { Encoding = Encoding.UTF8 })
-                {
-                    wc.Headers[HttpRequestHeader.UserAgent] = "XomTroVietHoa-Launcher/" + Program.PHIEN_BAN;
-                    wc.Headers[HttpRequestHeader.CacheControl] = "no-cache";
-                    text = wc.DownloadString(Program.CATALOG_URL);
-                }
-                Json.Deserialize<Catalog>(text);
-                File.WriteAllText(luu, text, new UTF8Encoding(false));
+                string text;
+                using (var wc = new WebHan(12000) { Encoding = Encoding.UTF8 }) { wc.Headers[HttpRequestHeader.CacheControl] = "no-cache"; text = wc.DownloadString(Program.CATALOG_URLS[i]); }
+                var c = Hieu(text);
+                if (c.games.Count == 0) throw new Exception("danh sách trống");   // vd mang wifi tra ve trang dang nhap
+                // dia chi du phong co the cham hon: khong de no de len ban moi hon dang co
+                if (i > 0) { var cu = DocSan(delegate { }); if (cu != null && string.CompareOrdinal(cu.phien_ban_catalog, c.phien_ban_catalog) > 0) return cu; }
+                string tam = TepLuu + ".tmp"; File.WriteAllText(tam, text, new UTF8Encoding(false)); File.Copy(tam, TepLuu, true); File.Delete(tam);
+                return c;
             }
-            catch (Exception e) { log("Không tải được danh sách game mới (" + e.Message + "), dùng bản đã lưu."); text = null; }
+            catch (Exception e) { log("Không tải được danh sách game (" + e.Message + ")."); }
         }
-        if (text == null && File.Exists(luu)) text = File.ReadAllText(luu, Encoding.UTF8);
-        if (text == null) throw new Exception("Chưa có danh sách game. Hãy kiểm tra kết nối mạng rồi mở lại launcher.");
+        return null;
+    }
+    public static Catalog DocCatalog(Action<string> log)
+    {
+        var c = DocSan(log); if (CatalogCanhExe) return c;
+        c = TaiMoi(log) ?? c;
+        if (c == null) throw new Exception("Chưa có danh sách game. Hãy kiểm tra kết nối mạng rồi mở lại launcher.");
+        return c;
+    }
+    static Catalog Hieu(string text)
+    {
         var c = Json.Deserialize<Catalog>(text);
+        if (c == null) throw new Exception("danh sách hỏng");
         if (c.games == null) c.games = new List<GameInfo>();
+        if (c.launcher_exe == null) c.launcher_exe = ""; if (c.launcher_sha256 == null) c.launcher_sha256 = ""; if (c.phien_ban_catalog == null) c.phien_ban_catalog = ""; if (c.thong_bao == null) c.thong_bao = new ThongBao();
         foreach (var g in c.games)
         {
             if (g.dau_hieu == null) g.dau_hieu = new List<string>();
             if (g.thu_muc_steam == null) g.thu_muc_steam = new List<string>();
             if (g.cai == null) g.cai = new List<Buoc>();
             if (g.tai == null) g.tai = new Goi();
+            if (g.thay_doi == null) g.thay_doi = new List<ThayDoi>(); g.thay_doi.RemoveAll(x => x == null || x.muc == null || x.muc.Count == 0);
             if (g.kiem == null) g.kiem = new List<Kiem>(); foreach (var k in g.kiem) if (k.sha256 == null) k.sha256 = new List<string>();
             if (g.phien_ban_game == null) g.phien_ban_game = ""; if (g.build_steam == null) g.build_steam = "";
             if (g.anh_chup == null) g.anh_chup = new List<string>(); if (g.anh_chup_lon == null) g.anh_chup_lon = new List<string>();
@@ -180,7 +259,7 @@ public static class Kho
         try
         {
             var r = Json.Deserialize<BanGhi>(File.ReadAllText(p, Encoding.UTF8));
-            if (r.tep == null) r.tep = new List<Tep>(); if (r.dau_hieu == null) r.dau_hieu = new List<string>(); if (r.thu_muc_tao == null) r.thu_muc_tao = new List<string>();
+            if (r.tep == null) r.tep = new List<Tep>(); if (r.dau_hieu == null) r.dau_hieu = new List<string>(); if (r.thu_muc_tao == null) r.thu_muc_tao = new List<string>(); if (r.exe == null) r.exe = new List<string>(); if (r.build == null) r.build = "";
             return r;
         }
         catch { return null; }
@@ -361,29 +440,38 @@ public static class CaiDat
         {
             string f = Duong(k.tep, dir);
             if (!File.Exists(f)) return "Thư mục game thiếu file " + k.tep.Substring(k.tep.IndexOf(':') + 1) + ", có thể đây là bản game khác." + cho;
-            if (!k.sha256.Contains(ShaFile(f))) return "File " + Path.GetFileName(f) + " của game khác với bản mà nhóm đã dịch." + cho + " Có thể game đã cập nhật lên bản mới.";
+            if (!k.sha256.Contains(ShaFile(f))) return "File " + Path.GetFileName(f) + " của game khác với bản mà Xóm Trọ đã dịch." + cho + " Có thể game đã cập nhật lên bản mới.";
         }
         return null;
     }
 
-    // Tai goi zip ve tai\<id>\ (co roi va dung sha thi dung lai). Tra ve duong dan zip.
-    public static string TaiGoi(GameInfo g, Action<string> log, Action<long, long> tienDo)
+    // Nguoi dung bam Huy: ngat ngay ket noi dang cho, giu file .part de lan sau tai tiep
+    public static volatile bool Huy; static volatile WebRequest dangNoi;
+    public static void HuyTai() { Huy = true; var r = dangNoi; if (r != null) try { r.Abort(); } catch { } }
+    public static void XemHuy() { if (Huy) throw new OperationCanceledException("Đã hủy."); }
+
+    // Loi may tinh -> cau nguoi choi hieu va biet phai lam gi
+    public static string GiaiThich(Exception e)
     {
-        string dich = Path.Combine(Kho.Tai(g.id), g.tai.file);
-        if (File.Exists(dich) && new FileInfo(dich).Length == g.tai.size && (g.tai.sha256.Length == 0 || ShaFile(dich) == g.tai.sha256))
-        { log("Đã có sẵn gói Việt hóa " + g.ban + " trong máy, không cần tải lại."); return dich; }
-        string tam = dich + ".part";
-        // xoa goi cu (ban khac), giu lai file .part dang tai do de tai tiep
-        foreach (var cu in Directory.GetFiles(Kho.Tai(g.id))) if (!cu.Equals(tam, StringComparison.OrdinalIgnoreCase)) { try { File.Delete(cu); } catch { } }
+        int ma = Marshal.GetHRForException(e);
+        if (e is UnauthorizedAccessException || ma == unchecked((int)0x80070020) || ma == unchecked((int)0x80070021))
+            return "Không ghi được file của game. Có thể game còn đang mở, hoặc phần mềm diệt virus đang giữ file. Hãy thoát hẳn game rồi thử lại.";
+        if (ma == unchecked((int)0x80070070) || ma == unchecked((int)0x80070027)) return "Ổ đĩa đã đầy. Hãy dọn bớt chỗ trống rồi thử lại.";
+        if (e is InvalidDataException) return "Gói Việt hóa trên máy bị hỏng. Hãy bấm cài lại để tải gói mới.";
+        return e.Message;
+    }
+
+    // Tai url ve file tam, dut mang thi tai tiep tu cho dang do (dung chung cho goi Viet hoa va launcher moi)
+    public static void TaiVe(string url, string tam, long size, Action<string> log, Action<long, long> tienDo)
+    {
         long da = File.Exists(tam) ? new FileInfo(tam).Length : 0;
-        if (da > g.tai.size) { File.Delete(tam); da = 0; }
-        log(da > 0 ? "Tải tiếp gói Việt hóa từ " + Kho.MB(da) + " / " + Kho.MB(g.tai.size) + "..." : "Đang tải gói Việt hóa (" + Kho.MB(g.tai.size) + ")...");
+        KiemCho(tam, Math.Max(0, size - da), "tải");
         const int SO_LAN = 8;
-        for (int lan = 1; da < g.tai.size || g.tai.size == 0; lan++)
+        for (int lan = 1; da < size || size == 0; lan++)
         {
             try
             {
-                var req = WebRequest.Create(g.tai.url);
+                XemHuy(); var req = WebRequest.Create(url); dangNoi = req; XemHuy();
                 var http = req as HttpWebRequest;
                 if (http != null)
                 {
@@ -402,26 +490,41 @@ public static class CaiDat
                         var buf = new byte[1 << 18]; int n; var moc = DateTime.MinValue;
                         while ((n = src.Read(buf, 0, buf.Length)) > 0)
                         {
-                            dst.Write(buf, 0, n); da += n;
-                            if (tienDo != null && (DateTime.Now - moc).TotalMilliseconds > 150) { tienDo(da, g.tai.size); moc = DateTime.Now; }
+                            dst.Write(buf, 0, n); da += n; XemHuy();
+                            if (tienDo != null && (DateTime.Now - moc).TotalMilliseconds > 150) { tienDo(da, size); moc = DateTime.Now; }
                         }
                     }
                 }
-                if (tienDo != null) tienDo(da, g.tai.size);
-                if (g.tai.size == 0 || da >= g.tai.size) break;
+                if (tienDo != null) tienDo(da, size);
+                if (size == 0 || da >= size) break;
                 throw new IOException("Kết nối bị ngắt giữa chừng.");
             }
             catch (Exception e)
             {
-                if (!(e is WebException) && !(e is IOException)) throw;
+                XemHuy(); if (!(e is WebException) && !(e is IOException)) throw;
                 var we = e as WebException; var r404 = we != null ? we.Response as HttpWebResponse : null;
-                if (r404 != null && (int)r404.StatusCode == 404) throw new Exception("Không tìm thấy gói Việt hóa trên máy chủ. Hãy báo lỗi cho nhóm.");
-                if (lan >= SO_LAN) throw new Exception("Mạng chập chờn, đã thử " + SO_LAN + " lần vẫn chưa tải xong (" + Kho.MB(da) + " / " + Kho.MB(g.tai.size) + "). Bấm Cài lại để tải tiếp từ chỗ đang dừng.");
+                if (r404 != null && (int)r404.StatusCode == 404) throw new Exception("Không tìm thấy file trên máy chủ. Hãy báo lỗi cho Xóm Trọ.");
+                if (lan >= SO_LAN) throw new Exception("Mạng chập chờn, đã thử " + SO_LAN + " lần vẫn chưa tải xong (" + Kho.MB(da) + " / " + Kho.MB(size) + "). Bấm lại để tải tiếp từ chỗ đang dừng.");
                 log("Mất kết nối ở " + Kho.MB(da) + ", thử lại (" + lan + "/" + (SO_LAN - 1) + ")...");
-                Thread.Sleep(Math.Min(15000, 2000 * lan));
+                for (int cho = Math.Min(15000, 2000 * lan); cho > 0; cho -= 100) { XemHuy(); Thread.Sleep(100); }
                 if (File.Exists(tam)) da = new FileInfo(tam).Length;
             }
         }
+    }
+
+    // Tai goi zip ve tai\<id>\ (co roi va dung sha thi dung lai). Tra ve duong dan zip.
+    public static string TaiGoi(GameInfo g, Action<string> log, Action<long, long> tienDo)
+    {
+        string dich = Path.Combine(Kho.Tai(g.id), g.tai.file);
+        if (File.Exists(dich) && new FileInfo(dich).Length == g.tai.size && (g.tai.sha256.Length == 0 || ShaFile(dich) == g.tai.sha256))
+        { log("Đã có sẵn gói Việt hóa " + g.ban + " trong máy, không cần tải lại."); return dich; }
+        string tam = dich + ".part";
+        // xoa goi cu (ban khac), giu lai file .part dang tai do de tai tiep
+        foreach (var cu in Directory.GetFiles(Kho.Tai(g.id))) if (!cu.Equals(tam, StringComparison.OrdinalIgnoreCase)) { try { File.Delete(cu); } catch { } }
+        long da = File.Exists(tam) ? new FileInfo(tam).Length : 0;
+        if (da > g.tai.size) { File.Delete(tam); da = 0; }
+        log(da > 0 ? "Tải tiếp gói Việt hóa từ " + Kho.MB(da) + " / " + Kho.MB(g.tai.size) + "..." : "Đang tải gói Việt hóa (" + Kho.MB(g.tai.size) + ")...");
+        TaiVe(g.tai.url, tam, g.tai.size, log, tienDo); log("Đang kiểm tra gói vừa tải...");
         if (g.tai.sha256.Length > 0 && ShaFile(tam) != g.tai.sha256) { File.Delete(tam); throw new Exception("Gói tải về bị lỗi (không khớp mã kiểm tra). Hãy thử tải lại."); }
         if (File.Exists(dich)) File.Delete(dich);
         File.Move(tam, dich);
@@ -444,6 +547,13 @@ public static class CaiDat
         return Path.Combine(goc, rel);
     }
 
+    public static bool GhiDuoc(string d)
+    {
+        try { string f = Path.Combine(d, "_xomtro_thu_ghi.tmp"); File.WriteAllText(f, "x"); File.Delete(f); return true; }
+        catch (UnauthorizedAccessException) { return false; }
+        catch { return true; }
+    }
+
     public static bool GameDangChay(string dir)
     {
         try
@@ -458,7 +568,7 @@ public static class CaiDat
         return false;
     }
 
-    // ---- trang thai: khong_thay | chua | da_cai | co_ban_moi | bi_ghi_de | mo_coi
+    // ---- trang thai: khong_thay | chua | da_cai | co_ban_moi | game_moi | bi_ghi_de | mo_coi
     public static string TrangThai(GameInfo g, string dir)
     {
         var r = Kho.DocBanGhi(g.id);
@@ -466,10 +576,40 @@ public static class CaiDat
         {
             if (!TimGame.HopLe(r.dau_hieu, r.thu_muc)) return "mo_coi";
             if (r.ban != g.ban) return "co_ban_moi";
+            if (GameDaDoi(g, r)) return "game_moi";
             foreach (var t in r.tep) if (!Khop(t)) return "bi_ghi_de";
             return "da_cai";
         }
         return TimGame.HopLe(g.dau_hieu, dir) ? "chua" : "khong_thay";
+    }
+
+    public static bool DaCaiRoi(string t) { return t == "da_cai" || t == "co_ban_moi" || t == "bi_ghi_de" || t == "game_moi"; }
+
+    // game da len ban khac so voi luc cai Viet hoa, ma ban dich nay chua lam cho ban do
+    static bool GameDaDoi(GameInfo g, BanGhi r)
+    {
+        string b = BuildSteam(g, r.thu_muc);
+        if (b != null)
+        {
+            if (b == g.build_steam) return false;
+            return r.build.Length > 0 ? b != r.build : g.build_steam.Length > 0;   // ban ghi cu chua co build: so voi build cua ban dich
+        }
+        foreach (var x in r.exe)
+        {
+            string ten = x.Split('|')[0], f = Path.Combine(r.thu_muc, ten);
+            if (File.Exists(f) && DauExe(ten, f) != x) return true;
+        }
+        return false;
+    }
+    static string DauExe(string ten, string f) { var fi = new FileInfo(f); return ten + "|" + fi.Length + "|" + fi.LastWriteTimeUtc.Ticks; }
+    static void GhiBanGame(GameInfo g, BanGhi r)
+    {
+        r.build = BuildSteam(g, r.thu_muc) ?? ""; r.exe.Clear();
+        foreach (var d in g.dau_hieu)
+        {
+            if (!d.EndsWith(".exe", StringComparison.OrdinalIgnoreCase) || d.Contains("*")) continue;
+            string ten = d.Replace('/', '\\'), f = Path.Combine(r.thu_muc, ten); if (File.Exists(f)) r.exe.Add(DauExe(ten, f));
+        }
     }
 
     static bool Khop(Tep t)
@@ -477,6 +617,8 @@ public static class CaiDat
         try { var fi = new FileInfo(t.dich); return fi.Exists && fi.Length == t.size && fi.LastWriteTimeUtc.Ticks == t.mtime; } catch { return false; }
     }
 
+    // dang ghi do thi bi ngat (mat dien, loi dia): chua kip danh dau
+    static bool DoDang(Tep t) { return t.size == 0 && t.mtime == 0; }
     static void DanhDau(Tep t) { var fi = new FileInfo(t.dich); t.size = fi.Length; t.mtime = fi.LastWriteTimeUtc.Ticks; }
 
     static string Ten(ZipArchiveEntry e) { return e.FullName.Replace('\\', '/'); }
@@ -521,7 +663,24 @@ public static class CaiDat
         File.Move(tam, dich);
     }
 
+    // Cai, loi giua chung thi tra game ve nguyen trang roi moi bao loi
     public static bool Cai(GameInfo g, string dir, string zipPath, Action<string> log)
+    {
+        if (g.CanLauncherMoi) { log("DỪNG: bản Việt hóa này cần launcher mới hơn. Hãy cập nhật launcher rồi cài lại."); return false; }
+        bool ok = false, sach = false;
+        try { ok = CaiThat(g, dir, zipPath, log, ref sach); return ok; }
+        finally
+        {
+            if (!ok && sach && Kho.DocBanGhi(g.id) != null) { log("Cài chưa xong, đang trả lại file gốc..."); try { Go(g.id, log); } catch (Exception e) { log("  " + e.Message); } }
+        }
+    }
+    static void KiemCho(string noi, long can, string viec)
+    {
+        long con; try { con = new DriveInfo(Path.GetPathRoot(Path.GetFullPath(noi))).AvailableFreeSpace; } catch { return; }
+        if (con < can + (50L << 20)) throw new Exception("Ổ " + Path.GetPathRoot(Path.GetFullPath(noi)) + " không đủ chỗ để " + viec + " (cần khoảng " + Kho.MB(can) + ", còn " + Kho.MB(con) + ").");
+    }
+    // sach = true khi da qua buoc go ban cu, tu day tro di moi duoc phep hoan lai
+    static bool CaiThat(GameInfo g, string dir, string zipPath, Action<string> log, ref bool sach)
     {
         if (!TimGame.HopLe(g.dau_hieu, dir)) { log("DỪNG: thư mục này không phải thư mục cài " + g.ten + "."); return false; }
         if (g.LaTrinhCaiRieng)
@@ -534,10 +693,13 @@ public static class CaiDat
                 if (!File.Exists(exe) || new FileInfo(exe).Length != e.Length) ChepRa(e, exe);
             }
             log("Mở trình cài riêng của " + g.ten + "...");
-            Process.Start(new ProcessStartInfo(exe, "\"" + dir + "\"") { UseShellExecute = true });
+            Process.Start(new ProcessStartInfo(exe, Program.BocNhay(dir)) { UseShellExecute = true });
             return true;
         }
-        if (Kho.DocBanGhi(g.id) != null) { log("Gỡ bản đang cài trước..."); Go(g.id, log); }
+        using (var za = new ZipArchive(File.OpenRead(zipPath), ZipArchiveMode.Read)) KiemCho(dir, za.Entries.Sum(e => e.Length), "cài");
+        // go khong xong thi dung lai: cai tiep se lam mat ban sao luu file goc
+        if (Kho.DocBanGhi(g.id) != null) { log("Gỡ bản đang cài trước..."); if (!Go(g.id, log)) { log("DỪNG: chưa gỡ được bản cũ (có thể game đang mở). Chưa thay đổi thêm gì."); return false; } }
+        sach = true;
 
         var r = new BanGhi { id = g.id, ten = g.ten, ban = g.ban, thu_muc = dir, ngay = DateTime.Now.ToString("dd/MM/yyyy HH:mm"), dau_hieu = g.dau_hieu.ToList() };
         try { Directory.Delete(Kho.SaoLuu(g.id), true); } catch { }
@@ -605,8 +767,8 @@ public static class CaiDat
                 else throw new Exception("Catalog sai: không hiểu kiểu cài " + b.kieu);
             }
         }
-        if (n == 0) { log("DỪNG: gói không có file nào khớp với cách cài. Hãy báo lỗi cho nhóm."); Go(g.id, log); return false; }
-        r.ban = g.ban; Kho.LuuBanGhi(r);
+        if (n == 0) { log("DỪNG: gói không có file nào khớp với cách cài. Hãy báo lỗi cho Xóm Trọ."); return false; }
+        r.ban = g.ban; GhiBanGame(g, r); Kho.LuuBanGhi(r);
         int sl = r.tep.Count(t => !string.IsNullOrEmpty(t.sao_luu));
         log("Đã cài " + n + " file Việt hóa, sao lưu " + sl + " file gốc của game.");
         if (r.tep.Any(t => t.trung)) log("Lưu ý: " + r.tep.Count(t => t.trung) + " file đã là bản Việt hóa từ trước (cài tay), không có bản gốc để trả lại khi gỡ.");
@@ -618,25 +780,30 @@ public static class CaiDat
     {
         var r = Kho.DocBanGhi(id);
         if (r == null) { log("Chưa cài Việt hóa bằng launcher này, không có gì để gỡ."); return true; }
-        int tra = 0, xoa = 0, giu = 0, khongGoc = 0;
+        int tra = 0, xoa = 0, giu = 0, khongGoc = 0; var ket = new List<Tep>();   // ket: file chua xu ly duoc (dang bi khoa)
         for (int i = r.tep.Count - 1; i >= 0; i--)
         {
             var t = r.tep[i];
             try
             {
                 bool co = File.Exists(t.dich), khop = co && Khop(t);
-                if (co && !khop) { giu++; continue; }
+                try { if (File.Exists(t.dich + ".xomtro_tmp")) File.Delete(t.dich + ".xomtro_tmp"); } catch { }
+                if (co && !khop && !DoDang(t)) { giu++; continue; }
                 if (!string.IsNullOrEmpty(t.sao_luu) && File.Exists(t.sao_luu))
                 {
+                    if (co && DoDang(t) && CungNoiDung(t.dich, t.sao_luu)) continue;   // chua kip thay, van la ban goc
                     if (co) File.SetAttributes(t.dich, FileAttributes.Normal);
                     Directory.CreateDirectory(Path.GetDirectoryName(t.dich));
                     File.Copy(t.sao_luu, t.dich, true); tra++;
                 }
+                else if (!string.IsNullOrEmpty(t.sao_luu)) { log("  mất bản sao lưu của " + t.dich); khongGoc++; }
                 else if (t.moi) { if (co) { File.SetAttributes(t.dich, FileAttributes.Normal); File.Delete(t.dich); xoa++; } }
                 else if (t.trung) khongGoc++;
             }
-            catch (Exception e) { log("  không xử lý được " + t.dich + ": " + e.Message); return false; }
+            catch (Exception e) { log("  không xử lý được " + t.dich + ": " + e.Message); ket.Insert(0, t); }
         }
+        // con file bi khoa: giu ban ghi va ban sao luu cua rieng cac file do de lan sau go tiep
+        if (ket.Count > 0) { r.tep = ket; Kho.LuuBanGhi(r); log("Còn " + ket.Count + " file chưa gỡ được (có thể game đang mở). Đóng game rồi bấm Gỡ lại."); return false; }
         XoaThuMucRong(r.thu_muc_tao);
         try { Directory.Delete(Kho.SaoLuu(id), true); } catch { }
         Kho.XoaBanGhi(id);
@@ -645,6 +812,8 @@ public static class CaiDat
         if (khongGoc > 0) log(khongGoc + " file không có bản gốc (đã cài tay từ trước). Muốn về hẳn bản gốc: Steam > Properties > Installed Files > Verify integrity.");
         return true;
     }
+
+    static bool CungNoiDung(string a, string b) { return new FileInfo(a).Length == new FileInfo(b).Length && ShaFile(a) == ShaFile(b); }
 
     static void XoaThuMucRong(List<string> ds)
     {
@@ -726,3 +895,158 @@ public static class CaiDat
     }
 }
 
+// ---------------------------------------------------------------- mo game
+public static class ChoiGame
+{
+    static string Tep { get { Directory.CreateDirectory(Kho.Goc); return Path.Combine(Kho.Goc, "choi.json"); } }   // file chay nguoi dung tu chon: id -> duong dan
+    static Dictionary<string, string> Doc()
+    {
+        try { if (File.Exists(Tep)) return Kho.Json.Deserialize<Dictionary<string, string>>(File.ReadAllText(Tep, Encoding.UTF8)) ?? new Dictionary<string, string>(); } catch { }
+        return new Dictionary<string, string>();
+    }
+    public static void Nho(string id, string exe) { var d = Doc(); d[id] = exe; try { File.WriteAllText(Tep, Kho.Json.Serialize(d), new UTF8Encoding(false)); } catch { } }
+
+    static readonly string[] Bo = { "unins", "crash", "setup", "install", "redist", "vcredist", "dxsetup", "dotnet", "easyanticheat", "helper", "report", "config" };
+    static List<string> Exe(string dir, string mau)
+    {
+        try { return Directory.GetFiles(dir, mau).Where(f => !Bo.Any(b => Path.GetFileName(f).ToLowerInvariant().Contains(b))).ToList(); } catch { return new List<string>(); }
+    }
+    static string Gon(string s) { return Regex.Replace(s.ToLowerInvariant(), "[^a-z0-9]", ""); }
+
+    // Tra ve link steam:// hoac duong dan exe; null = khong chac, phai hoi nguoi dung
+    public static string Tim(GameInfo g, string dir)
+    {
+        if (string.IsNullOrEmpty(dir) || !Directory.Exists(dir)) return null;
+        string rieng;
+        if (Doc().TryGetValue(g.id, out rieng) && File.Exists(rieng)) return rieng;   // co game de file chay ngoai thu muc cai Viet hoa
+        if (CaiDat.BuildSteam(g, dir) != null) return "steam://rungameid/" + g.appid;
+        foreach (var d in g.dau_hieu) if (d.EndsWith(".exe", StringComparison.OrdinalIgnoreCase) && !d.Contains("*")) { string f = Path.Combine(dir, d.Replace('/', '\\')); if (File.Exists(f)) return f; }
+        var ds = Exe(dir, "*.exe");
+        if (ds.Count == 1) return ds[0];
+        string ten = Gon(g.ten), thu = Gon(Path.GetFileName(dir.TrimEnd('\\')));
+        var giong = ds.Where(f => { string n = Gon(Path.GetFileNameWithoutExtension(f)); return n.Length > 0 && (n == ten || n == thu); }).ToList();
+        if (giong.Count == 1) return giong[0];
+        if (ds.Count > 0) return null;
+        // game Unreal khong co exe o ngoai: tim <ten>\Binaries\Win64\*-Shipping.exe
+        try { ds = Directory.GetDirectories(dir).SelectMany(c => Exe(Path.Combine(c, @"Binaries\Win64"), "*-Shipping.exe")).ToList(); } catch { ds = new List<string>(); }
+        return ds.Count == 1 ? ds[0] : null;
+    }
+    static bool LaQuanTri { get { using (var i = System.Security.Principal.WindowsIdentity.GetCurrent()) return new System.Security.Principal.WindowsPrincipal(i).IsInRole(System.Security.Principal.WindowsBuiltInRole.Administrator); } }
+    public static void Mo(string dich)
+    {
+        // launcher dang chay quyen quan tri thi nho Explorer mo ho, de game chay voi quyen thuong
+        if (LaQuanTri) { Process.Start("explorer.exe", Program.BocNhay(dich)); return; }
+        var p = new ProcessStartInfo(dich) { UseShellExecute = true };
+        if (!dich.StartsWith("steam:")) p.WorkingDirectory = Path.GetDirectoryName(dich);
+        Process.Start(p);
+    }
+}
+
+// ---------------------------------------------------------------- cap nhat nhieu ban Viet hoa mot luot
+public class KetQuaCap { public GameInfo G; public bool Ok; public string LyDo = ""; }
+public static class CapNhatHet
+{
+    // tung game mot; game nao vuong thi bo qua va ghi ly do, khong lam dung ca loat
+    public static List<KetQuaCap> Chay(List<KeyValuePair<GameInfo, string>> ds, Action<string> log, Action<int, long, long> tienDo)
+    {
+        var kq = new List<KetQuaCap>();
+        for (int i = 0; i < ds.Count; i++)
+        {
+            var g = ds[i].Key; string dir = ds[i].Value; var r = new KetQuaCap { G = g }; kq.Add(r); int so = i;
+            log(""); log("=== CẬP NHẬT VIỆT HÓA " + g.ten.ToUpper() + " ===");
+            try
+            {
+                if (CaiDat.Huy) { r.LyDo = "đã dừng"; continue; }
+                if (tienDo != null) tienDo(so, 0, 1);
+                if (CaiDat.GameDangChay(dir)) { r.LyDo = "game đang chạy"; continue; }
+                if (!CaiDat.GhiDuoc(dir)) { r.LyDo = "cần quyền quản trị, hãy mở game này để cập nhật riêng"; continue; }
+                string canh = CaiDat.KiemPhienBan(g, dir);
+                if (g.CanLauncherMoi) { r.LyDo = "cần launcher mới hơn"; continue; }
+                if (canh != null) { log("Lệch phiên bản: " + canh); r.LyDo = "phiên bản game khác bản Việt hóa, hãy mở game này để xem"; continue; }
+                string z = CaiDat.TaiGoi(g, log, (da, tong) => { if (tienDo != null) tienDo(so, da, tong); });
+                CaiDat.XemHuy(); if (tienDo != null) tienDo(so, -1, 0);   // -1: tai xong, dang cai
+                log("Đang cài..."); r.Ok = CaiDat.Cai(g, dir, z, log); if (!r.Ok) r.LyDo = "cài không xong, xem nhật ký";
+            }
+            catch (OperationCanceledException) { log("Đã dừng tải, phần đã tải được giữ lại."); r.LyDo = "đã dừng"; }
+            catch (Exception e) { log("LỖI: " + e.Message); r.LyDo = CaiDat.GiaiThich(e); }
+        }
+        return kq;
+    }
+}
+
+// ---------------------------------------------------------------- tu cap nhat launcher (chi chay khi nguoi dung bam nut)
+public static class CapNhat
+{
+    static string Dau { get { return Path.Combine(Kho.CapNhat, "da_mo.txt"); } }
+
+    // catalog co du link exe + ma kiem tra thi moi cho cap nhat ngay trong launcher
+    public static bool CoThe(Catalog c)
+    {
+        return c != null && c.launcher_size > 0 && c.launcher_sha256.Length == 64 && (c.launcher_exe.StartsWith("https://") || (Kho.CatalogCanhExe && c.launcher_exe.StartsWith("file:///")));
+    }
+
+    public static string Tai(Catalog c, Action<string> log, Action<long, long> tienDo)
+    {
+        if (!CoThe(c)) throw new Exception("Danh sách chưa có thông tin bản launcher mới.");
+        string sha = c.launcher_sha256.ToLowerInvariant();
+        string tam = Path.Combine(Kho.CapNhat, sha.Substring(0, 12) + ".part");
+        foreach (var f in Directory.GetFiles(Kho.CapNhat)) if (!f.Equals(tam, StringComparison.OrdinalIgnoreCase)) { try { File.Delete(f); } catch { } }
+        if (File.Exists(tam) && new FileInfo(tam).Length > c.launcher_size) File.Delete(tam);
+        log("Đang tải launcher bản " + c.launcher_ban + "...");
+        CaiDat.TaiVe(c.launcher_exe, tam, c.launcher_size, log, tienDo);
+        if (CaiDat.ShaFile(tam) != sha) { File.Delete(tam); throw new Exception("File tải về không khớp mã kiểm tra nên không dùng."); }
+        // dung so ban: tranh catalog ghi sai lam launcher cap nhat mai khong xong
+        Version can, co;
+        if (!Version.TryParse(c.launcher_ban, out can) || !Version.TryParse(FileVersionInfo.GetVersionInfo(tam).FileVersion, out co) || co.Major != can.Major || co.Minor != can.Minor || co.Build != can.Build)
+        { File.Delete(tam); throw new Exception("File tải về không đúng phiên bản " + c.launcher_ban + "."); }
+        return tam;
+    }
+
+    // Doi ten exe dang chay thanh .cu, dat exe moi vao, mo len. Ban moi khong mo duoc thi tra lai ban cu.
+    public static bool Thay(string exe, string moi, Action<string> log)
+    {
+        string cu = exe + ".cu", sap = exe + ".moi";
+        try
+        {
+            File.Copy(moi, sap, true);
+            if (CaiDat.ShaFile(sap) != CaiDat.ShaFile(moi)) throw new IOException("Chép file bị lỗi.");
+            if (File.Exists(cu)) File.Delete(cu);
+            if (File.Exists(Dau)) File.Delete(Dau);
+            File.Move(exe, cu);
+        }
+        catch { try { File.Delete(sap); } catch { } throw; }
+        Process p = null;
+        try
+        {
+            File.Move(sap, exe);
+            log("Đang mở bản mới...");
+            p = Process.Start(new ProcessStartInfo(exe, "--sau-cap-nhat") { UseShellExecute = false });
+            for (int i = 0; i < 225; i++)   // toi da 45 giay
+            {
+                if (File.Exists(Dau)) { try { File.Delete(moi); } catch { } return true; }
+                if (p.HasExited) break;
+                Thread.Sleep(200);
+            }
+        }
+        catch (Exception e) { log("Không mở được bản mới: " + e.Message); }
+        log("Bản mới không mở được, trả lại bản cũ.");
+        try { if (p != null && !p.HasExited) { p.Kill(); p.WaitForExit(5000); } } catch { }
+        for (int i = 0; ; i++)
+        {
+            try { if (File.Exists(exe)) File.Delete(exe); File.Move(cu, exe); break; }
+            catch { if (i >= 20) throw; Thread.Sleep(250); }
+        }
+        try { if (File.Exists(sap)) File.Delete(sap); } catch { }
+        return false;
+    }
+
+    public static void BaoDaMo() { try { File.WriteAllText(Dau, Program.PHIEN_BAN); } catch { } }
+
+    // xoa ban cu con lai sau khi cap nhat (ban cu co the chua tat han nen thu nhieu lan)
+    public static void DonBanCu()
+    {
+        string cu = Application.ExecutablePath + ".cu";
+        if (!File.Exists(cu)) return;
+        ThreadPool.QueueUserWorkItem(delegate { for (int i = 0; i < 40; i++) { try { File.Delete(cu); return; } catch { Thread.Sleep(500); } } });
+    }
+}
