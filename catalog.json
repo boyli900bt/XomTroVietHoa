@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612242329",
+ "phien_ban_catalog": "202612250112",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -76,7 +76,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3797790/",
    "web": "",
-   "nguoi_choi": 5385
+   "nguoi_choi": 6278
   },
   {
    "id": "alchemy-factory",
@@ -144,7 +144,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3669570/",
    "web": "",
-   "nguoi_choi": 852
+   "nguoi_choi": 963
   },
   {
    "id": "all-will-fall",
@@ -228,7 +228,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2706020/",
    "web": "https://allwillfallgame.com",
-   "nguoi_choi": 0
+   "nguoi_choi": 184
   },
   {
    "id": "blazblue-entropy-effect",
@@ -296,7 +296,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2273430/",
    "web": "",
-   "nguoi_choi": 932
+   "nguoi_choi": 674
   },
   {
    "id": "bloody-spell",
@@ -373,7 +373,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/992300/",
    "web": "https://weibo.com/2042172087/profile",
-   "nguoi_choi": 171
+   "nguoi_choi": 149
   },
   {
    "id": "captain-of-industry",
@@ -449,7 +449,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1594320/",
    "web": "https://www.captain-of-industry.com/",
-   "nguoi_choi": 2331
+   "nguoi_choi": 2413
   },
   {
    "id": "cities-skylines-2",
@@ -511,7 +511,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/949230/",
    "web": "",
-   "nguoi_choi": 10346
+   "nguoi_choi": 10216
   },
   {
    "id": "citystate-metropolis",
@@ -579,7 +579,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2828020/",
    "web": "https://www.citystategame.com",
-   "nguoi_choi": 1083
+   "nguoi_choi": 1449
   },
   {
    "id": "crimson-desert",
@@ -686,7 +686,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3321460/",
    "web": "https://crimsondesert.pearlabyss.com",
-   "nguoi_choi": 12689
+   "nguoi_choi": 14768
   },
   {
    "id": "diablo-3",
@@ -797,7 +797,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4542740/",
    "web": "",
-   "nguoi_choi": 39
+   "nguoi_choi": 50
   },
   {
    "id": "dragon-ball-xenoverse-2",
@@ -836,7 +836,7 @@
     "sha256": "3d72b37db67e75ba5c1f209407e08ce4774ed63d490110174e6674f762774b2e",
     "size": 10667037
    },
-   "anh": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_hero.jpg",
    "kiem": [
@@ -871,7 +871,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/454650/",
    "web": "http://www.dragonballxenoverse2.com/",
-   "nguoi_choi": 586
+   "nguoi_choi": 961
   },
   {
    "id": "dressmaker",
@@ -952,7 +952,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4019220/",
    "web": "https://www.freelives.net",
-   "nguoi_choi": 6933
+   "nguoi_choi": 10262
   },
   {
    "id": "dumpster-gang",
@@ -1018,7 +1018,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2870790/",
    "web": "https://playdumpstergang.com/",
-   "nguoi_choi": 1213
+   "nguoi_choi": 1661
   },
   {
    "id": "dyson-sphere-program",
@@ -1110,7 +1110,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1366540/",
    "web": "",
-   "nguoi_choi": 3826
+   "nguoi_choi": 3318
   },
   {
    "id": "fields-of-mistria",
@@ -1179,7 +1179,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2142790/",
    "web": "https://fieldsofmistria.com",
-   "nguoi_choi": 1802
+   "nguoi_choi": 2839
   },
   {
    "id": "frostpunk",
@@ -1284,7 +1284,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/323190/",
    "web": "http://www.frostpunkgame.com/",
-   "nguoi_choi": 2657
+   "nguoi_choi": 2897
   },
   {
    "id": "guns-of-eschaton",
@@ -1353,7 +1353,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3734220/",
    "web": "https://www.4divinity.com/gunsofeschaton",
-   "nguoi_choi": 235
+   "nguoi_choi": 306
   },
   {
    "id": "han-chen",
@@ -1547,7 +1547,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1030300/",
    "web": "http://hollowknightsilksong.com/",
-   "nguoi_choi": 31388
+   "nguoi_choi": 37621
   },
   {
    "id": "house-of-legacy",
@@ -1623,7 +1623,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2503770/",
    "web": "https://www.thermitegames.com/",
-   "nguoi_choi": 201
+   "nguoi_choi": 176
   },
   {
    "id": "kynseed",
@@ -1689,7 +1689,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/758870/",
    "web": "https://kynseed.com",
-   "nguoi_choi": 85
+   "nguoi_choi": 133
   },
   {
    "id": "lightyear-frontier",
@@ -1769,7 +1769,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1677110/",
    "web": "https://lightyearfrontier.com/",
-   "nguoi_choi": 491
+   "nguoi_choi": 724
   },
   {
    "id": "marvels-midnight-suns",
@@ -1838,7 +1838,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/368260/",
    "web": "https://midnightsuns.2k.com/",
-   "nguoi_choi": 885
+   "nguoi_choi": 1266
   },
   {
    "id": "moon-sweepers",
@@ -1926,7 +1926,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/5335510/",
    "web": "https://www.dragdrop.games/",
-   "nguoi_choi": 15772
+   "nguoi_choi": 20554
   },
   {
    "id": "morbid-metal",
@@ -2009,7 +2009,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1866130/",
    "web": "https://screen-juice.com/",
-   "nguoi_choi": 20
+   "nguoi_choi": 19
   },
   {
    "id": "pukey-goddess-shot-trick",
@@ -2073,7 +2073,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4150720/",
    "web": "",
-   "nguoi_choi": 15468
+   "nguoi_choi": 16417
   },
   {
    "id": "realm-of-ink",
@@ -2159,7 +2159,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2597080/",
    "web": "",
-   "nguoi_choi": 674
+   "nguoi_choi": 519
   },
   {
    "id": "sandcastle",
@@ -2235,7 +2235,91 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3216520/",
    "web": "https://sandcastlegame.com/",
-   "nguoi_choi": 397
+   "nguoi_choi": 471
+  },
+  {
+   "id": "shapez-2",
+   "ten": "Shapez 2",
+   "appid": 2162800,
+   "ban": "1.0",
+   "ngay": "25/12/2026",
+   "the_loai": "Tự động hóa, mô phỏng",
+   "mo_ta": "Việt hóa thuần Việt toàn bộ giao diện, menu, máy móc, nghiên cứu, nhiệm vụ, thành tựu, hướng dẫn và toàn bộ Bách khoa. Đè lên ngôn ngữ English kèm font Noto Sans đồng nhất, giữ nguyên tên thương hiệu và thành tựu văn hóa đại chúng.",
+   "dau_hieu": [
+    "shapez 2_Data",
+    "shapez 2.exe"
+   ],
+   "thu_muc_steam": [
+    "shapez 2",
+    "Shapez 2"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "shapez 2_Data/",
+     "den": "game:shapez 2_Data/"
+    }
+   ],
+   "sau_khi_cai": "Vào game là có tiếng Việt luôn (đè lên ngôn ngữ English; trong Cài đặt → Ngôn ngữ sẽ hiện \"Tiếng Việt (Xóm Trọ Việt Hóa)\").",
+   "phien_ban_game": "1.3.0-rc1",
+   "build_steam": "",
+   "tai": {
+    "file": "Shapez2_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Shapez2_VietHoa.zip",
+    "sha256": "1e8198f3f474a3f20220a0a061a7651eceecccb2433f1af3e90f072a217a1fed",
+    "size": 94891
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/680ac087db67c922e0340548103235a7529ec5df/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/444d1d719a15ecb16f7d255a8257deeafc30de27/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/8edee1b9aba40f488ac17fea76fbbf0f0b403e96/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:shapez 2_Data/RuntimeInitializeOnLoads.json",
+     "sha256": [
+      "77141b2fd4ec697853a1422b4c8157def3fdc395fee4d476cb2b01837b8b9b6f",
+      "fb6ac8a4b45f9d5c4eb77fc13708f2c9cfc7743917a27ece4c39c9d50c4d5c95"
+     ]
+    },
+    {
+     "tep": "game:shapez 2_Data/ScriptingAssemblies.json",
+     "sha256": [
+      "5a9ae5bd67722965a1dff54aeb2a1d0906f73fc3dfb88a5943d08bd32f76e70f",
+      "149b2b0d631178f98555248bd35c3d8186e0ba8060c163231b58183bf133456f"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game xây dựng nhà máy tự động hóa thuần túy, nơi bạn thiết kế dây chuyền cắt, xoay, xếp chồng, tô màu và ghép tinh thể để xử lý các hình dạng ngày càng phức tạp giữa không gian. Bạn có thể thoải mái mở rộng trên nhiều tầng máy, kết nối các nền tảng bằng băng chuyền không gian và tàu hỏa, hoặc dựng cả nhà máy tự động hóa bằng dây tín hiệu và cổng logic theo ý thích.",
+   "nha_phat_trien": "tobspr Games",
+   "nha_phat_hanh": "tobspr Games, Gamirror Games",
+   "ngay_ra_mat": "23/04/2026",
+   "the_loai_steam": "Đơn giản, Indie, Mô phỏng, Chiến thuật",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/59577f5efa6411e1acc46a045d9d0108e95aae06/ss_59577f5efa6411e1acc46a045d9d0108e95aae06.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/0aa87879900b062d7cdda1594d58ecb1cdb4a389/ss_0aa87879900b062d7cdda1594d58ecb1cdb4a389.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/16462abda91738df594156d4b2f0a3869bb03d49/ss_16462abda91738df594156d4b2f0a3869bb03d49.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/ec7e9bd126c7c18cb01226c1ef9d9adaa0e20a9b/ss_ec7e9bd126c7c18cb01226c1ef9d9adaa0e20a9b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/af77852cd55b1f86d66492d9b109c374c0644ea8/ss_af77852cd55b1f86d66492d9b109c374c0644ea8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/a9b59d405541bbe546f03a033c40a08dc95e76c3/ss_a9b59d405541bbe546f03a033c40a08dc95e76c3.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/ad16234f44ef4642ec3540f9222575a742ee3c8b/ss_ad16234f44ef4642ec3540f9222575a742ee3c8b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/5609368cd2855de78db569aaf2ffe26096c976bd/ss_5609368cd2855de78db569aaf2ffe26096c976bd.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/8206b44836a09f1e25a4fec73bb8bd0cb22f81ba/ss_8206b44836a09f1e25a4fec73bb8bd0cb22f81ba.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/c4210793f6920800c3bb44025b0c00f1683aed15/ss_c4210793f6920800c3bb44025b0c00f1683aed15.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/59577f5efa6411e1acc46a045d9d0108e95aae06/ss_59577f5efa6411e1acc46a045d9d0108e95aae06.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/0aa87879900b062d7cdda1594d58ecb1cdb4a389/ss_0aa87879900b062d7cdda1594d58ecb1cdb4a389.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/16462abda91738df594156d4b2f0a3869bb03d49/ss_16462abda91738df594156d4b2f0a3869bb03d49.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/ec7e9bd126c7c18cb01226c1ef9d9adaa0e20a9b/ss_ec7e9bd126c7c18cb01226c1ef9d9adaa0e20a9b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/af77852cd55b1f86d66492d9b109c374c0644ea8/ss_af77852cd55b1f86d66492d9b109c374c0644ea8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/a9b59d405541bbe546f03a033c40a08dc95e76c3/ss_a9b59d405541bbe546f03a033c40a08dc95e76c3.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/ad16234f44ef4642ec3540f9222575a742ee3c8b/ss_ad16234f44ef4642ec3540f9222575a742ee3c8b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/5609368cd2855de78db569aaf2ffe26096c976bd/ss_5609368cd2855de78db569aaf2ffe26096c976bd.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/8206b44836a09f1e25a4fec73bb8bd0cb22f81ba/ss_8206b44836a09f1e25a4fec73bb8bd0cb22f81ba.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/c4210793f6920800c3bb44025b0c00f1683aed15/ss_c4210793f6920800c3bb44025b0c00f1683aed15.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2162800/",
+   "web": "https://shapez2.com/",
+   "nguoi_choi": 0
   },
   {
    "id": "slay-the-spire-2",
@@ -2294,7 +2378,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2868840/",
    "web": "https://megacrit.com",
-   "nguoi_choi": 82122
+   "nguoi_choi": 82254
   },
   {
    "id": "slime-rancher",
@@ -2377,7 +2461,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/433340/",
    "web": "http://slimerancher.com",
-   "nguoi_choi": 5797
+   "nguoi_choi": 6553
   },
   {
    "id": "slime-rancher-2",
@@ -2467,7 +2551,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1657630/",
    "web": "http://slimerancher.com/",
-   "nguoi_choi": 1308
+   "nguoi_choi": 1717
   },
   {
    "id": "spiritfall",
@@ -2535,7 +2619,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1835240/",
    "web": "https://www.gentlegiantgames.com/",
-   "nguoi_choi": 18
+   "nguoi_choi": 22
   },
   {
    "id": "zelda-oot",
@@ -2650,7 +2734,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1062090/",
    "web": "https://mechanistry.com/",
-   "nguoi_choi": 2746
+   "nguoi_choi": 3183
   },
   {
    "id": "transport-fever-3",
@@ -2719,7 +2803,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3493540/",
    "web": "http://www.transportfever3.com/",
-   "nguoi_choi": 4984
+   "nguoi_choi": 4921
   },
   {
    "id": "warriors-orochi-4-ultimate",
@@ -2807,7 +2891,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/831560/",
    "web": "http://www.koeitecmoamerica.com/wo4/",
-   "nguoi_choi": 71
+   "nguoi_choi": 92
   }
  ]
 }
