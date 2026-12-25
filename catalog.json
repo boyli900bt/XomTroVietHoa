@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612260012",
+ "phien_ban_catalog": "202612260013",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -76,7 +76,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3797790/",
    "web": "",
-   "nguoi_choi": 6244
+   "nguoi_choi": 6217
   },
   {
    "id": "alchemy-factory",
@@ -144,7 +144,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3669570/",
    "web": "",
-   "nguoi_choi": 1137
+   "nguoi_choi": 1150
   },
   {
    "id": "all-will-fall",
@@ -511,7 +511,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/949230/",
    "web": "",
-   "nguoi_choi": 10708
+   "nguoi_choi": 10567
   },
   {
    "id": "citystate-metropolis",
@@ -871,7 +871,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/454650/",
    "web": "http://www.dragonballxenoverse2.com/",
-   "nguoi_choi": 1057
+   "nguoi_choi": 1054
   },
   {
    "id": "dressmaker",
@@ -1110,7 +1110,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1366540/",
    "web": "",
-   "nguoi_choi": 3300
+   "nguoi_choi": 3212
   },
   {
    "id": "fields-of-mistria",
@@ -1179,7 +1179,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2142790/",
    "web": "https://fieldsofmistria.com",
-   "nguoi_choi": 3131
+   "nguoi_choi": 3146
   },
   {
    "id": "frostpunk",
@@ -2235,7 +2235,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3216520/",
    "web": "https://sandcastlegame.com/",
-   "nguoi_choi": 474
+   "nguoi_choi": 467
   },
   {
    "id": "shapez-2",
@@ -2319,7 +2319,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2162800/",
    "web": "https://shapez2.com/",
-   "nguoi_choi": 767
+   "nguoi_choi": 756
   },
   {
    "id": "slay-the-spire-2",
@@ -2551,7 +2551,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1657630/",
    "web": "http://slimerancher.com/",
-   "nguoi_choi": 1816
+   "nguoi_choi": 1812
   },
   {
    "id": "spiritfall",
@@ -2809,7 +2809,7 @@
    "id": "valheim",
    "ten": "Valheim",
    "appid": 892970,
-   "ban": "1.1",
+   "ban": "1.0",
    "ngay": "26/12/2026",
    "the_loai": "Sinh tồn, thế giới mở",
    "mo_ta": "Việt hóa đầy đủ giao diện, vật phẩm, công trình, hướng dẫn, thoại, bia đá và phụ đề phim. Thêm như một ngôn ngữ riêng, không đè mất tiếng Anh. Tên quái, boss và vũ khí riêng giữ tiếng Anh.",
@@ -2830,15 +2830,6 @@
    "sau_khi_cai": "Mở game là có tiếng Việt. Nếu chưa thấy, vào Settings, chọn ngôn ngữ \"Tiếng Việt (Xóm Trọ Việt Hóa)\". Nên chọn DirectX 11 nếu game bị văng khi mở bằng Vulkan.",
    "phien_ban_game": "1.0.32",
    "build_steam": "",
-   "thay_doi": [
-    {
-     "ban": "1.1",
-     "ngay": "26/12/2026",
-     "muc": [
-      "Viết lại vài mục cài đặt đồ họa cho dễ hiểu hơn."
-     ]
-    }
-   ],
    "tai": {
     "file": "Valheim_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Valheim_VietHoa.zip",
@@ -2895,7 +2886,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/892970/",
    "web": "http://www.valheim.com",
-   "nguoi_choi": 27033
+   "nguoi_choi": 27154
   },
   {
    "id": "warriors-orochi-4-ultimate",
