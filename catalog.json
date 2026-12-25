@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612251509",
+ "phien_ban_catalog": "202612260003",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -76,7 +76,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3797790/",
    "web": "",
-   "nguoi_choi": 5714
+   "nguoi_choi": 4558
   },
   {
    "id": "alchemy-factory",
@@ -144,7 +144,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3669570/",
    "web": "",
-   "nguoi_choi": 878
+   "nguoi_choi": 620
   },
   {
    "id": "all-will-fall",
@@ -228,7 +228,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2706020/",
    "web": "https://allwillfallgame.com",
-   "nguoi_choi": 180
+   "nguoi_choi": 162
   },
   {
    "id": "blazblue-entropy-effect",
@@ -296,7 +296,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2273430/",
    "web": "",
-   "nguoi_choi": 362
+   "nguoi_choi": 732
   },
   {
    "id": "bloody-spell",
@@ -373,7 +373,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/992300/",
    "web": "https://weibo.com/2042172087/profile",
-   "nguoi_choi": 69
+   "nguoi_choi": 123
   },
   {
    "id": "captain-of-industry",
@@ -449,7 +449,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1594320/",
    "web": "https://www.captain-of-industry.com/",
-   "nguoi_choi": 2226
+   "nguoi_choi": 1689
   },
   {
    "id": "cities-skylines-2",
@@ -511,7 +511,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/949230/",
    "web": "",
-   "nguoi_choi": 8611
+   "nguoi_choi": 7534
   },
   {
    "id": "citystate-metropolis",
@@ -579,7 +579,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2828020/",
    "web": "https://www.citystategame.com",
-   "nguoi_choi": 1442
+   "nguoi_choi": 807
   },
   {
    "id": "crimson-desert",
@@ -686,7 +686,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3321460/",
    "web": "https://crimsondesert.pearlabyss.com",
-   "nguoi_choi": 13248
+   "nguoi_choi": 10941
   },
   {
    "id": "diablo-3",
@@ -797,7 +797,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4542740/",
    "web": "",
-   "nguoi_choi": 26
+   "nguoi_choi": 53
   },
   {
    "id": "dragon-ball-xenoverse-2",
@@ -871,7 +871,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/454650/",
    "web": "http://www.dragonballxenoverse2.com/",
-   "nguoi_choi": 1053
+   "nguoi_choi": 589
   },
   {
    "id": "dressmaker",
@@ -952,7 +952,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4019220/",
    "web": "https://www.freelives.net",
-   "nguoi_choi": 11376
+   "nguoi_choi": 6709
   },
   {
    "id": "dumpster-gang",
@@ -1018,7 +1018,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2870790/",
    "web": "https://playdumpstergang.com/",
-   "nguoi_choi": 1389
+   "nguoi_choi": 1426
   },
   {
    "id": "dyson-sphere-program",
@@ -1110,7 +1110,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1366540/",
    "web": "",
-   "nguoi_choi": 2426
+   "nguoi_choi": 3114
   },
   {
    "id": "fields-of-mistria",
@@ -1179,7 +1179,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2142790/",
    "web": "https://fieldsofmistria.com",
-   "nguoi_choi": 3066
+   "nguoi_choi": 2032
   },
   {
    "id": "frostpunk",
@@ -1284,7 +1284,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/323190/",
    "web": "http://www.frostpunkgame.com/",
-   "nguoi_choi": 2362
+   "nguoi_choi": 2293
   },
   {
    "id": "guns-of-eschaton",
@@ -1353,7 +1353,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3734220/",
    "web": "https://www.4divinity.com/gunsofeschaton",
-   "nguoi_choi": 306
+   "nguoi_choi": 216
   },
   {
    "id": "han-chen",
@@ -1447,7 +1447,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2078910/",
    "web": "",
-   "nguoi_choi": 2
+   "nguoi_choi": 7
   },
   {
    "id": "hollow-knight-silksong",
@@ -1547,7 +1547,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1030300/",
    "web": "http://hollowknightsilksong.com/",
-   "nguoi_choi": 34761
+   "nguoi_choi": 23773
   },
   {
    "id": "house-of-legacy",
@@ -1623,7 +1623,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2503770/",
    "web": "https://www.thermitegames.com/",
-   "nguoi_choi": 127
+   "nguoi_choi": 168
   },
   {
    "id": "kynseed",
@@ -1689,7 +1689,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/758870/",
    "web": "https://kynseed.com",
-   "nguoi_choi": 102
+   "nguoi_choi": 75
   },
   {
    "id": "lightyear-frontier",
@@ -1769,7 +1769,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1677110/",
    "web": "https://lightyearfrontier.com/",
-   "nguoi_choi": 754
+   "nguoi_choi": 396
   },
   {
    "id": "marvels-midnight-suns",
@@ -1838,7 +1838,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/368260/",
    "web": "https://midnightsuns.2k.com/",
-   "nguoi_choi": 1253
+   "nguoi_choi": 903
   },
   {
    "id": "moon-sweepers",
@@ -1926,7 +1926,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/5335510/",
    "web": "https://www.dragdrop.games/",
-   "nguoi_choi": 20905
+   "nguoi_choi": 12394
   },
   {
    "id": "morbid-metal",
@@ -2009,7 +2009,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1866130/",
    "web": "https://screen-juice.com/",
-   "nguoi_choi": 21
+   "nguoi_choi": 16
   },
   {
    "id": "pukey-goddess-shot-trick",
@@ -2073,7 +2073,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4150720/",
    "web": "",
-   "nguoi_choi": 12681
+   "nguoi_choi": 12399
   },
   {
    "id": "realm-of-ink",
@@ -2159,7 +2159,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2597080/",
    "web": "",
-   "nguoi_choi": 221
+   "nguoi_choi": 479
   },
   {
    "id": "sandcastle",
@@ -2235,7 +2235,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3216520/",
    "web": "https://sandcastlegame.com/",
-   "nguoi_choi": 491
+   "nguoi_choi": 304
   },
   {
    "id": "shapez-2",
@@ -2319,7 +2319,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2162800/",
    "web": "https://shapez2.com/",
-   "nguoi_choi": 698
+   "nguoi_choi": 558
   },
   {
    "id": "slay-the-spire-2",
@@ -2378,7 +2378,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2868840/",
    "web": "https://megacrit.com",
-   "nguoi_choi": 57419
+   "nguoi_choi": 71858
   },
   {
    "id": "slime-rancher",
@@ -2461,7 +2461,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/433340/",
    "web": "http://slimerancher.com",
-   "nguoi_choi": 6054
+   "nguoi_choi": 4842
   },
   {
    "id": "slime-rancher-2",
@@ -2551,7 +2551,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1657630/",
    "web": "http://slimerancher.com/",
-   "nguoi_choi": 1736
+   "nguoi_choi": 1129
   },
   {
    "id": "spiritfall",
@@ -2619,7 +2619,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1835240/",
    "web": "https://www.gentlegiantgames.com/",
-   "nguoi_choi": 25
+   "nguoi_choi": 18
   },
   {
    "id": "zelda-oot",
@@ -2734,7 +2734,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1062090/",
    "web": "https://mechanistry.com/",
-   "nguoi_choi": 3048
+   "nguoi_choi": 2140
   },
   {
    "id": "transport-fever-3",
@@ -2803,7 +2803,90 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3493540/",
    "web": "http://www.transportfever3.com/",
-   "nguoi_choi": 4116
+   "nguoi_choi": 3022
+  },
+  {
+   "id": "valheim",
+   "ten": "Valheim",
+   "appid": 892970,
+   "ban": "1.0",
+   "ngay": "26/12/2026",
+   "the_loai": "Sinh tồn, thế giới mở",
+   "mo_ta": "Việt hóa đầy đủ giao diện, vật phẩm, công trình, hướng dẫn, thoại, bia đá và phụ đề phim. Thêm như một ngôn ngữ riêng, không đè mất tiếng Anh. Tên quái, boss và vũ khí riêng giữ tiếng Anh.",
+   "dau_hieu": [
+    "valheim_Data/Managed",
+    "valheim.exe"
+   ],
+   "thu_muc_steam": [
+    "Valheim"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "valheim_Data/",
+     "den": "game:valheim_Data/"
+    }
+   ],
+   "sau_khi_cai": "Mở game là có tiếng Việt. Nếu chưa thấy, vào Settings, chọn ngôn ngữ \"Tiếng Việt (Xóm Trọ Việt Hóa)\". Nên chọn DirectX 11 nếu game bị văng khi mở bằng Vulkan.",
+   "phien_ban_game": "1.0.32",
+   "build_steam": "",
+   "tai": {
+    "file": "Valheim_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Valheim_VietHoa.zip",
+    "sha256": "71a2b28315b8a6c4c491daa106053b7da64bf027edc84a229777064ebcfe7c01",
+    "size": 497482
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/df65cafab20dae97a243c7cc988e8bf959e4b906/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/3dee2eb67bca0660c5ca3c9e1cfbdfc1063333ba/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/54c41f4233adb74762d722e5b34cfb014402b55e/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:valheim_Data/RuntimeInitializeOnLoads.json",
+     "sha256": [
+      "9373bc804ea0e4864cddf57b55904ca5284841e080c7fd1c76204df67dcff894",
+      "65d34214ae0665734eb6c30cb4dd2ddcf1fc910e65feb7d98ef0d8c41f9c35e0"
+     ]
+    },
+    {
+     "tep": "game:valheim_Data/ScriptingAssemblies.json",
+     "sha256": [
+      "3ea9314ed69d79d38b6d64871c5e61c9e3bf91ea02b798391d83b195485e2533",
+      "6b6a05e85f28e4a46c8d2a73c7a000e380bd8e0cb2c0b34abe2e2a0b69808a16"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game sinh tồn thế giới mở lấy cảm hứng từ thần thoại Bắc Âu, chơi một mình hoặc cùng bạn bè. Bạn là chiến binh Viking tử trận, được Valkyrie đưa tới Valheim, thế giới thứ mười, để hạ những kẻ thù xưa của Odin. Chặt gỗ, rèn vũ khí, dựng nhà và đóng thuyền vượt biển, rồi đi từ đồng cỏ yên bình tới đầm lầy, núi tuyết và Cực Bắc lạnh giá để đối đầu các boss khổng lồ.",
+   "nha_phat_trien": "Iron Gate AB",
+   "nha_phat_hanh": "Coffee Stain Publishing",
+   "ngay_ra_mat": "09/09/2026",
+   "the_loai_steam": "Hành động, Phiêu lưu, Indie, Nhập vai (RPG)",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/5a31353178f635b67f0c8720ebb8a1a95b637276/ss_5a31353178f635b67f0c8720ebb8a1a95b637276.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/bc7c361dab1780543a3ceca50c8fba831e5bc8db/ss_bc7c361dab1780543a3ceca50c8fba831e5bc8db.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_a600a7d4ca954543e22f571a9629521a13f82143.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/f7a47b4bd150ce1a2c6ec88f7d79fd57e7c538c8/ss_f7a47b4bd150ce1a2c6ec88f7d79fd57e7c538c8.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_cd0262c5abf8a90ee5e1059acafc5a92b6be0e73.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_3db385fc1223914dadb199ac8682683a8c59454e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/f84c97e07548b1c2a0c38944d80c6967c0928625/ss_f84c97e07548b1c2a0c38944d80c6967c0928625.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_f6cbfeea728d557fa9f483685fea3205f08f5d9e.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_551f06a43b72609d7ca3cd63e93c58e949d58384.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_6032c9336c6cf9c1ebc914cedf022b38e97fd271.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/5a31353178f635b67f0c8720ebb8a1a95b637276/ss_5a31353178f635b67f0c8720ebb8a1a95b637276.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/bc7c361dab1780543a3ceca50c8fba831e5bc8db/ss_bc7c361dab1780543a3ceca50c8fba831e5bc8db.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_a600a7d4ca954543e22f571a9629521a13f82143.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/f7a47b4bd150ce1a2c6ec88f7d79fd57e7c538c8/ss_f7a47b4bd150ce1a2c6ec88f7d79fd57e7c538c8.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_cd0262c5abf8a90ee5e1059acafc5a92b6be0e73.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_3db385fc1223914dadb199ac8682683a8c59454e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/f84c97e07548b1c2a0c38944d80c6967c0928625/ss_f84c97e07548b1c2a0c38944d80c6967c0928625.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_f6cbfeea728d557fa9f483685fea3205f08f5d9e.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_551f06a43b72609d7ca3cd63e93c58e949d58384.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_6032c9336c6cf9c1ebc914cedf022b38e97fd271.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/892970/",
+   "web": "http://www.valheim.com",
+   "nguoi_choi": 0
   },
   {
    "id": "warriors-orochi-4-ultimate",
@@ -2891,7 +2974,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/831560/",
    "web": "http://www.koeitecmoamerica.com/wo4/",
-   "nguoi_choi": 62
+   "nguoi_choi": 92
   }
  ]
 }
