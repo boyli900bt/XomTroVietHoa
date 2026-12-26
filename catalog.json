@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612261656",
+ "phien_ban_catalog": "202612261726",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -76,7 +76,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3797790/",
    "web": "",
-   "nguoi_choi": 6244
+   "nguoi_choi": 5454
   },
   {
    "id": "alchemy-factory",
@@ -144,7 +144,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3669570/",
    "web": "",
-   "nguoi_choi": 1126
+   "nguoi_choi": 970
   },
   {
    "id": "all-will-fall",
@@ -239,7 +239,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2706020/",
    "web": "https://allwillfallgame.com",
-   "nguoi_choi": 221
+   "nguoi_choi": 189
   },
   {
    "id": "blazblue-entropy-effect",
@@ -307,7 +307,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2273430/",
    "web": "",
-   "nguoi_choi": 743
+   "nguoi_choi": 1132
   },
   {
    "id": "bloody-spell",
@@ -384,7 +384,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/992300/",
    "web": "https://weibo.com/2042172087/profile",
-   "nguoi_choi": 123
+   "nguoi_choi": 165
   },
   {
    "id": "captain-of-industry",
@@ -460,7 +460,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1594320/",
    "web": "https://www.captain-of-industry.com/",
-   "nguoi_choi": 2642
+   "nguoi_choi": 2455
   },
   {
    "id": "cities-skylines-2",
@@ -522,7 +522,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/949230/",
    "web": "",
-   "nguoi_choi": 10630
+   "nguoi_choi": 10607
   },
   {
    "id": "citystate-metropolis",
@@ -590,7 +590,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2828020/",
    "web": "https://www.citystategame.com",
-   "nguoi_choi": 1565
+   "nguoi_choi": 1175
   },
   {
    "id": "crimson-desert",
@@ -697,7 +697,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3321460/",
    "web": "https://crimsondesert.pearlabyss.com",
-   "nguoi_choi": 15974
+   "nguoi_choi": 14729
   },
   {
    "id": "diablo-3",
@@ -808,7 +808,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4542740/",
    "web": "",
-   "nguoi_choi": 51
+   "nguoi_choi": 67
   },
   {
    "id": "dragon-ball-xenoverse-2",
@@ -847,7 +847,7 @@
     "sha256": "3d72b37db67e75ba5c1f209407e08ce4774ed63d490110174e6674f762774b2e",
     "size": 10667037
    },
-   "anh": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_600x900.jpg",
    "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/454650/library_hero.jpg",
    "kiem": [
@@ -882,7 +882,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/454650/",
    "web": "http://www.dragonballxenoverse2.com/",
-   "nguoi_choi": 1054
+   "nguoi_choi": 546
   },
   {
    "id": "dressmaker",
@@ -963,7 +963,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4019220/",
    "web": "https://www.freelives.net",
-   "nguoi_choi": 11904
+   "nguoi_choi": 7659
   },
   {
    "id": "dumpster-gang",
@@ -1029,7 +1029,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2870790/",
    "web": "https://playdumpstergang.com/",
-   "nguoi_choi": 2197
+   "nguoi_choi": 1521
   },
   {
    "id": "dyson-sphere-program",
@@ -1121,7 +1121,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1366540/",
    "web": "",
-   "nguoi_choi": 3286
+   "nguoi_choi": 4363
   },
   {
    "id": "fields-of-mistria",
@@ -1190,7 +1190,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2142790/",
    "web": "https://fieldsofmistria.com",
-   "nguoi_choi": 3137
+   "nguoi_choi": 2243
   },
   {
    "id": "frostpunk",
@@ -1295,7 +1295,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/323190/",
    "web": "http://www.frostpunkgame.com/",
-   "nguoi_choi": 3098
+   "nguoi_choi": 3115
   },
   {
    "id": "guns-of-eschaton",
@@ -1364,7 +1364,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3734220/",
    "web": "https://www.4divinity.com/gunsofeschaton",
-   "nguoi_choi": 395
+   "nguoi_choi": 299
   },
   {
    "id": "han-chen",
@@ -1458,7 +1458,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2078910/",
    "web": "",
-   "nguoi_choi": 1
+   "nguoi_choi": 9
   },
   {
    "id": "hollow-knight-silksong",
@@ -1558,7 +1558,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1030300/",
    "web": "http://hollowknightsilksong.com/",
-   "nguoi_choi": 36837
+   "nguoi_choi": 30683
   },
   {
    "id": "house-of-legacy",
@@ -1634,7 +1634,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2503770/",
    "web": "https://www.thermitegames.com/",
-   "nguoi_choi": 187
+   "nguoi_choi": 235
   },
   {
    "id": "kynseed",
@@ -1700,7 +1700,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/758870/",
    "web": "https://kynseed.com",
-   "nguoi_choi": 131
+   "nguoi_choi": 105
   },
   {
    "id": "lightyear-frontier",
@@ -1780,7 +1780,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1677110/",
    "web": "https://lightyearfrontier.com/",
-   "nguoi_choi": 845
+   "nguoi_choi": 618
   },
   {
    "id": "marvels-midnight-suns",
@@ -1849,7 +1849,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/368260/",
    "web": "https://midnightsuns.2k.com/",
-   "nguoi_choi": 1287
+   "nguoi_choi": 1098
   },
   {
    "id": "moon-sweepers",
@@ -1937,7 +1937,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/5335510/",
    "web": "https://www.dragdrop.games/",
-   "nguoi_choi": 21355
+   "nguoi_choi": 14873
   },
   {
    "id": "morbid-metal",
@@ -2020,7 +2020,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1866130/",
    "web": "https://screen-juice.com/",
-   "nguoi_choi": 20
+   "nguoi_choi": 29
   },
   {
    "id": "pukey-goddess-shot-trick",
@@ -2084,7 +2084,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4150720/",
    "web": "",
-   "nguoi_choi": 17759
+   "nguoi_choi": 17165
   },
   {
    "id": "realm-of-ink",
@@ -2170,7 +2170,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2597080/",
    "web": "",
-   "nguoi_choi": 506
+   "nguoi_choi": 729
   },
   {
    "id": "sandcastle",
@@ -2246,7 +2246,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3216520/",
    "web": "https://sandcastlegame.com/",
-   "nguoi_choi": 483
+   "nguoi_choi": 390
   },
   {
    "id": "shapez-2",
@@ -2330,7 +2330,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2162800/",
    "web": "https://shapez2.com/",
-   "nguoi_choi": 756
+   "nguoi_choi": 742
   },
   {
    "id": "slay-the-spire-2",
@@ -2389,7 +2389,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2868840/",
    "web": "https://megacrit.com",
-   "nguoi_choi": 82566
+   "nguoi_choi": 83964
   },
   {
    "id": "slime-rancher",
@@ -2472,7 +2472,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/433340/",
    "web": "http://slimerancher.com",
-   "nguoi_choi": 7026
+   "nguoi_choi": 6470
   },
   {
    "id": "slime-rancher-2",
@@ -2562,7 +2562,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1657630/",
    "web": "http://slimerancher.com/",
-   "nguoi_choi": 1816
+   "nguoi_choi": 1479
   },
   {
    "id": "spiritfall",
@@ -2683,8 +2683,8 @@
    "id": "timberborn",
    "ten": "Timberborn",
    "appid": 1062090,
-   "ban": "1.1.2.4",
-   "ngay": "",
+   "ban": "1.2",
+   "ngay": "26/12/2026",
    "the_loai": "Xây thành phố",
    "mo_ta": "Mod thêm ngôn ngữ Tiếng Việt, không sửa file game.",
    "dau_hieu": [
@@ -2702,13 +2702,25 @@
     }
    ],
    "sau_khi_cai": "Lúc khởi động bật mod \"Viet hoa (Tieng Viet)\", rồi vào Settings > Language chọn Tiếng Việt.",
-   "phien_ban_game": "1.1.2.4",
-   "build_steam": "",
+   "phien_ban_game": "1.1.2.9",
+   "build_steam": "27054605",
+   "thay_doi": [
+    {
+     "ban": "1.2",
+     "ngay": "26/12/2026",
+     "muc": [
+      "Theo kịp bản game 1.1.2.9.",
+      "Rà lại toàn bộ bản dịch, sửa nhiều chỗ dịch sai.",
+      "Viết lại hướng dẫn và các câu đùa cho dễ hiểu, tự nhiên hơn.",
+      "Thống nhất tên công trình giữa nút xây và phần hướng dẫn."
+     ]
+    }
+   ],
    "tai": {
     "file": "Timberborn_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Timberborn_VietHoa.zip",
-    "sha256": "0aa25eacb8a0e94fcd0d0046ffaa3c4e60904ce4fdaa03f820a6df59c7372831",
-    "size": 49256
+    "sha256": "1bb98a6dbfb9664e8e2cbcf9aff8f15ac7a94c71f4861355dce51e31136efd65",
+    "size": 47950
    },
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/eeb2babf15cbf4ebc175316a5d3e42a060f3d97c/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/e1e203d598f5a7d5fb77c9d3994e7d6cd5998d00/library_capsule.jpg",
@@ -2745,7 +2757,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1062090/",
    "web": "https://mechanistry.com/",
-   "nguoi_choi": 3331
+   "nguoi_choi": 2896
   },
   {
    "id": "transport-fever-3",
@@ -2814,7 +2826,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3493540/",
    "web": "http://www.transportfever3.com/",
-   "nguoi_choi": 5626
+   "nguoi_choi": 5104
   },
   {
    "id": "valheim",
@@ -2897,7 +2909,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/892970/",
    "web": "http://www.valheim.com",
-   "nguoi_choi": 27154
+   "nguoi_choi": 16886
   },
   {
    "id": "warriors-orochi-4-ultimate",
@@ -2985,7 +2997,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/831560/",
    "web": "http://www.koeitecmoamerica.com/wo4/",
-   "nguoi_choi": 74
+   "nguoi_choi": 96
   }
  ]
 }
