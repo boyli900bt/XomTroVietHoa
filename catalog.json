@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612270102",
+ "phien_ban_catalog": "202612270202",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -76,7 +76,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3797790/",
    "web": "",
-   "nguoi_choi": 6889
+   "nguoi_choi": 6571
   },
   {
    "id": "alchemy-factory",
@@ -144,7 +144,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3669570/",
    "web": "",
-   "nguoi_choi": 1389
+   "nguoi_choi": 1402
   },
   {
    "id": "all-will-fall",
@@ -247,7 +247,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2706020/",
    "web": "https://allwillfallgame.com",
-   "nguoi_choi": 272
+   "nguoi_choi": 252
   },
   {
    "id": "blazblue-entropy-effect",
@@ -315,7 +315,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2273430/",
    "web": "",
-   "nguoi_choi": 938
+   "nguoi_choi": 577
   },
   {
    "id": "bloody-spell",
@@ -392,7 +392,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/992300/",
    "web": "https://weibo.com/2042172087/profile",
-   "nguoi_choi": 140
+   "nguoi_choi": 113
   },
   {
    "id": "captain-of-industry",
@@ -468,7 +468,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1594320/",
    "web": "https://www.captain-of-industry.com/",
-   "nguoi_choi": 3127
+   "nguoi_choi": 3096
   },
   {
    "id": "cities-skylines-2",
@@ -541,7 +541,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/949230/",
    "web": "",
-   "nguoi_choi": 12518
+   "nguoi_choi": 11316
   },
   {
    "id": "citystate-metropolis",
@@ -609,7 +609,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2828020/",
    "web": "https://www.citystategame.com",
-   "nguoi_choi": 1740
+   "nguoi_choi": 1771
   },
   {
    "id": "crimson-desert",
@@ -672,7 +672,6 @@
     {
      "tep": "game:0012/0.pamt",
      "sha256": [
-      "e7b88322f16e5cacebbfc2b937f1f8b9e0f09f55e9a0009dfbca91d60fff18a9",
       "f840600a6915b62bb25a93c0afa9a455695a91212bd253904f214db7d59d5a9d",
       "2c719ac95c723435681c0e3f460cf34715b329786039b275bcf201a4f58a1f56"
      ]
@@ -716,7 +715,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3321460/",
    "web": "https://crimsondesert.pearlabyss.com",
-   "nguoi_choi": 19101
+   "nguoi_choi": 18020
   },
   {
    "id": "diablo-3",
@@ -827,7 +826,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4542740/",
    "web": "",
-   "nguoi_choi": 48
+   "nguoi_choi": 37
   },
   {
    "id": "dragon-ball-xenoverse-2",
@@ -901,7 +900,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/454650/",
    "web": "http://www.dragonballxenoverse2.com/",
-   "nguoi_choi": 1070
+   "nguoi_choi": 1156
   },
   {
    "id": "dressmaker",
@@ -994,7 +993,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4019220/",
    "web": "https://www.freelives.net",
-   "nguoi_choi": 13755
+   "nguoi_choi": 15034
   },
   {
    "id": "dumpster-gang",
@@ -1060,7 +1059,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2870790/",
    "web": "https://playdumpstergang.com/",
-   "nguoi_choi": 2713
+   "nguoi_choi": 2502
   },
   {
    "id": "dyson-sphere-program",
@@ -1152,7 +1151,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1366540/",
    "web": "",
-   "nguoi_choi": 3973
+   "nguoi_choi": 3176
   },
   {
    "id": "fields-of-mistria",
@@ -1221,7 +1220,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2142790/",
    "web": "https://fieldsofmistria.com",
-   "nguoi_choi": 3833
+   "nguoi_choi": 4170
   },
   {
    "id": "frostpunk",
@@ -1326,7 +1325,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/323190/",
    "web": "http://www.frostpunkgame.com/",
-   "nguoi_choi": 3640
+   "nguoi_choi": 3266
   },
   {
    "id": "guns-of-eschaton",
@@ -1395,7 +1394,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3734220/",
    "web": "https://www.4divinity.com/gunsofeschaton",
-   "nguoi_choi": 408
+   "nguoi_choi": 411
   },
   {
    "id": "han-chen",
@@ -1589,7 +1588,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1030300/",
    "web": "http://hollowknightsilksong.com/",
-   "nguoi_choi": 39043
+   "nguoi_choi": 36333
   },
   {
    "id": "house-of-legacy",
@@ -1665,7 +1664,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2503770/",
    "web": "https://www.thermitegames.com/",
-   "nguoi_choi": 243
+   "nguoi_choi": 160
   },
   {
    "id": "kynseed",
@@ -1731,7 +1730,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/758870/",
    "web": "https://kynseed.com",
-   "nguoi_choi": 148
+   "nguoi_choi": 176
   },
   {
    "id": "lightyear-frontier",
@@ -1811,7 +1810,98 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1677110/",
    "web": "https://lightyearfrontier.com/",
-   "nguoi_choi": 1063
+   "nguoi_choi": 1131
+  },
+  {
+   "id": "marvel-cosmic-invasion",
+   "ten": "MARVEL Cosmic Invasion",
+   "appid": 2753970,
+   "ban": "1.0",
+   "ngay": "27/12/2026",
+   "the_loai": "Hành động, hợp tác",
+   "mo_ta": "Hỗ trợ game gốc và 2 DLC (Cyclops & The Thing, The Siege of Castle Doom). Việt hóa đầy đủ giao diện, menu, danh sách chiêu, kỹ năng nội tại, trang bị, hồ sơ nhân vật, thành tựu và toàn bộ lời thoại. Đã vá đủ dấu tiếng Việt cho 7 font pixel gốc. Tên nhân vật, địa danh, phe phái và vũ khí riêng giữ tiếng Anh.",
+   "dau_hieu": [
+    "Content/Global/Loc/English.zpbn",
+    "ParisEngine.dll",
+    "Game.exe"
+   ],
+   "thu_muc_steam": [
+    "MARVEL Cosmic Invasion"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "Content/",
+     "den": "game:Content/"
+    }
+   ],
+   "sau_khi_cai": "Vào game, để ngôn ngữ English là có tiếng Việt đầy đủ dấu.",
+   "phien_ban_game": "1.0.0.14793",
+   "build_steam": "",
+   "tai": {
+    "file": "MARVELCosmicInvasion_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/MARVELCosmicInvasion_VietHoa.zip",
+    "sha256": "09bc910dea684080216dde1015d982f286a59b5854b4688c1e9f78178de0e390",
+    "size": 11579770
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/84079d361d6ca4d1298066a5f5d2355de4be5d68/header_alt_assets_2.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/4fd0a29f987b2827866ef8a03f5ca8ed4f23b8ce/library_capsule.jpg",
+   "anh_nen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/4886d50cbd71fac8fd1f270f3f0c66fe51d218a8/library_hero.jpg",
+   "kiem": [
+    {
+     "tep": "game:Content/Global/Loc/English.zpbn",
+     "sha256": [
+      "ee3facfdea9c9aed0815914cd7863d81baccf5f1ba91c6cfca0b3a5bf4b841e9",
+      "f13ffa4a2f90793d34ca5908627d15efcd1382146ce2a08bdd6896f932a49a10"
+     ]
+    },
+    {
+     "tep": "game:Content/Fonts/GroundhogTexture1.zxnb",
+     "sha256": [
+      "609a19325476c69294268942727fa3dd365d48d4a33d563a69f886a3b9d136ff",
+      "bc7f642bf5179e89c96c1b5559c10e221c5f4d9d34c58ca97978263fac7f1080"
+     ]
+    },
+    {
+     "tep": "game:Content/Fonts/NutshellNewsTexture1.zxnb",
+     "sha256": [
+      "9ceca1427471aaec49eef3baf13841699a58343fd451858e8f586ca945b39503",
+      "3588a71e4faf8f19c1fe8d29c130ac559f9c920514a83ed47b7583a1041a2f90"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game hành động đi cảnh đấm đá phong cách arcade cổ điển do Tribute Games phát triển và Dotemu phát hành, lấy cảm hứng từ sự kiện truyện tranh Marvel Annihilation. Khi chúa tể Annihilus tung đội quân côn trùng Annihilation Wave xâm lược thiên hà từ Negative Zone, dàn anh hùng Trái Đất và vũ trụ phải hợp sức ngăn chặn từ New York tới tận Asgard, Wakanda và sào huyệt địch. Chọn cặp hai nhân vật với hệ thống Cosmic Swap đổi người linh hoạt, chơi một mình hoặc hợp tác cùng bạn bè qua 19 anh hùng (gồm cả DLC) như Spider-Man, Wolverine, Captain America, Iron Man, Venom, Silver Surfer, Cyclops, The Thing, Invisible Woman và Doctor Doom.",
+   "nha_phat_trien": "Tribute Games Inc.",
+   "nha_phat_hanh": "Dotemu, Gamirror Games",
+   "ngay_ra_mat": "01/12/2025",
+   "the_loai_steam": "Hành động, Phiêu lưu, Đơn giản, Indie",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/687bc6f6ee19ec5407642a87e27fe3c734070187/ss_687bc6f6ee19ec5407642a87e27fe3c734070187.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/01a98aa8d4e92653b94149a683b5020f51de357f/ss_01a98aa8d4e92653b94149a683b5020f51de357f.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/5d079c80e780754047575f59c34ed24582339a09/ss_5d079c80e780754047575f59c34ed24582339a09.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/101adcccc019d0411c54e3a0c41e8c06ae35252d/ss_101adcccc019d0411c54e3a0c41e8c06ae35252d.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/d3f58ecdf0edc6026dcd9f0bd6eb5bae2ba28de5/ss_d3f58ecdf0edc6026dcd9f0bd6eb5bae2ba28de5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/7912cc9d76284db3922f2ccef913b2fab33596af/ss_7912cc9d76284db3922f2ccef913b2fab33596af.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/f61e79047ef643cd3f3d53f2b67026417c8cc830/ss_f61e79047ef643cd3f3d53f2b67026417c8cc830.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/175ff768d8f5804368deb4a5f12a28db2a9dec3a/ss_175ff768d8f5804368deb4a5f12a28db2a9dec3a.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/74c152c91457620ed37f13dec384a61ad8d735c5/ss_74c152c91457620ed37f13dec384a61ad8d735c5.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/61ed761d68dd6cdafa7bb4974b31d6ba5a83e8e2/ss_61ed761d68dd6cdafa7bb4974b31d6ba5a83e8e2.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/687bc6f6ee19ec5407642a87e27fe3c734070187/ss_687bc6f6ee19ec5407642a87e27fe3c734070187.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/01a98aa8d4e92653b94149a683b5020f51de357f/ss_01a98aa8d4e92653b94149a683b5020f51de357f.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/5d079c80e780754047575f59c34ed24582339a09/ss_5d079c80e780754047575f59c34ed24582339a09.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/101adcccc019d0411c54e3a0c41e8c06ae35252d/ss_101adcccc019d0411c54e3a0c41e8c06ae35252d.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/d3f58ecdf0edc6026dcd9f0bd6eb5bae2ba28de5/ss_d3f58ecdf0edc6026dcd9f0bd6eb5bae2ba28de5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/7912cc9d76284db3922f2ccef913b2fab33596af/ss_7912cc9d76284db3922f2ccef913b2fab33596af.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/f61e79047ef643cd3f3d53f2b67026417c8cc830/ss_f61e79047ef643cd3f3d53f2b67026417c8cc830.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/175ff768d8f5804368deb4a5f12a28db2a9dec3a/ss_175ff768d8f5804368deb4a5f12a28db2a9dec3a.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/74c152c91457620ed37f13dec384a61ad8d735c5/ss_74c152c91457620ed37f13dec384a61ad8d735c5.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/61ed761d68dd6cdafa7bb4974b31d6ba5a83e8e2/ss_61ed761d68dd6cdafa7bb4974b31d6ba5a83e8e2.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/2753970/",
+   "web": "https://marvelcosmicinvasiongame.com/",
+   "nguoi_choi": 0
   },
   {
    "id": "marvels-midnight-suns",
@@ -1880,7 +1970,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/368260/",
    "web": "https://midnightsuns.2k.com/",
-   "nguoi_choi": 1568
+   "nguoi_choi": 1648
   },
   {
    "id": "moon-sweepers",
@@ -1968,7 +2058,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/5335510/",
    "web": "https://www.dragdrop.games/",
-   "nguoi_choi": 24429
+   "nguoi_choi": 26131
   },
   {
    "id": "morbid-metal",
@@ -2051,7 +2141,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1866130/",
    "web": "https://screen-juice.com/",
-   "nguoi_choi": 27
+   "nguoi_choi": 35
   },
   {
    "id": "pukey-goddess-shot-trick",
@@ -2115,7 +2205,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4150720/",
    "web": "",
-   "nguoi_choi": 18815
+   "nguoi_choi": 15534
   },
   {
    "id": "realm-of-ink",
@@ -2201,7 +2291,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2597080/",
    "web": "",
-   "nguoi_choi": 626
+   "nguoi_choi": 384
   },
   {
    "id": "sandcastle",
@@ -2277,7 +2367,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3216520/",
    "web": "https://sandcastlegame.com/",
-   "nguoi_choi": 470
+   "nguoi_choi": 478
   },
   {
    "id": "shapez-2",
@@ -2361,7 +2451,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2162800/",
    "web": "https://shapez2.com/",
-   "nguoi_choi": 915
+   "nguoi_choi": 859
   },
   {
    "id": "slay-the-spire-2",
@@ -2420,7 +2510,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2868840/",
    "web": "https://megacrit.com",
-   "nguoi_choi": 95349
+   "nguoi_choi": 73481
   },
   {
    "id": "slime-rancher",
@@ -2503,7 +2593,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/433340/",
    "web": "http://slimerancher.com",
-   "nguoi_choi": 7736
+   "nguoi_choi": 7363
   },
   {
    "id": "slime-rancher-2",
@@ -2593,7 +2683,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1657630/",
    "web": "http://slimerancher.com/",
-   "nguoi_choi": 2219
+   "nguoi_choi": 2313
   },
   {
    "id": "spiritfall",
@@ -2661,7 +2751,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1835240/",
    "web": "https://www.gentlegiantgames.com/",
-   "nguoi_choi": 26
+   "nguoi_choi": 39
   },
   {
    "id": "zelda-oot",
@@ -2788,7 +2878,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1062090/",
    "web": "https://mechanistry.com/",
-   "nguoi_choi": 4086
+   "nguoi_choi": 4150
   },
   {
    "id": "transport-fever-3",
@@ -2857,7 +2947,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3493540/",
    "web": "http://www.transportfever3.com/",
-   "nguoi_choi": 6625
+   "nguoi_choi": 6391
   },
   {
    "id": "valheim",
@@ -2940,7 +3030,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/892970/",
    "web": "http://www.valheim.com",
-   "nguoi_choi": 32965
+   "nguoi_choi": 34895
   },
   {
    "id": "warriors-orochi-4-ultimate",
@@ -3028,7 +3118,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/831560/",
    "web": "http://www.koeitecmoamerica.com/wo4/",
-   "nguoi_choi": 99
+   "nguoi_choi": 80
   }
  ]
 }
