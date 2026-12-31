@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202612302239",
+ "phien_ban_catalog": "202612311340",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -76,7 +76,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3797790/",
    "web": "",
-   "nguoi_choi": 5495
+   "nguoi_choi": 5594
   },
   {
    "id": "alchemy-factory",
@@ -155,7 +155,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3669570/",
    "web": "",
-   "nguoi_choi": 1405
+   "nguoi_choi": 1429
   },
   {
    "id": "all-will-fall",
@@ -267,7 +267,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2706020/",
    "web": "https://allwillfallgame.com",
-   "nguoi_choi": 261
+   "nguoi_choi": 254
   },
   {
    "id": "blazblue-entropy-effect",
@@ -335,7 +335,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2273430/",
    "web": "",
-   "nguoi_choi": 539
+   "nguoi_choi": 1128
   },
   {
    "id": "bloody-spell",
@@ -412,7 +412,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/992300/",
    "web": "https://weibo.com/2042172087/profile",
-   "nguoi_choi": 75
+   "nguoi_choi": 125
   },
   {
    "id": "captain-of-industry",
@@ -499,7 +499,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1594320/",
    "web": "https://www.captain-of-industry.com/",
-   "nguoi_choi": 3005
+   "nguoi_choi": 3082
   },
   {
    "id": "cities-skylines-2",
@@ -572,7 +572,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/949230/",
    "web": "",
-   "nguoi_choi": 10612
+   "nguoi_choi": 12057
   },
   {
    "id": "citystate-metropolis",
@@ -640,7 +640,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2828020/",
    "web": "https://www.citystategame.com",
-   "nguoi_choi": 1438
+   "nguoi_choi": 1475
   },
   {
    "id": "crimson-desert",
@@ -746,7 +746,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3321460/",
    "web": "https://crimsondesert.pearlabyss.com",
-   "nguoi_choi": 15622
+   "nguoi_choi": 16761
   },
   {
    "id": "diablo-3",
@@ -857,7 +857,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4542740/",
    "web": "",
-   "nguoi_choi": 22
+   "nguoi_choi": 42
   },
   {
    "id": "dragon-ball-xenoverse-2",
@@ -931,7 +931,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/454650/",
    "web": "http://www.dragonballxenoverse2.com/",
-   "nguoi_choi": 1025
+   "nguoi_choi": 915
   },
   {
    "id": "dressmaker",
@@ -1024,7 +1024,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4019220/",
    "web": "https://www.freelives.net",
-   "nguoi_choi": 13473
+   "nguoi_choi": 11050
   },
   {
    "id": "dumpster-gang",
@@ -1090,7 +1090,88 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2870790/",
    "web": "https://playdumpstergang.com/",
-   "nguoi_choi": 1616
+   "nguoi_choi": 1983
+  },
+  {
+   "id": "dynasty-warriors-7",
+   "ten": "Dynasty Warriors 7: Xtreme Legends Definitive Edition",
+   "appid": 968790,
+   "ban": "1.0",
+   "ngay": "31/12/2026",
+   "the_loai": "Hành động, chặt chém",
+   "mo_ta": "Việt hóa toàn bộ cốt truyện, hội thoại, bách khoa, màn chơi (gồm cả DLC), vũ khí, kỹ năng, menu và các bảng ảnh giao diện từ nguyên tác tiếng Nhật. Tên nhân vật và địa danh Tam Quốc dùng chuẩn Hán Việt, câu chữ thuần Việt tự nhiên, kèm font tiếng Việt đầy đủ dấu (nạp qua dinput8.dll, giữ nguyên SM6EN.exe gốc).",
+   "dau_hieu": [
+    "SM6EN.exe",
+    "LINKDATA_ENG.BIN",
+    "LINKDATA_ENG.IDX"
+   ],
+   "thu_muc_steam": [
+    "Dynasty Warriors 7 DX",
+    "DYNASTY WARRIORS 7 Xtreme Legends Definitive Edition",
+    "Dynasty Warriors 7"
+   ],
+   "cai": [
+    {
+     "kieu": "chep",
+     "tu": "LINKDATA_ENG.BIN",
+     "den": "game:LINKDATA_ENG.BIN"
+    },
+    {
+     "kieu": "chep",
+     "tu": "LINKDATA_ENG.IDX",
+     "den": "game:LINKDATA_ENG.IDX"
+    },
+    {
+     "kieu": "chep",
+     "tu": "dinput8.dll",
+     "den": "game:dinput8.dll"
+    }
+   ],
+   "sau_khi_cai": "Mở game bình thường (bản Việt hóa gắn trên bản tiếng Anh SM6EN.exe, hiển thị sẵn tiếng Việt đầy đủ dấu). Nên chọn lồng tiếng Nhật để hợp văn phong nguyên tác.",
+   "phien_ban_game": "",
+   "build_steam": "3345452",
+   "tai": {
+    "file": "DynastyWarriors7_VietHoa.zip",
+    "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/DynastyWarriors7_VietHoa.zip",
+    "sha256": "72fd2658fac0c28baa78f041c4f2519694f3b0af4ab7b138e8d45d92383174f9",
+    "size": 1122958709
+   },
+   "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/header.jpg",
+   "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/portrait.png",
+   "anh_nen": "",
+   "kiem": [
+    {
+     "tep": "game:LINKDATA_ENG.IDX",
+     "sha256": [
+      "f4df575c10928312c6f678f735952c47cec9367d0a38b7760c69c80edb998e1b",
+      "9ee929db272fe0fa7716d008dd4c68606dbff5dfb78e5587e09fb9f7b10f7790"
+     ]
+    }
+   ],
+   "gioi_thieu": "Game hành động chặt chém lấy bối cảnh thời Tam Quốc, gộp trọn Dynasty Warriors 7 cùng toàn bộ nội dung Xtreme Legends và các gói tải về. Bạn vào vai các danh tướng thuộc bốn thế lực Ngụy, Thục, Ngô, Tấn, tự do tung chiêu quét sạch hàng nghìn quân địch và trải nghiệm lại những trận đánh kinh điển của lịch sử Tam Quốc.",
+   "nha_phat_trien": "KOEI TECMO GAMES CO., LTD.",
+   "nha_phat_hanh": "KOEI TECMO GAMES CO., LTD.",
+   "ngay_ra_mat": "05/12/2018",
+   "the_loai_steam": "Hành động",
+   "anh_chup": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_7afd7af9898210e94cfee8ec679f551f49d82a9b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_3bfdfa49902c44ce38a2e76948f3409ece25b816.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_65ef6d076445a76e5a4c4cf688991636afb193ea.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_ef761416b3f279121955d9df625f7a8b56d5b57b.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_67b21f45280a3be59ec0392e2d4280cd0fb6ea84.600x338.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_bd7c9911af027169c907b473f22d6aa637b75d40.600x338.jpg"
+   ],
+   "anh_chup_lon": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_7afd7af9898210e94cfee8ec679f551f49d82a9b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_3bfdfa49902c44ce38a2e76948f3409ece25b816.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_65ef6d076445a76e5a4c4cf688991636afb193ea.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_ef761416b3f279121955d9df625f7a8b56d5b57b.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_67b21f45280a3be59ec0392e2d4280cd0fb6ea84.1920x1080.jpg",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/968790/ss_bd7c9911af027169c907b473f22d6aa637b75d40.1920x1080.jpg"
+   ],
+   "link_steam": "https://store.steampowered.com/app/968790/",
+   "web": "",
+   "nguoi_choi": 0
   },
   {
    "id": "dynasty-warriors-9",
@@ -1200,7 +1281,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/730310/",
    "web": "http://www.koeitecmoamerica.com/dw9/",
-   "nguoi_choi": 26
+   "nguoi_choi": 46
   },
   {
    "id": "dyson-sphere-program",
@@ -1292,7 +1373,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1366540/",
    "web": "",
-   "nguoi_choi": 3062
+   "nguoi_choi": 4512
   },
   {
    "id": "fields-of-mistria",
@@ -1361,7 +1442,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2142790/",
    "web": "https://fieldsofmistria.com",
-   "nguoi_choi": 4142
+   "nguoi_choi": 3706
   },
   {
    "id": "frostpunk",
@@ -1466,7 +1547,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/323190/",
    "web": "http://www.frostpunkgame.com/",
-   "nguoi_choi": 2886
+   "nguoi_choi": 3402
   },
   {
    "id": "guns-of-eschaton",
@@ -1535,7 +1616,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3734220/",
    "web": "https://www.4divinity.com/gunsofeschaton",
-   "nguoi_choi": 281
+   "nguoi_choi": 262
   },
   {
    "id": "han-chen",
@@ -1747,7 +1828,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1030300/",
    "web": "http://hollowknightsilksong.com/",
-   "nguoi_choi": 29993
+   "nguoi_choi": 32810
   },
   {
    "id": "house-of-legacy",
@@ -1823,7 +1904,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2503770/",
    "web": "https://www.thermitegames.com/",
-   "nguoi_choi": 144
+   "nguoi_choi": 210
   },
   {
    "id": "kynseed",
@@ -1889,7 +1970,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/758870/",
    "web": "https://kynseed.com",
-   "nguoi_choi": 163
+   "nguoi_choi": 167
   },
   {
    "id": "lightyear-frontier",
@@ -1969,7 +2050,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1677110/",
    "web": "https://lightyearfrontier.com/",
-   "nguoi_choi": 1018
+   "nguoi_choi": 887
   },
   {
    "id": "marvel-cosmic-invasion",
@@ -2060,7 +2141,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2753970/",
    "web": "https://marvelcosmicinvasiongame.com/",
-   "nguoi_choi": 111
+   "nguoi_choi": 118
   },
   {
    "id": "marvels-midnight-suns",
@@ -2129,7 +2210,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/368260/",
    "web": "https://midnightsuns.2k.com/",
-   "nguoi_choi": 1556
+   "nguoi_choi": 1510
   },
   {
    "id": "moon-sweepers",
@@ -2217,7 +2298,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/5335510/",
    "web": "https://www.dragdrop.games/",
-   "nguoi_choi": 23423
+   "nguoi_choi": 21133
   },
   {
    "id": "morbid-metal",
@@ -2300,7 +2381,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1866130/",
    "web": "https://screen-juice.com/",
-   "nguoi_choi": 22
+   "nguoi_choi": 16
   },
   {
    "id": "pukey-goddess-shot-trick",
@@ -2364,7 +2445,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4150720/",
    "web": "",
-   "nguoi_choi": 10507
+   "nguoi_choi": 13430
   },
   {
    "id": "realm-of-ink",
@@ -2450,7 +2531,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2597080/",
    "web": "",
-   "nguoi_choi": 256
+   "nguoi_choi": 704
   },
   {
    "id": "rubinite",
@@ -2533,7 +2614,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1845250/",
    "web": "https://www.cupdoggames.com/en",
-   "nguoi_choi": 177
+   "nguoi_choi": 160
   },
   {
    "id": "sandcastle",
@@ -2609,7 +2690,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3216520/",
    "web": "https://sandcastlegame.com/",
-   "nguoi_choi": 333
+   "nguoi_choi": 284
   },
   {
    "id": "scrapscrap",
@@ -2678,7 +2759,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/5279840/",
    "web": "",
-   "nguoi_choi": 1978
+   "nguoi_choi": 1816
   },
   {
    "id": "shapez-2",
@@ -2762,7 +2843,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2162800/",
    "web": "https://shapez2.com/",
-   "nguoi_choi": 879
+   "nguoi_choi": 959
   },
   {
    "id": "slay-the-spire-2",
@@ -2821,7 +2902,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2868840/",
    "web": "https://megacrit.com",
-   "nguoi_choi": 69533
+   "nguoi_choi": 107311
   },
   {
    "id": "slime-rancher",
@@ -2904,7 +2985,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/433340/",
    "web": "http://slimerancher.com",
-   "nguoi_choi": 6499
+   "nguoi_choi": 6787
   },
   {
    "id": "slime-rancher-2",
@@ -2994,7 +3075,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1657630/",
    "web": "http://slimerancher.com/",
-   "nguoi_choi": 2276
+   "nguoi_choi": 2064
   },
   {
    "id": "spiritfall",
@@ -3062,7 +3143,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1835240/",
    "web": "https://www.gentlegiantgames.com/",
-   "nguoi_choi": 26
+   "nguoi_choi": 24
   },
   {
    "id": "zelda-oot",
@@ -3189,7 +3270,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1062090/",
    "web": "https://mechanistry.com/",
-   "nguoi_choi": 4028
+   "nguoi_choi": 3938
   },
   {
    "id": "transport-fever-3",
@@ -3258,7 +3339,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3493540/",
    "web": "http://www.transportfever3.com/",
-   "nguoi_choi": 6423
+   "nguoi_choi": 6539
   },
   {
    "id": "valheim",
@@ -3341,7 +3422,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/892970/",
    "web": "http://www.valheim.com",
-   "nguoi_choi": 31871
+   "nguoi_choi": 28740
   },
   {
    "id": "warriors-orochi-4-ultimate",
@@ -3429,7 +3510,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/831560/",
    "web": "http://www.koeitecmoamerica.com/wo4/",
-   "nguoi_choi": 92
+   "nguoi_choi": 125
   },
   {
    "id": "workers-and-resources-soviet-republic",
@@ -3498,7 +3579,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/784150/",
    "web": "https://www.sovietrepublic.net",
-   "nguoi_choi": 4134
+   "nguoi_choi": 3881
   }
  ]
 }
