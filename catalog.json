@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202701011904",
+ "phien_ban_catalog": "202701011915",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -335,7 +335,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2273430/",
    "web": "",
-   "nguoi_choi": 1301
+   "nguoi_choi": 1324
   },
   {
    "id": "bloody-spell",
@@ -746,7 +746,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3321460/",
    "web": "https://crimsondesert.pearlabyss.com",
-   "nguoi_choi": 16572
+   "nguoi_choi": 16696
   },
   {
    "id": "diablo-3",
@@ -798,10 +798,10 @@
    "id": "dinghai",
    "ten": "Dinghai: The Ocean Pillar",
    "appid": 4542740,
-   "ban": "2",
-   "ngay": "05/12/2026",
+   "ban": "3",
+   "ngay": "01/01/2027",
    "the_loai": "Hành động",
-   "mo_ta": "Định Hải Thần Châm, 9.421 dòng.",
+   "mo_ta": "Định Hải Thần Châm — bản dịch mới hoàn toàn từ tiếng Trung gốc (Hán Việt tên riêng, thuần Việt lời thoại và mô tả), cập nhật cho game v1.113.138.196.",
    "dau_hieu": [
     "Project/Content/Paks",
     "Project/Binaries"
@@ -817,14 +817,26 @@
      "den": "game:Project/Content/Paks/~mods/"
     }
    ],
-   "sau_khi_cai": "Vào Settings, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (vị trí English).",
-   "phien_ban_game": "1.108.131.189",
-   "build_steam": "",
+   "sau_khi_cai": "Vào Settings > Language, chọn \"Tiếng Việt (Xóm Trọ Việt Hóa)\" (vị trí English) rồi khởi động lại game.",
+   "phien_ban_game": "1.113.138.196",
+   "build_steam": "27730182",
+   "thay_doi": [
+    {
+     "ban": "3",
+     "ngay": "01/01/2027",
+     "muc": [
+      "Cập nhật theo bản game 1.113.138.196.",
+      "Dịch lại mới toàn bộ từ bản gốc tiếng Trung sang tiếng Việt cho sát nghĩa và tự nhiên hơn.",
+      "Tên nhân vật, thần thú, địa danh, pháp bảo và kỹ năng chuyển sang Hán Việt đồng nhất (nhân vật chính là Nghệ); lời thoại, cốt truyện, mô tả và hướng dẫn dùng thuần Việt dễ hiểu.",
+      "Rà soát và đồng nhất lại tên thần thú, linh ngọc, vũ khí tôi luyện, rương vật phẩm, công thức, kỹ năng, giao diện và xưng hô từ đầu đến cuối."
+     ]
+    }
+   ],
    "tai": {
     "file": "Dinghai_The_Ocean_Pillar_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/Dinghai_The_Ocean_Pillar_VietHoa.zip",
-    "sha256": "21c5454900cfa662f23abe9cd0beffb986af6f0a3b8acf875a5f0d635798704e",
-    "size": 1327236
+    "sha256": "0a0760d0c61cee4f933984969a3839d7e8221b194d87ab4b432d5629f377949e",
+    "size": 1285813
    },
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/c2104ff0ffa50786d50e03c4344db53fcff7bbd7/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/f014a8ebd1b365c20bd8538102f811e2744a8ca3/library_capsule.jpg",
@@ -1835,7 +1847,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1030300/",
    "web": "http://hollowknightsilksong.com/",
-   "nguoi_choi": 28168
+   "nguoi_choi": 28427
   },
   {
    "id": "house-of-legacy",
@@ -2305,7 +2317,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/5335510/",
    "web": "https://www.dragdrop.games/",
-   "nguoi_choi": 15268
+   "nguoi_choi": 15185
   },
   {
    "id": "morbid-metal",
