@@ -1,5 +1,5 @@
 {
- "phien_ban_catalog": "202701011915",
+ "phien_ban_catalog": "202701011936",
  "bao_loi": "https://discord.gg/R8jsG7nxeh",
  "link_de_xuat": "",
  "link_cap_nhat": "",
@@ -335,7 +335,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2273430/",
    "web": "",
-   "nguoi_choi": 1324
+   "nguoi_choi": 1301
   },
   {
    "id": "bloody-spell",
@@ -412,7 +412,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/992300/",
    "web": "https://weibo.com/2042172087/profile",
-   "nguoi_choi": 178
+   "nguoi_choi": 184
   },
   {
    "id": "captain-of-industry",
@@ -499,7 +499,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1594320/",
    "web": "https://www.captain-of-industry.com/",
-   "nguoi_choi": 3037
+   "nguoi_choi": 3108
   },
   {
    "id": "cities-skylines-2",
@@ -578,8 +578,8 @@
    "id": "citystate-metropolis",
    "ten": "Citystate Metropolis",
    "appid": 2828020,
-   "ban": "1.0",
-   "ngay": "21/12/2026",
+   "ban": "1.1",
+   "ngay": "01/01/2027",
    "the_loai": "Xây thành phố",
    "mo_ta": "Mod Việt hóa chính chủ của game (cài vào thư mục Mods), không sửa file game. Đã trau chuốt câu chữ và thống nhất thuật ngữ.",
    "dau_hieu": [
@@ -597,13 +597,24 @@
     }
    ],
    "sau_khi_cai": "Mở game là có tiếng Việt (để ngôn ngữ English). Nếu game hỏi về mod có chứa mã (Contains code) thì cứ để bật.",
-   "phien_ban_game": "Early Access v1.2",
+   "phien_ban_game": "Early Access v2.0",
    "build_steam": "",
+   "thay_doi": [
+    {
+     "ban": "1.1",
+     "ngay": "01/01/2027",
+     "muc": [
+      "Cập nhật theo bản game 2.0: dịch phần công viên, quảng trường, vòng xuyến, trường tư, thuế đất, làn xe buýt và chỉnh sửa lô đất.",
+      "Dịch lại các lời khuyên và hướng dẫn mà game vừa đổi nội dung.",
+      "Rà soát toàn bộ bản dịch, sửa nhiều câu gượng và thống nhất lại tên gọi."
+     ]
+    }
+   ],
    "tai": {
     "file": "CitystateMetropolis_VietHoa.zip",
     "url": "https://github.com/boyli900bt/XomTroVietHoa/releases/download/goi/CitystateMetropolis_VietHoa.zip",
-    "sha256": "474333cb173113ffee4157632832d0c762de19dfe28602f6927febced865f601",
-    "size": 84214
+    "sha256": "e814f67c186345f9effa551d77a9adfdb898cd34853344d9858688d7ec00bb01",
+    "size": 91555
    },
    "anh": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg",
    "anh_doc": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/ff1991f541f1146276e1770d1a170b1cd1ca5c93/library_600x900.jpg",
@@ -746,7 +757,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3321460/",
    "web": "https://crimsondesert.pearlabyss.com",
-   "nguoi_choi": 16696
+   "nguoi_choi": 16572
   },
   {
    "id": "diablo-3",
@@ -869,7 +880,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4542740/",
    "web": "",
-   "nguoi_choi": 65
+   "nguoi_choi": 61
   },
   {
    "id": "dragon-ball-xenoverse-2",
@@ -943,7 +954,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/454650/",
    "web": "http://www.dragonballxenoverse2.com/",
-   "nguoi_choi": 647
+   "nguoi_choi": 663
   },
   {
    "id": "dressmaker",
@@ -1036,7 +1047,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4019220/",
    "web": "https://www.freelives.net",
-   "nguoi_choi": 8531
+   "nguoi_choi": 8653
   },
   {
    "id": "dumpster-gang",
@@ -1454,7 +1465,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2142790/",
    "web": "https://fieldsofmistria.com",
-   "nguoi_choi": 2936
+   "nguoi_choi": 2966
   },
   {
    "id": "frostpunk",
@@ -1559,7 +1570,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/323190/",
    "web": "http://www.frostpunkgame.com/",
-   "nguoi_choi": 3549
+   "nguoi_choi": 3645
   },
   {
    "id": "guns-of-eschaton",
@@ -1722,7 +1733,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2078910/",
    "web": "",
-   "nguoi_choi": 3
+   "nguoi_choi": 4
   },
   {
    "id": "hollow-knight-silksong",
@@ -1923,7 +1934,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2503770/",
    "web": "https://www.thermitegames.com/",
-   "nguoi_choi": 260
+   "nguoi_choi": 275
   },
   {
    "id": "kynseed",
@@ -2317,7 +2328,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/5335510/",
    "web": "https://www.dragdrop.games/",
-   "nguoi_choi": 15185
+   "nguoi_choi": 15268
   },
   {
    "id": "morbid-metal",
@@ -2464,7 +2475,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/4150720/",
    "web": "",
-   "nguoi_choi": 15177
+   "nguoi_choi": 15635
   },
   {
    "id": "realm-of-ink",
@@ -2633,7 +2644,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1845250/",
    "web": "https://www.cupdoggames.com/en",
-   "nguoi_choi": 153
+   "nguoi_choi": 155
   },
   {
    "id": "sandcastle",
@@ -2921,7 +2932,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/2868840/",
    "web": "https://megacrit.com",
-   "nguoi_choi": 101100
+   "nguoi_choi": 103607
   },
   {
    "id": "slime-rancher",
@@ -3094,7 +3105,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/1657630/",
    "web": "http://slimerancher.com/",
-   "nguoi_choi": 1736
+   "nguoi_choi": 1770
   },
   {
    "id": "spiritfall",
@@ -3427,7 +3438,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/3493540/",
    "web": "http://www.transportfever3.com/",
-   "nguoi_choi": 5996
+   "nguoi_choi": 6098
   },
   {
    "id": "valheim",
@@ -3510,7 +3521,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/892970/",
    "web": "http://www.valheim.com",
-   "nguoi_choi": 21827
+   "nguoi_choi": 22530
   },
   {
    "id": "vampyr",
@@ -3577,7 +3588,7 @@
    ],
    "link_steam": "https://store.steampowered.com/app/427290/",
    "web": "https://www.focus-home.com/games/vampyr",
-   "nguoi_choi": 173
+   "nguoi_choi": 169
   },
   {
    "id": "warriors-orochi-4-ultimate",
